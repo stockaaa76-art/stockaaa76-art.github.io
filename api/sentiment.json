@@ -1,48 +1,47 @@
 {
   "composite": {
-    "score": 35.4,
-    "label": "恐怖（買い場候補）",
-    "signal": "fear"
+    "score": 43.1,
+    "label": "中立",
+    "signal": "neutral"
   },
   "vix": {
-    "value": 26.8,
-    "change": -5.27,
-    "score": 25,
-    "label": "恐怖",
-    "flow_level": "warning",
-    "flow_label": "⚠️ VIX 27 - フロー相場の可能性があります。テクニカル指標の精度が低下しています。"
+    "value": 23.81,
+    "change": -11.16,
+    "score": 40,
+    "label": "中立",
+    "flow_level": "caution",
+    "flow_label": "⚠️ VIX 24 - 市場が不安定になっています。シグナルの信頼度がやや低下しています。"
   },
   "jniv": {},
   "macro": {
     "usdjpy": {
       "name": "ドル円",
-      "value": 159.24,
-      "change": 0.01,
-      "score": 60.1
+      "value": 159.43,
+      "change": 0.09,
+      "score": 60.5
     },
     "gold": {
       "name": "金先物",
-      "value": 3654.7,
-      "change": 3.36,
-      "score": 39.9
+      "value": 3690.4,
+      "change": 1.4,
+      "score": 45.8
     },
     "oil": {
       "name": "原油WTI",
-      "value": 85.72,
-      "change": 2.44,
-      "score": 45.1
+      "value": 83.35,
+      "change": 0.32,
+      "score": 49.4
     },
     "us10y": {
       "name": "米10年債利回り",
-      "value": 4.85,
-      "change": -1.14,
-      "score": 59.1
+      "value": 4.94,
+      "change": 1.82,
+      "score": 35.5
     },
-    "avg_score": 51.1
+    "avg_score": 47.8
   },
   "market_volume": {
     "dates": [
-      "2026-08-28",
       "2026-08-31",
       "2026-09-01",
       "2026-09-02",
@@ -101,10 +100,10 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30"
     ],
     "volumes": [
-      1392049062,
       1786006244,
       1496581015,
       1620444486,
@@ -163,15 +162,16 @@
       1800367701,
       1747970871,
       1470927810,
-      741253990
+      1538355478,
+      651561316
     ],
-    "latest": 741253990,
-    "ma25": 1705760746,
-    "latest_vs_ma25_pct": 43.5,
+    "latest": 651561316,
+    "ma25": 1710488435,
+    "latest_vs_ma25_pct": 38.1,
     "ticker_count": 207,
     "note": "JP個別株(.T)の日次出来高合算。市場全体の活況度・出来高急増日は転換点になりやすい。"
   },
-  "vix_flow_level": "warning",
-  "vix_flow_label": "⚠️ VIX 27 - フロー相場の可能性があります。テクニカル指標の精度が低下しています。",
-  "generated_at": "2026-11-27 03:44:57"
+  "vix_flow_level": "caution",
+  "vix_flow_label": "⚠️ VIX 24 - 市場が不安定になっています。シグナルの信頼度がやや低下しています。",
+  "generated_at": "2026-11-30 02:53:26"
 }
