@@ -1,17 +1,33 @@
 {
-  "generated_at": "2026-12-03T02:14:49.367416+09:00",
-  "count": 12,
+  "generated_at": "2026-12-04T06:19:13.732166+09:00",
+  "count": 10,
   "candidates": [
     {
-      "ticker": "7211.T",
-      "name": "三菱自動車工業",
-      "sector17": "自動車・輸送機",
-      "current": 276.0,
-      "change_1d": -2.987697715289983,
-      "change_5d": -7.692307692307687,
-      "change_20d": -19.744110235989886,
-      "deviation_25": -14.715842819799175,
-      "volume_ratio": 2.035107898103814,
+      "ticker": "7003.T",
+      "name": "三井Ｅ＆Ｓ",
+      "sector17": "機械",
+      "current": 3455.0,
+      "change_1d": -0.8323765786452331,
+      "change_5d": 17.138498050517036,
+      "change_20d": -1.454649172846545,
+      "deviation_25": 1.6720715206375303,
+      "volume_ratio": 0.4878178836933386,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "5日+17.1%"
+      ]
+    },
+    {
+      "ticker": "4967.T",
+      "name": "小林製薬",
+      "sector17": "素材・化学",
+      "current": 6070.0,
+      "change_1d": -0.8493956223456389,
+      "change_5d": -13.26093169476994,
+      "change_20d": -15.377108601700817,
+      "deviation_25": -12.322261190106133,
+      "volume_ratio": 2.035622461526996,
       "year_high": false,
       "in_prediction_universe": false,
       "detected_reasons": [
@@ -19,15 +35,15 @@
       ]
     },
     {
-      "ticker": "4612.T",
-      "name": "日本ペイントホールディングス",
-      "sector17": "素材・化学",
-      "current": 1489.5,
-      "change_1d": -0.3012048192771122,
-      "change_5d": 7.739602169981907,
-      "change_20d": 16.731974921630098,
-      "deviation_25": 7.685078079814911,
-      "volume_ratio": 1.6520267721457595,
+      "ticker": "4528.T",
+      "name": "小野薬品工業",
+      "sector17": "医薬品",
+      "current": 2661.5,
+      "change_1d": -0.24362818590704105,
+      "change_5d": -1.3894034827714008,
+      "change_20d": 15.166594547814793,
+      "deviation_25": 7.207882186130443,
+      "volume_ratio": 1.7250482223297068,
       "year_high": false,
       "in_prediction_universe": false,
       "detected_reasons": [
@@ -35,15 +51,47 @@
       ]
     },
     {
-      "ticker": "4967.T",
-      "name": "小林製薬",
-      "sector17": "素材・化学",
-      "current": 6122.0,
-      "change_1d": -9.06120023767083,
-      "change_5d": -10.627737226277368,
-      "change_20d": -13.640852024262939,
-      "deviation_25": -12.129615276414219,
-      "volume_ratio": 1.605294825511432,
+      "ticker": "4587.T",
+      "name": "ペプチドリーム",
+      "sector17": "医薬品",
+      "current": 1218.0,
+      "change_1d": 3.395585738539908,
+      "change_5d": 10.626702997275196,
+      "change_20d": 8.847184986595181,
+      "deviation_25": 10.308101939901103,
+      "volume_ratio": 1.852080674869651,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.9倍"
+      ]
+    },
+    {
+      "ticker": "8876.T",
+      "name": "リログループ",
+      "sector17": "情報通信・サービスその他",
+      "current": 2611.0,
+      "change_1d": 7.981803143093469,
+      "change_5d": 8.49781840847703,
+      "change_20d": 7.758976475443657,
+      "deviation_25": 8.927826449728826,
+      "volume_ratio": 1.1846000039205693,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "前日比+8.0%"
+      ]
+    },
+    {
+      "ticker": "7201.T",
+      "name": "日産自動車",
+      "sector17": "自動車・輸送機",
+      "current": 248.3000030517578,
+      "change_1d": -7.968860531494526,
+      "change_5d": -3.0078113079071045,
+      "change_20d": -5.445545590018308,
+      "deviation_25": -7.092823630308775,
+      "volume_ratio": 1.6357396917258413,
       "year_high": false,
       "in_prediction_universe": false,
       "detected_reasons": [
@@ -51,147 +99,67 @@
       ]
     },
     {
-      "ticker": "4587.T",
-      "name": "ペプチドリーム",
-      "sector17": "医薬品",
-      "current": 1178.0,
-      "change_1d": 4.618117229129659,
-      "change_5d": 13.269230769230766,
-      "change_20d": 5.461056401074305,
-      "deviation_25": 7.295746424993155,
-      "volume_ratio": 1.5229947557940018,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高1.5倍"
-      ]
-    },
-    {
-      "ticker": "8012.T",
-      "name": "長瀬産業",
-      "sector17": "商社・卸売",
-      "current": 1233.5,
-      "change_1d": 3.568429890848024,
-      "change_5d": 13.26905417814508,
-      "change_20d": -2.103174603174607,
-      "deviation_25": 4.905512748549956,
-      "volume_ratio": 1.8469761006766106,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高1.8倍"
-      ]
-    },
-    {
-      "ticker": "3549.T",
-      "name": "クスリのアオキホールディングス",
-      "sector17": "小売",
-      "current": 4906.0,
-      "change_1d": 2.5501672240802575,
-      "change_5d": 1.5524736079486567,
-      "change_20d": 12.918561990650712,
-      "deviation_25": 2.4558507600976,
-      "volume_ratio": 1.6924816836308207,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高1.7倍"
-      ]
-    },
-    {
-      "ticker": "9627.T",
-      "name": "アインホールディングス",
-      "sector17": "小売",
-      "current": 5040.0,
-      "change_1d": 0.5988023952095745,
-      "change_5d": -4.36432637571158,
-      "change_20d": -8.52994555353902,
-      "deviation_25": -8.102983006345266,
-      "volume_ratio": 2.629446195407474,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高2.6倍"
-      ]
-    },
-    {
-      "ticker": "8570.T",
-      "name": "イオンフィナンシャルサービス",
-      "sector17": "金融（除く銀行）",
-      "current": 1396.0,
-      "change_1d": 1.8234865061998562,
-      "change_5d": 0.35945363048166534,
-      "change_20d": -3.5911602209944715,
-      "deviation_25": -2.8910097665488688,
-      "volume_ratio": 1.816586966978863,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高1.8倍"
-      ]
-    },
-    {
-      "ticker": "8876.T",
-      "name": "リログループ",
-      "sector17": "情報通信・サービスその他",
-      "current": 2418.0,
-      "change_1d": 0.2903359601824862,
-      "change_5d": 2.784272051009573,
-      "change_20d": -1.0638297872340385,
-      "deviation_25": 1.0472473191972975,
-      "volume_ratio": 2.618988113684758,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高2.6倍"
-      ]
-    },
-    {
-      "ticker": "1928.T",
-      "name": "積水ハウス",
-      "sector17": "建設・資材",
-      "current": 3484.0,
-      "change_1d": 0.9269988412514474,
-      "change_5d": 2.3201174743024966,
-      "change_20d": 0.057438253877073464,
-      "deviation_25": -0.7633587786259555,
-      "volume_ratio": 1.5333989402415635,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高1.5倍"
-      ]
-    },
-    {
       "ticker": "2593.T",
       "name": "伊藤園",
       "sector17": "食品",
-      "current": 3298.0,
-      "change_1d": 0.6715506715506692,
-      "change_5d": -1.3165769000598404,
-      "change_20d": 1.2277470841006721,
-      "deviation_25": -1.0612115170593572,
-      "volume_ratio": 3.719759510674648,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高3.7倍"
-      ]
-    },
-    {
-      "ticker": "7201.T",
-      "name": "日産自動車",
-      "sector17": "自動車・輸送機",
-      "current": 269.79998779296875,
-      "change_1d": -0.6993096535508059,
-      "change_5d": 0.14847583724819646,
-      "change_20d": 1.1623454983313186,
-      "deviation_25": 0.6656276689259943,
-      "volume_ratio": 2.0437042573945496,
+      "current": 3498.0,
+      "change_1d": 6.064281382656156,
+      "change_5d": 2.161214953271018,
+      "change_20d": 6.548888212001214,
+      "deviation_25": 4.662488230133488,
+      "volume_ratio": 2.0462297254189874,
       "year_high": false,
       "in_prediction_universe": false,
       "detected_reasons": [
         "出来高2.0倍"
+      ]
+    },
+    {
+      "ticker": "3563.T",
+      "name": "ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
+      "sector17": "小売",
+      "current": 6188.0,
+      "change_1d": 2.061685634174504,
+      "change_5d": -0.20964360587002462,
+      "change_20d": 6.542699724517909,
+      "deviation_25": 4.808877928483346,
+      "volume_ratio": 2.1921680959062337,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高2.2倍"
+      ]
+    },
+    {
+      "ticker": "7453.T",
+      "name": "良品計画",
+      "sector17": "小売",
+      "current": 4882.0,
+      "change_1d": 0.5561277033985679,
+      "change_5d": -4.161758932076953,
+      "change_20d": 3.235356312116733,
+      "deviation_25": -0.14317856412354724,
+      "volume_ratio": 2.027596639226773,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高2.0倍"
+      ]
+    },
+    {
+      "ticker": "9021.T",
+      "name": "西日本旅客鉄道",
+      "sector17": "運輸・物流",
+      "current": 3206.0,
+      "change_1d": -0.4965859714463061,
+      "change_5d": -3.607937462417321,
+      "change_20d": 3.0536804885888724,
+      "deviation_25": -1.0756404164326772,
+      "volume_ratio": 1.7521795734472367,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.8倍"
       ]
     }
   ]
