@@ -1,65 +1,229 @@
 {
-  "generated_at": "2026-12-04T06:19:13.732166+09:00",
-  "count": 10,
+  "generated_at": "2026-12-04T19:59:25.489211+09:00",
+  "count": 41,
   "candidates": [
     {
-      "ticker": "7003.T",
-      "name": "三井Ｅ＆Ｓ",
-      "sector17": "機械",
-      "current": 3455.0,
-      "change_1d": -0.8323765786452331,
-      "change_5d": 17.138498050517036,
-      "change_20d": -1.454649172846545,
-      "deviation_25": 1.6720715206375303,
-      "volume_ratio": 0.4878178836933386,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "5日+17.1%"
-      ]
-    },
-    {
-      "ticker": "4967.T",
-      "name": "小林製薬",
+      "ticker": "4912.T",
+      "name": "ライオン",
       "sector17": "素材・化学",
-      "current": 6070.0,
-      "change_1d": -0.8493956223456389,
-      "change_5d": -13.26093169476994,
-      "change_20d": -15.377108601700817,
-      "deviation_25": -12.322261190106133,
-      "volume_ratio": 2.035622461526996,
-      "year_high": false,
+      "current": 2368.5,
+      "change_1d": 0.40271301398897563,
+      "change_5d": 4.847277556440899,
+      "change_20d": 22.371480237664688,
+      "deviation_25": 9.834818820081438,
+      "volume_ratio": 0.7627214030635737,
+      "year_high": true,
       "in_prediction_universe": false,
       "detected_reasons": [
-        "出来高2.0倍"
+        "52週高値更新"
       ]
     },
     {
-      "ticker": "4528.T",
-      "name": "小野薬品工業",
-      "sector17": "医薬品",
-      "current": 2661.5,
-      "change_1d": -0.24362818590704105,
-      "change_5d": -1.3894034827714008,
-      "change_20d": 15.166594547814793,
-      "deviation_25": 7.207882186130443,
-      "volume_ratio": 1.7250482223297068,
-      "year_high": false,
+      "ticker": "6532.T",
+      "name": "ベイカレント",
+      "sector17": "情報通信・サービスその他",
+      "current": 14765.0,
+      "change_1d": 1.407967032967039,
+      "change_5d": 7.57741347905283,
+      "change_20d": 20.33414832925835,
+      "deviation_25": 14.874116951420646,
+      "volume_ratio": 1.6566486019255156,
+      "year_high": true,
       "in_prediction_universe": false,
       "detected_reasons": [
+        "52週高値更新",
         "出来高1.7倍"
       ]
     },
     {
-      "ticker": "4587.T",
-      "name": "ペプチドリーム",
-      "sector17": "医薬品",
-      "current": 1218.0,
-      "change_1d": 3.395585738539908,
-      "change_5d": 10.626702997275196,
-      "change_20d": 8.847184986595181,
-      "deviation_25": 10.308101939901103,
-      "volume_ratio": 1.852080674869651,
+      "ticker": "2331.T",
+      "name": "ＡＬＳＯＫ",
+      "sector17": "情報通信・サービスその他",
+      "current": 1471.5,
+      "change_1d": 0.20429009193054792,
+      "change_5d": 4.807692307692313,
+      "change_20d": 20.318887980376132,
+      "deviation_25": 10.604170111694057,
+      "volume_ratio": 1.0139807526024414,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "3774.T",
+      "name": "インターネットイニシアティブ",
+      "sector17": "情報通信・サービスその他",
+      "current": 4157.0,
+      "change_1d": 5.267156242086601,
+      "change_5d": 11.44772117962467,
+      "change_20d": 19.145887073660074,
+      "deviation_25": 8.121183116761511,
+      "volume_ratio": 1.3346272104466512,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "9706.T",
+      "name": "日本空港ビルデング",
+      "sector17": "不動産",
+      "current": 6969.0,
+      "change_1d": 0.17248814144028568,
+      "change_5d": 3.2750444576170823,
+      "change_20d": 16.538461538461547,
+      "deviation_25": 7.866566781617013,
+      "volume_ratio": 1.189760976436684,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "4704.T",
+      "name": "トレンドマイクロ",
+      "sector17": "情報通信・サービスその他",
+      "current": 8238.0,
+      "change_1d": 2.9621297337832697,
+      "change_5d": 8.49466613986567,
+      "change_20d": 16.306649724692935,
+      "deviation_25": 12.789984446537716,
+      "volume_ratio": 1.8053269694974765,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新",
+        "出来高1.8倍"
+      ]
+    },
+    {
+      "ticker": "8020.T",
+      "name": "兼松",
+      "sector17": "商社・卸売",
+      "current": 2639.0,
+      "change_1d": 0.995024875621886,
+      "change_5d": 10.557184750733128,
+      "change_20d": 15.74561403508772,
+      "deviation_25": 11.176644057800079,
+      "volume_ratio": 1.1000006591566749,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "9831.T",
+      "name": "ヤマダホールディングス",
+      "sector17": "小売",
+      "current": 871.5999755859375,
+      "change_1d": 5.1640912672962,
+      "change_5d": 7.472253463124234,
+      "change_20d": 13.400989236498283,
+      "deviation_25": 11.52511205793807,
+      "volume_ratio": 1.4635789417516525,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "3994.T",
+      "name": "マネーフォワード",
+      "sector17": "情報通信・サービスその他",
+      "current": 6367.0,
+      "change_1d": -3.310554290053147,
+      "change_5d": -9.107780157030687,
+      "change_20d": -12.88822000273635,
+      "deviation_25": -8.75347530740348,
+      "volume_ratio": 1.5485189756248072,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.5倍"
+      ]
+    },
+    {
+      "ticker": "4768.T",
+      "name": "大塚商会",
+      "sector17": "情報通信・サービスその他",
+      "current": 4258.0,
+      "change_1d": 7.3355180236954975,
+      "change_5d": 5.631356983378821,
+      "change_20d": 12.794701986754964,
+      "deviation_25": 9.30280316254235,
+      "volume_ratio": 1.4509112090276441,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "前日比+7.3%"
+      ]
+    },
+    {
+      "ticker": "3697.T",
+      "name": "ＳＨＩＦＴ",
+      "sector17": "情報通信・サービスその他",
+      "current": 1272.0,
+      "change_1d": 7.614213197969533,
+      "change_5d": 7.979626485568758,
+      "change_20d": 12.317880794701995,
+      "deviation_25": 14.324746993582727,
+      "volume_ratio": 2.582306435940852,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "前日比+7.6%",
+        "52週高値更新",
+        "出来高2.6倍"
+      ]
+    },
+    {
+      "ticker": "9616.T",
+      "name": "共立メンテナンス",
+      "sector17": "情報通信・サービスその他",
+      "current": 4117.0,
+      "change_1d": 0.5372405372405353,
+      "change_5d": 3.3383534136546267,
+      "change_20d": 12.027210884353746,
+      "deviation_25": 7.935359382537377,
+      "volume_ratio": 0.7675891874479908,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "9735.T",
+      "name": "セコム",
+      "sector17": "情報通信・サービスその他",
+      "current": 7787.0,
+      "change_1d": 1.0380173867912346,
+      "change_5d": 4.355400696864109,
+      "change_20d": 11.737695508681313,
+      "deviation_25": 8.550797368127583,
+      "volume_ratio": 0.9741553052756372,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "9008.T",
+      "name": "京王電鉄",
+      "sector17": "運輸・物流",
+      "current": 729.2000122070312,
+      "change_1d": 1.3904337917504561,
+      "change_5d": -0.6539492905952016,
+      "change_20d": -9.864028157350901,
+      "deviation_25": -3.8588296753993667,
+      "volume_ratio": 1.9453317980053118,
       "year_high": false,
       "in_prediction_universe": false,
       "detected_reasons": [
@@ -67,31 +231,47 @@
       ]
     },
     {
-      "ticker": "8876.T",
-      "name": "リログループ",
-      "sector17": "情報通信・サービスその他",
-      "current": 2611.0,
-      "change_1d": 7.981803143093469,
-      "change_5d": 8.49781840847703,
-      "change_20d": 7.758976475443657,
-      "deviation_25": 8.927826449728826,
-      "volume_ratio": 1.1846000039205693,
-      "year_high": false,
+      "ticker": "2212.T",
+      "name": "山崎製パン",
+      "sector17": "食品",
+      "current": 4615.0,
+      "change_1d": 1.7191977077363862,
+      "change_5d": 2.192205491585475,
+      "change_20d": 9.724203518782693,
+      "deviation_25": 8.816622181142542,
+      "volume_ratio": 1.0721691959074366,
+      "year_high": true,
       "in_prediction_universe": false,
       "detected_reasons": [
-        "前日比+8.0%"
+        "52週高値更新"
       ]
     },
     {
-      "ticker": "7201.T",
-      "name": "日産自動車",
-      "sector17": "自動車・輸送機",
-      "current": 248.3000030517578,
-      "change_1d": -7.968860531494526,
-      "change_5d": -3.0078113079071045,
-      "change_20d": -5.445545590018308,
-      "deviation_25": -7.092823630308775,
-      "volume_ratio": 1.6357396917258413,
+      "ticker": "8876.T",
+      "name": "リログループ",
+      "sector17": "情報通信・サービスその他",
+      "current": 2640.5,
+      "change_1d": 1.207359141433506,
+      "change_5d": 9.700872455338594,
+      "change_20d": 6.364551863041279,
+      "deviation_25": 9.49162381821198,
+      "volume_ratio": 0.7072699501309947,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "8418.T",
+      "name": "山口フィナンシャルグループ",
+      "sector17": "銀行",
+      "current": 2804.0,
+      "change_1d": -2.706453851492019,
+      "change_5d": -1.9580419580419561,
+      "change_20d": -8.57515487447017,
+      "deviation_25": -4.996171386364711,
+      "volume_ratio": 1.6295071316776422,
       "year_high": false,
       "in_prediction_universe": false,
       "detected_reasons": [
@@ -99,67 +279,389 @@
       ]
     },
     {
-      "ticker": "2593.T",
-      "name": "伊藤園",
-      "sector17": "食品",
-      "current": 3498.0,
-      "change_1d": 6.064281382656156,
-      "change_5d": 2.161214953271018,
-      "change_20d": 6.548888212001214,
-      "deviation_25": 4.662488230133488,
-      "volume_ratio": 2.0462297254189874,
-      "year_high": false,
+      "ticker": "4091.T",
+      "name": "日本酸素ホールディングス",
+      "sector17": "素材・化学",
+      "current": 6441.0,
+      "change_1d": 0.12435877506606907,
+      "change_5d": 8.233910267181987,
+      "change_20d": 7.3678946491081865,
+      "deviation_25": 8.088605470716569,
+      "volume_ratio": 0.8037351054078826,
+      "year_high": true,
       "in_prediction_universe": false,
       "detected_reasons": [
-        "出来高2.0倍"
+        "52週高値更新"
       ]
     },
     {
-      "ticker": "3563.T",
-      "name": "ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
-      "sector17": "小売",
-      "current": 6188.0,
-      "change_1d": 2.061685634174504,
-      "change_5d": -0.20964360587002462,
-      "change_20d": 6.542699724517909,
-      "deviation_25": 4.808877928483346,
-      "volume_ratio": 2.1921680959062337,
+      "ticker": "8060.T",
+      "name": "キヤノンマーケティングジャパン",
+      "sector17": "商社・卸売",
+      "current": 4329.0,
+      "change_1d": 1.429240862230552,
+      "change_5d": 3.0959752321981338,
+      "change_20d": 8.062905641537688,
+      "deviation_25": 7.479095080143794,
+      "volume_ratio": 1.2805784762515673,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "2593.T",
+      "name": "伊藤園",
+      "sector17": "食品",
+      "current": 3590.0,
+      "change_1d": 1.3265594129268976,
+      "change_5d": 7.743097238895569,
+      "change_20d": 4.970760233918137,
+      "deviation_25": 6.499115968340985,
+      "volume_ratio": 1.7959685289829752,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新",
+        "出来高1.8倍"
+      ]
+    },
+    {
+      "ticker": "6471.T",
+      "name": "日本精工",
+      "sector17": "機械",
+      "current": 977.0999755859375,
+      "change_1d": -0.0613722628211133,
+      "change_5d": 7.657558601754211,
+      "change_20d": -1.8384617620335386,
+      "deviation_25": 1.799062085622749,
+      "volume_ratio": 1.7215293618471872,
       "year_high": false,
       "in_prediction_universe": false,
       "detected_reasons": [
+        "出来高1.7倍"
+      ]
+    },
+    {
+      "ticker": "9001.T",
+      "name": "東武鉄道",
+      "sector17": "運輸・物流",
+      "current": 2840.5,
+      "change_1d": -0.9243111266131865,
+      "change_5d": -0.6297008920762681,
+      "change_20d": -7.445421961550991,
+      "deviation_25": -2.625227967693722,
+      "volume_ratio": 1.520104364878227,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.5倍"
+      ]
+    },
+    {
+      "ticker": "7476.T",
+      "name": "アズワン",
+      "sector17": "商社・卸売",
+      "current": 2422.0,
+      "change_1d": 0.5396430053964396,
+      "change_5d": -2.141414141414144,
+      "change_20d": -6.738544474393526,
+      "deviation_25": -3.3696927140269506,
+      "volume_ratio": 1.7991105143912058,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.8倍"
+      ]
+    },
+    {
+      "ticker": "1333.T",
+      "name": "Ｕｍｉｏｓ",
+      "sector17": "食品",
+      "current": 1175.5,
+      "change_1d": 0.7283633247643584,
+      "change_5d": 0.12776831345826523,
+      "change_20d": -6.334661354581672,
+      "deviation_25": -1.3395330099206015,
+      "volume_ratio": 1.76069601948098,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.8倍"
+      ]
+    },
+    {
+      "ticker": "4528.T",
+      "name": "小野薬品工業",
+      "sector17": "医薬品",
+      "current": 2523.0,
+      "change_1d": -3.775743707093826,
+      "change_5d": -6.13839285714286,
+      "change_20d": 1.366010445962229,
+      "deviation_25": 1.2821850938957713,
+      "volume_ratio": 1.6423696109207153,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.6倍"
+      ]
+    },
+    {
+      "ticker": "9759.T",
+      "name": "ＮＳＤ",
+      "sector17": "情報通信・サービスその他",
+      "current": 3322.0,
+      "change_1d": 2.467612584824175,
+      "change_5d": 2.6576019777503124,
+      "change_20d": 5.829882128066255,
+      "deviation_25": 5.365321424493463,
+      "volume_ratio": 1.3210560152636928,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "2810.T",
+      "name": "ハウス食品グループ本社",
+      "sector17": "食品",
+      "current": 5010.0,
+      "change_1d": 0.7035175879396949,
+      "change_5d": -0.4569839062189551,
+      "change_20d": 5.740818910932877,
+      "deviation_25": 5.7622481549659765,
+      "volume_ratio": 1.5750848155350832,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.6倍"
+      ]
+    },
+    {
+      "ticker": "4684.T",
+      "name": "オービック",
+      "sector17": "情報通信・サービスその他",
+      "current": 6648.0,
+      "change_1d": 1.279707495429605,
+      "change_5d": 3.972474194557396,
+      "change_20d": 5.7083797106058265,
+      "deviation_25": 6.165521118123518,
+      "volume_ratio": 0.9571759001845962,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "4733.T",
+      "name": "オービックビジネスコンサルタント",
+      "sector17": "情報通信・サービスその他",
+      "current": 11010.0,
+      "change_1d": 1.4746543778801913,
+      "change_5d": 4.459203036053139,
+      "change_20d": 5.258126195028678,
+      "deviation_25": 7.089916623545389,
+      "volume_ratio": 1.0369322047736984,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "4716.T",
+      "name": "日本オラクル",
+      "sector17": "情報通信・サービスその他",
+      "current": 10495.0,
+      "change_1d": 0.33460803059273125,
+      "change_5d": 5.160320641282556,
+      "change_20d": 3.4499753573188796,
+      "deviation_25": 5.30086247376258,
+      "volume_ratio": 1.068496944043357,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "2229.T",
+      "name": "カルビー",
+      "sector17": "食品",
+      "current": 3449.0,
+      "change_1d": 1.8004722550177155,
+      "change_5d": 3.325344517675255,
+      "change_20d": 4.992389649923901,
+      "deviation_25": 5.316836036740269,
+      "volume_ratio": 0.9027376385896695,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "9364.T",
+      "name": "上組",
+      "sector17": "運輸・物流",
+      "current": 4998.0,
+      "change_1d": 0.5229283990345834,
+      "change_5d": 2.4600246002460135,
+      "change_20d": 4.714016341923322,
+      "deviation_25": 3.4106050699749257,
+      "volume_ratio": 0.8727726547874922,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "9401.T",
+      "name": "ＴＢＳホールディングス",
+      "sector17": "情報通信・サービスその他",
+      "current": 6512.0,
+      "change_1d": 3.1195566112430795,
+      "change_5d": 3.1032298923369117,
+      "change_20d": 4.677704549107853,
+      "deviation_25": 4.301474827979446,
+      "volume_ratio": 2.243585702578327,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新",
         "出来高2.2倍"
       ]
     },
     {
-      "ticker": "7453.T",
-      "name": "良品計画",
-      "sector17": "小売",
-      "current": 4882.0,
-      "change_1d": 0.5561277033985679,
-      "change_5d": -4.161758932076953,
-      "change_20d": 3.235356312116733,
-      "deviation_25": -0.14317856412354724,
-      "volume_ratio": 2.027596639226773,
+      "ticker": "4544.T",
+      "name": "Ｈ．Ｕ．グループホールディングス",
+      "sector17": "情報通信・サービスその他",
+      "current": 4193.0,
+      "change_1d": 0.8902791145332101,
+      "change_5d": 2.093985877769655,
+      "change_20d": 4.433374844333748,
+      "deviation_25": 4.467720396244856,
+      "volume_ratio": 0.988914953314015,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "7751.T",
+      "name": "キヤノン",
+      "sector17": "電機・精密",
+      "current": 5092.0,
+      "change_1d": 0.2559558968300957,
+      "change_5d": 1.9827758862407396,
+      "change_20d": 4.365648698503799,
+      "deviation_25": 5.073749721426624,
+      "volume_ratio": 1.0110848853630698,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "3591.T",
+      "name": "ワコールホールディングス",
+      "sector17": "素材・化学",
+      "current": 3754.0,
+      "change_1d": 1.104228386749262,
+      "change_5d": -3.5209457722950366,
+      "change_20d": -4.210257718805821,
+      "deviation_25": -1.4894666680662194,
+      "volume_ratio": 1.54294238829296,
       "year_high": false,
       "in_prediction_universe": false,
       "detected_reasons": [
-        "出来高2.0倍"
+        "出来高1.5倍"
+      ]
+    },
+    {
+      "ticker": "9003.T",
+      "name": "相鉄ホールディングス",
+      "sector17": "運輸・物流",
+      "current": 2537.0,
+      "change_1d": 0.3361676883527842,
+      "change_5d": -1.2840466926069993,
+      "change_20d": -4.0468986384266215,
+      "deviation_25": -2.5527567160624764,
+      "volume_ratio": 1.5411057875123584,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.5倍"
+      ]
+    },
+    {
+      "ticker": "9602.T",
+      "name": "東宝",
+      "sector17": "情報通信・サービスその他",
+      "current": 1920.0,
+      "change_1d": 1.2391247034009956,
+      "change_5d": 3.4482758620689724,
+      "change_20d": 3.5598705501618033,
+      "deviation_25": 6.014091039600689,
+      "volume_ratio": 1.2124171968804867,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "2206.T",
+      "name": "江崎グリコ",
+      "sector17": "食品",
+      "current": 5202.0,
+      "change_1d": 0.677375653183665,
+      "change_5d": 3.0099009900990126,
+      "change_20d": 0.2505299672383998,
+      "deviation_25": 2.332278929229026,
+      "volume_ratio": 0.9149056390552605,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "2811.T",
+      "name": "カゴメ",
+      "sector17": "食品",
+      "current": 2905.0,
+      "change_1d": 1.1490250696378768,
+      "change_5d": 2.8136612988851617,
+      "change_20d": 1.2018812053649297,
+      "deviation_25": 2.888674808035585,
+      "volume_ratio": 1.2026790314270994,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
       ]
     },
     {
       "ticker": "9021.T",
       "name": "西日本旅客鉄道",
       "sector17": "運輸・物流",
-      "current": 3206.0,
-      "change_1d": -0.4965859714463061,
-      "change_5d": -3.607937462417321,
-      "change_20d": 3.0536804885888724,
-      "deviation_25": -1.0756404164326772,
-      "volume_ratio": 1.7521795734472367,
+      "current": 3192.0,
+      "change_1d": -0.4677268475210439,
+      "change_5d": -2.1159153633854677,
+      "change_20d": -2.8014616321559105,
+      "deviation_25": -1.8993177208187384,
+      "volume_ratio": 1.9551293405791454,
       "year_high": false,
       "in_prediction_universe": false,
       "detected_reasons": [
-        "出来高1.8倍"
+        "出来高2.0倍"
       ]
     }
   ]

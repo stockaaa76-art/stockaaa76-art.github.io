@@ -1,48 +1,47 @@
 {
   "composite": {
-    "score": 54.0,
+    "score": 46.4,
     "label": "中立",
     "signal": "neutral"
   },
   "vix": {
-    "value": 18.61,
-    "change": 1.25,
-    "score": 55,
+    "value": 20.49,
+    "change": 11.0,
+    "score": 40,
     "label": "中立",
-    "flow_level": "normal",
-    "flow_label": null
+    "flow_level": "caution",
+    "flow_label": "⚠️ VIX 20 - 市場が不安定になっています。シグナルの信頼度がやや低下しています。"
   },
   "jniv": {},
   "macro": {
     "usdjpy": {
       "name": "ドル円",
-      "value": 160.86,
-      "change": 0.09,
-      "score": 60.5
+      "value": 161.09,
+      "change": 0.32,
+      "score": 61.6
     },
     "gold": {
       "name": "金先物",
-      "value": 3768.3,
-      "change": 2.41,
-      "score": 42.8
+      "value": 3666.9,
+      "change": -2.76,
+      "score": 58.3
     },
     "oil": {
       "name": "原油WTI",
-      "value": 84.26,
-      "change": -3.14,
-      "score": 56.3
+      "value": 82.56,
+      "change": -2.13,
+      "score": 54.3
     },
     "us10y": {
       "name": "米10年債利回り",
       "value": 5.08,
-      "change": -0.0,
+      "change": 0.0,
       "score": 50.0
     },
-    "avg_score": 52.4
+    "avg_score": 56.0
   },
   "market_volume": {
     "dates": [
-      "2026-09-03",
       "2026-09-04",
       "2026-09-07",
       "2026-09-08",
@@ -101,10 +100,10 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "volumes": [
-      1502390568,
       1513071406,
       1406239372,
       1423883271,
@@ -163,15 +162,16 @@
       2365984040,
       1613775786,
       1779954193,
-      1447694099
+      1706055642,
+      1833355339
     ],
-    "latest": 1447694099,
-    "ma25": 1794037060,
-    "latest_vs_ma25_pct": 80.7,
+    "latest": 1833355339,
+    "ma25": 1819728986,
+    "latest_vs_ma25_pct": 100.7,
     "ticker_count": 207,
     "note": "JP個別株(.T)の日次出来高合算。市場全体の活況度・出来高急増日は転換点になりやすい。"
   },
-  "vix_flow_level": "normal",
-  "vix_flow_label": null,
-  "generated_at": "2026-12-03 21:08:40"
+  "vix_flow_level": "caution",
+  "vix_flow_label": "⚠️ VIX 20 - 市場が不安定になっています。シグナルの信頼度がやや低下しています。",
+  "generated_at": "2026-12-04 10:47:38"
 }
