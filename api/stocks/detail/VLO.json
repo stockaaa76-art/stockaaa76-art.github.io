@@ -1,62 +1,62 @@
 {
  "sector": "米-エネルギー",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 17.3,
-  "sector_per_p90": 26.1,
-  "sector_pbr_median": 3.04,
-  "sector_pbr_p90": 6.6
+  "sector_per_median": 14.5,
+  "sector_per_p90": 23.5,
+  "sector_pbr_median": 2.74,
+  "sector_pbr_p90": 4.46
  },
  "forecast": {
   "revenue": {
-   "cur_year": 163317548690.0,
-   "next_year": 143862914480.0
+   "cur_year": 164233786840.0,
+   "next_year": 142193612000.0
   },
   "eps": {
-   "cur_year": 59.59281,
-   "next_year": 53.59401
+   "cur_year": 59.58639,
+   "next_year": 49.62012
   },
   "growth": {
-   "next_year": -0.1007,
+   "next_year": -0.1673,
    "long_term": null
   },
   "price_target": {
-   "mean": 426.42105,
+   "mean": 407.57895,
    "high": 530.0,
-   "low": 238.0
+   "low": 231.0
   },
-  "ex_dividend_date": "2026-11-12",
+  "ex_dividend_date": "2027-03-08",
   "ex_dividend_schedule": [
-   "2026-11-12",
-   "2027-02-24",
-   "2027-06-08",
-   "2027-09-20"
+   "2027-03-08",
+   "2027-06-20",
+   "2027-10-02",
+   "2028-01-14"
   ],
   "dividend_frequency": "四半期"
  },
  "theoretical_price": {
   "now": {
-   "low": 1030.96,
-   "mid": 1030.96,
-   "high": 1555.37
+   "low": 864.0,
+   "mid": 864.0,
+   "high": 1400.28
   },
   "y1": {
-   "low": 927.18,
-   "mid": 927.18,
-   "high": 1398.8
+   "low": 719.49,
+   "mid": 719.49,
+   "high": 1166.07
   },
   "y5": {
-   "low": 743.3,
-   "mid": 887.83,
-   "high": 1032.36
+   "low": 573.05,
+   "mid": 684.48,
+   "high": 795.91
   },
   "assumptions": {
-   "eps_cur": 59.593,
-   "eps_next": 53.594,
-   "eps_5y": 41.294,
-   "growth_used": -0.1007,
-   "per_median": 17.3,
-   "per_p90": 26.1,
+   "eps_cur": 59.586,
+   "eps_next": 49.62,
+   "eps_5y": 31.836,
+   "growth_used": -0.1673,
+   "per_median": 14.5,
+   "per_p90": 23.5,
    "per_terminal": "18-25"
   }
  },

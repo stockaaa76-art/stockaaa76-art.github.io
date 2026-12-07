@@ -1,27 +1,27 @@
 {
  "sector": "Industrials",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 22.0,
-  "sector_per_p90": 39.3,
-  "sector_pbr_median": 2.17,
-  "sector_pbr_p90": 8.87
+  "sector_per_median": 16.3,
+  "sector_per_p90": 40.3,
+  "sector_pbr_median": 1.74,
+  "sector_pbr_p90": 9.36
  },
  "forecast": {
   "revenue": {
-   "cur_year": 240539524800.0,
-   "next_year": 259226620000.0
+   "cur_year": 240450000000.0,
+   "next_year": 263626620000.0
   },
   "eps": {
-   "cur_year": 473.0474,
-   "next_year": 518.918
+   "cur_year": 501.70605,
+   "next_year": 541.19415
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 9140.0,
+   "mean": 7946.0,
    "high": 12000.0,
    "low": 2700.0
   },
@@ -34,36 +34,38 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 9460.95,
-   "mid": 10407.04,
-   "high": 18590.76
+   "low": 8177.81,
+   "mid": 8177.81,
+   "high": 20218.75
   },
   "y1": {
-   "low": 10378.36,
-   "mid": 11416.2,
-   "high": 20393.48
+   "low": 8821.46,
+   "mid": 8821.46,
+   "high": 21810.12
   },
   "y5": {
-   "low": 11813.59,
-   "mid": 14110.68,
-   "high": 16407.77
+   "low": 11800.72,
+   "mid": 14095.3,
+   "high": 16389.89
   },
   "assumptions": {
-   "eps_cur": 473.047,
-   "eps_next": 518.918,
-   "eps_5y": 656.311,
-   "growth_used": 0.097,
-   "per_median": 22.0,
-   "per_p90": 39.3,
+   "eps_cur": 501.706,
+   "eps_next": 541.194,
+   "eps_5y": 655.595,
+   "growth_used": 0.0787,
+   "per_median": 16.3,
+   "per_p90": 40.3,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
   "cash_to_debt": null,
   "debt_to_equity": null,
-  "current_ratio": 4.4,
-  "fcf_positive": null,
-  "flags": [],
-  "level": "ok"
+  "current_ratio": 4.36,
+  "fcf_positive": false,
+  "flags": [
+   "FCF赤字"
+  ],
+  "level": "watch"
  }
 }

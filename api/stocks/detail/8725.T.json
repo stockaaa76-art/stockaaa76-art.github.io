@@ -1,29 +1,29 @@
 {
  "sector": "日本-金融（保険・証券）",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 11.8,
-  "sector_per_p90": 50.1,
-  "sector_pbr_median": 1.19,
-  "sector_pbr_p90": 2.02
+  "sector_per_median": 12.8,
+  "sector_per_p90": 71.4,
+  "sector_pbr_median": 1.2,
+  "sector_pbr_p90": 2.13
  },
  "forecast": {
   "revenue": {
-   "cur_year": 7431862500000.0,
-   "next_year": 7834885000000.0
+   "cur_year": 7704000000000.0,
+   "next_year": 7750633333330.0
   },
   "eps": {
-   "cur_year": 428.01822,
-   "next_year": 481.94717
+   "cur_year": 422.255,
+   "next_year": 470.29572
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 5380.727,
+   "mean": 5469.8184,
    "high": 7000.0,
-   "low": 4000.0
+   "low": 4500.0
   },
   "ex_dividend_date": "2027-03-31",
   "ex_dividend_schedule": [
@@ -34,36 +34,38 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 5050.61,
-   "mid": 5050.61,
-   "high": 21443.71
+   "low": 5404.86,
+   "mid": 5404.86,
+   "high": 30149.01
   },
   "y1": {
-   "low": 5686.98,
-   "mid": 5686.98,
-   "high": 24145.55
+   "low": 6019.79,
+   "mid": 6019.79,
+   "high": 33579.11
   },
   "y5": {
-   "low": 11738.66,
-   "mid": 14021.18,
-   "high": 16303.7
+   "low": 11135.25,
+   "mid": 13300.44,
+   "high": 15465.62
   },
   "assumptions": {
-   "eps_cur": 428.018,
-   "eps_next": 481.947,
-   "eps_5y": 652.148,
-   "growth_used": 0.126,
-   "per_median": 11.8,
-   "per_p90": 50.1,
+   "eps_cur": 422.255,
+   "eps_next": 470.296,
+   "eps_5y": 618.625,
+   "growth_used": 0.1138,
+   "per_median": 12.8,
+   "per_p90": 71.4,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 1.26,
-  "debt_to_equity": 25.2,
-  "current_ratio": 5.34,
-  "fcf_positive": null,
-  "flags": [],
-  "level": "ok"
+  "cash_to_debt": 1.47,
+  "debt_to_equity": 24.2,
+  "current_ratio": 40.24,
+  "fcf_positive": false,
+  "flags": [
+   "FCF赤字"
+  ],
+  "level": "watch"
  }
 }

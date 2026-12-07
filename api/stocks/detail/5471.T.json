@@ -1,27 +1,27 @@
 {
  "sector": "Basic Materials",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 17.4,
-  "sector_per_p90": 45.0,
-  "sector_pbr_median": 1.2,
-  "sector_pbr_p90": 3.63
+  "sector_per_median": 17.2,
+  "sector_per_p90": 45.8,
+  "sector_pbr_median": 1.1,
+  "sector_pbr_p90": 3.37
  },
  "forecast": {
   "revenue": {
-   "cur_year": 663581500000.0,
-   "next_year": 672536600000.0
+   "cur_year": 671081500000.0,
+   "next_year": 680636600000.0
   },
   "eps": {
-   "cur_year": 163.525,
-   "next_year": 192.06
+   "cur_year": 166.025,
+   "next_year": 192.26
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 2925.0,
+   "mean": 2940.0,
    "high": 3200.0,
    "low": 2500.0
   },
@@ -34,27 +34,27 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 2845.34,
-   "mid": 2845.34,
-   "high": 7358.62
+   "low": 2855.63,
+   "mid": 2855.63,
+   "high": 7603.94
   },
   "y1": {
-   "low": 3341.84,
-   "mid": 3341.84,
-   "high": 8642.7
+   "low": 3306.87,
+   "mid": 3306.87,
+   "high": 8805.51
   },
   "y5": {
-   "low": 5223.09,
-   "mid": 6238.69,
-   "high": 7254.3
+   "low": 5038.13,
+   "mid": 6017.77,
+   "high": 6997.41
   },
   "assumptions": {
-   "eps_cur": 163.525,
-   "eps_next": 192.06,
-   "eps_5y": 290.172,
-   "growth_used": 0.1745,
-   "per_median": 17.4,
-   "per_p90": 45.0,
+   "eps_cur": 166.025,
+   "eps_next": 192.26,
+   "eps_5y": 279.896,
+   "growth_used": 0.158,
+   "per_median": 17.2,
+   "per_p90": 45.8,
    "per_terminal": "18-25"
   }
  },

@@ -1,28 +1,28 @@
 {
  "sector": "Healthcare",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 28.0,
-  "sector_per_p90": 39.2,
-  "sector_pbr_median": 7.3,
-  "sector_pbr_p90": 13.08
+  "sector_per_median": 22.4,
+  "sector_per_p90": 41.9,
+  "sector_pbr_median": 5.85,
+  "sector_pbr_p90": 14.97
  },
  "forecast": {
   "revenue": {
-   "cur_year": 162804062960.0,
-   "next_year": 168688674590.0
+   "cur_year": 162977795740.0,
+   "next_year": 174596473380.0
   },
   "eps": {
-   "cur_year": 9.15913,
-   "next_year": 17.08832
+   "cur_year": 9.5988,
+   "next_year": 18.74146
   },
   "growth": {
-   "next_year": 0.8657,
+   "next_year": 0.9525,
    "long_term": null
   },
   "price_target": {
-   "mean": 465.125,
-   "high": 596.0,
+   "mean": 511.4,
+   "high": 602.0,
    "low": 280.0
   },
   "ex_dividend_date": "2027-01-29",
@@ -36,34 +36,34 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 183.18,
-   "mid": 256.46,
-   "high": 359.04
+   "low": 191.98,
+   "mid": 215.01,
+   "high": 402.19
   },
   "y1": {
-   "low": 341.77,
-   "mid": 478.47,
-   "high": 669.86
+   "low": 374.83,
+   "mid": 419.81,
+   "high": 785.27
   },
   "y5": {
-   "low": 727.88,
-   "mid": 869.41,
-   "high": 1010.94
+   "low": 762.82,
+   "mid": 911.14,
+   "high": 1059.47
   },
   "assumptions": {
-   "eps_cur": 9.159,
-   "eps_next": 17.088,
-   "eps_5y": 40.438,
+   "eps_cur": 9.599,
+   "eps_next": 18.741,
+   "eps_5y": 42.379,
    "growth_used": 0.5,
-   "per_median": 28.0,
-   "per_p90": 39.2,
+   "per_median": 22.4,
+   "per_p90": 41.9,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 1.62,
-  "debt_to_equity": 76.5,
-  "current_ratio": 1.74,
+  "cash_to_debt": 1.88,
+  "debt_to_equity": 70.8,
+  "current_ratio": 1.65,
   "fcf_positive": true,
   "flags": [],
   "level": "ok"

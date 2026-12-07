@@ -1,28 +1,28 @@
 {
  "sector": "日本-金融（保険・証券）",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 11.8,
-  "sector_per_p90": 50.1,
-  "sector_pbr_median": 1.19,
-  "sector_pbr_p90": 2.02
+  "sector_per_median": 12.8,
+  "sector_per_p90": 71.4,
+  "sector_pbr_median": 1.2,
+  "sector_pbr_p90": 2.13
  },
  "forecast": {
   "revenue": {
-   "cur_year": 11701167437560.0,
-   "next_year": 12118311708600.0
+   "cur_year": 11782198919140.0,
+   "next_year": 12192010791780.0
   },
   "eps": {
-   "cur_year": 154.52533,
-   "next_year": 214.28545
+   "cur_year": 155.49533,
+   "next_year": 217.33919
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 2681.25,
-   "high": 3000.0,
+   "mean": 2750.0,
+   "high": 3370.0,
    "low": 2200.0
   },
   "ex_dividend_date": "2027-03-31",
@@ -34,32 +34,32 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 1823.4,
-   "mid": 1823.4,
-   "high": 7741.72
+   "low": 1990.34,
+   "mid": 1990.34,
+   "high": 11102.37
   },
   "y1": {
-   "low": 2528.57,
-   "mid": 2528.57,
-   "high": 10735.7
+   "low": 2781.94,
+   "mid": 2781.94,
+   "high": 15518.02
   },
   "y5": {
-   "low": 9119.45,
-   "mid": 10892.68,
-   "high": 12665.9
+   "low": 9453.35,
+   "mid": 11291.51,
+   "high": 13129.66
   },
   "assumptions": {
-   "eps_cur": 154.525,
-   "eps_next": 214.285,
-   "eps_5y": 506.636,
-   "growth_used": 0.3867,
-   "per_median": 11.8,
-   "per_p90": 50.1,
+   "eps_cur": 155.495,
+   "eps_next": 217.339,
+   "eps_5y": 525.186,
+   "growth_used": 0.3977,
+   "per_median": 12.8,
+   "per_p90": 71.4,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 2.1,
+  "cash_to_debt": 2.05,
   "debt_to_equity": null,
   "current_ratio": null,
   "fcf_positive": null,

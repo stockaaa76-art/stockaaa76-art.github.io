@@ -1,54 +1,54 @@
 {
  "sector": "Healthcare",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 28.0,
-  "sector_per_p90": 39.2,
-  "sector_pbr_median": 7.3,
-  "sector_pbr_p90": 13.08
+  "sector_per_median": 22.4,
+  "sector_per_p90": 41.9,
+  "sector_pbr_median": 5.85,
+  "sector_pbr_p90": 14.97
  },
  "forecast": {
   "revenue": {
-   "cur_year": 199884959900.0,
-   "next_year": 195074394210.0
+   "cur_year": 200217977920.0,
+   "next_year": 195585896600.0
   },
   "eps": {
-   "cur_year": 5.28575,
-   "next_year": 5.53834
+   "cur_year": 5.29323,
+   "next_year": 5.5708
   },
   "growth": {
-   "next_year": 0.0478,
+   "next_year": 0.052399997,
    "long_term": null
   },
   "price_target": {
-   "mean": 74.5,
-   "high": 85.0,
-   "low": 56.0
+   "mean": 76.11111,
+   "high": 90.0,
+   "low": 62.0
   }
  },
  "theoretical_price": {
   "now": {
-   "low": 105.72,
-   "mid": 148.0,
-   "high": 207.2
+   "low": 105.86,
+   "mid": 118.57,
+   "high": 221.79
   },
   "y1": {
-   "low": 110.77,
-   "mid": 155.07,
-   "high": 217.1
+   "low": 111.42,
+   "mid": 124.79,
+   "high": 233.42
   },
   "y5": {
-   "low": 112.14,
-   "mid": 133.94,
-   "high": 155.74
+   "low": 114.05,
+   "mid": 136.23,
+   "high": 158.4
   },
   "assumptions": {
-   "eps_cur": 5.286,
-   "eps_next": 5.538,
-   "eps_5y": 6.23,
-   "growth_used": 0.0478,
-   "per_median": 28.0,
-   "per_p90": 39.2,
+   "eps_cur": 5.293,
+   "eps_next": 5.571,
+   "eps_5y": 6.336,
+   "growth_used": 0.0524,
+   "per_median": 22.4,
+   "per_p90": 41.9,
    "per_terminal": "18-25"
   }
  },

@@ -1,11 +1,11 @@
 {
  "sector": "Basic Materials",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 17.4,
-  "sector_per_p90": 45.0,
-  "sector_pbr_median": 1.2,
-  "sector_pbr_p90": 3.63
+  "sector_per_median": 17.2,
+  "sector_per_p90": 45.8,
+  "sector_pbr_median": 1.1,
+  "sector_pbr_p90": 3.37
  },
  "forecast": {
   "revenue": {
@@ -37,8 +37,10 @@
   "cash_to_debt": null,
   "debt_to_equity": null,
   "current_ratio": 19.09,
-  "fcf_positive": null,
-  "flags": [],
-  "level": "ok"
+  "fcf_positive": false,
+  "flags": [
+   "FCF赤字"
+  ],
+  "level": "watch"
  }
 }

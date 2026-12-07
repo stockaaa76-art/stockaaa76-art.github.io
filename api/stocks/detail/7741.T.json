@@ -1,27 +1,27 @@
 {
  "sector": "日本-電機・精密・半導体",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 26.8,
-  "sector_per_p90": 51.3,
-  "sector_pbr_median": 2.8,
-  "sector_pbr_p90": 14.8
+  "sector_per_median": 24.2,
+  "sector_per_p90": 46.9,
+  "sector_pbr_median": 2.75,
+  "sector_pbr_p90": 13.73
  },
  "forecast": {
   "revenue": {
-   "cur_year": 1052352446780.0,
-   "next_year": 1141917727340.0
+   "cur_year": 1050725565830.0,
+   "next_year": 1147368883650.0
   },
   "eps": {
-   "cur_year": 828.00934,
-   "next_year": 954.0345
+   "cur_year": 842.5168,
+   "next_year": 964.2872
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 30664.705,
+   "mean": 30527.777,
    "high": 40000.0,
    "low": 23100.0
   },
@@ -34,27 +34,27 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 16560.19,
-   "mid": 22190.65,
-   "high": 42476.88
+   "low": 16850.34,
+   "mid": 20388.91,
+   "high": 39514.04
   },
   "y1": {
-   "low": 19080.69,
-   "mid": 25568.12,
-   "high": 48941.97
+   "low": 19285.74,
+   "mid": 23335.75,
+   "high": 45225.07
   },
   "y5": {
-   "low": 24672.99,
-   "mid": 29470.52,
-   "high": 34268.05
+   "low": 24506.71,
+   "mid": 29271.9,
+   "high": 34037.1
   },
   "assumptions": {
-   "eps_cur": 828.009,
-   "eps_next": 954.034,
-   "eps_5y": 1370.722,
-   "growth_used": 0.1522,
-   "per_median": 26.8,
-   "per_p90": 51.3,
+   "eps_cur": 842.517,
+   "eps_next": 964.287,
+   "eps_5y": 1361.484,
+   "growth_used": 0.1445,
+   "per_median": 24.2,
+   "per_p90": 46.9,
    "per_terminal": "18-25"
   }
  },

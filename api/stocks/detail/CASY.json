@@ -1,29 +1,29 @@
 {
  "sector": "Consumer Cyclical",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 17.1,
-  "sector_per_p90": 32.8,
-  "sector_pbr_median": 2.5,
-  "sector_pbr_p90": 9.13
+  "sector_per_median": 12.8,
+  "sector_per_p90": 34.8,
+  "sector_pbr_median": 2.39,
+  "sector_pbr_p90": 7.3
  },
  "forecast": {
   "revenue": {
-   "cur_year": 20947975880.0,
-   "next_year": 20998094860.0
+   "cur_year": 21146633300.0,
+   "next_year": 21250449060.0
   },
   "eps": {
-   "cur_year": 21.30563,
-   "next_year": 23.37356
+   "cur_year": 21.32784,
+   "next_year": 23.53009
   },
   "growth": {
-   "next_year": 0.098500006,
+   "next_year": 0.1025,
    "long_term": null
   },
   "price_target": {
-   "mean": 788.6842,
+   "mean": 788.1905,
    "high": 933.0,
-   "low": 687.0
+   "low": 709.0
   },
   "ex_dividend_date": "2027-01-29",
   "ex_dividend_schedule": [
@@ -36,27 +36,27 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 364.33,
-   "mid": 364.33,
-   "high": 698.82
+   "low": 273.0,
+   "mid": 273.0,
+   "high": 742.21
   },
   "y1": {
-   "low": 399.69,
-   "mid": 399.69,
-   "high": 766.65
+   "low": 301.19,
+   "mid": 301.19,
+   "high": 818.85
   },
   "y5": {
-   "low": 534.74,
-   "mid": 638.71,
-   "high": 742.69
+   "low": 542.3,
+   "mid": 647.75,
+   "high": 753.19
   },
   "assumptions": {
-   "eps_cur": 21.306,
-   "eps_next": 23.374,
-   "eps_5y": 29.708,
-   "growth_used": 0.0985,
-   "per_median": 17.1,
-   "per_p90": 32.8,
+   "eps_cur": 21.328,
+   "eps_next": 23.53,
+   "eps_5y": 30.128,
+   "growth_used": 0.1025,
+   "per_median": 12.8,
+   "per_p90": 34.8,
    "per_terminal": "18-25"
   }
  },

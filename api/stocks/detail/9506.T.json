@@ -1,28 +1,28 @@
 {
  "sector": "日本-電力・ガス",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 11.6,
-  "sector_per_p90": 24.0,
-  "sector_pbr_median": 0.82,
-  "sector_pbr_p90": 1.23
+  "sector_per_median": 12.5,
+  "sector_per_p90": 23.4,
+  "sector_pbr_median": 0.79,
+  "sector_pbr_p90": 1.33
  },
  "forecast": {
   "revenue": {
-   "cur_year": 2524960000000.0,
-   "next_year": 2496360000000.0
+   "cur_year": 2856950000000.0,
+   "next_year": 2767200000000.0
   },
   "eps": {
-   "cur_year": 248.72833,
-   "next_year": 245.85167
+   "cur_year": 235.874,
+   "next_year": 244.31833
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 1484.0,
-   "high": 1960.0,
+   "mean": 1423.3334,
+   "high": 1760.0,
    "low": 1100.0
   },
   "ex_dividend_date": "2027-03-31",
@@ -34,38 +34,39 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 2885.25,
-   "mid": 2885.25,
-   "high": 5969.48
+   "low": 2948.42,
+   "mid": 2948.42,
+   "high": 5519.45
   },
   "y1": {
-   "low": 2851.88,
-   "mid": 2851.88,
-   "high": 5900.44
+   "low": 3053.98,
+   "mid": 3053.98,
+   "high": 5717.05
   },
   "y5": {
-   "low": 4298.73,
-   "mid": 5134.59,
-   "high": 5970.45
+   "low": 4804.41,
+   "mid": 5738.6,
+   "high": 6672.79
   },
   "assumptions": {
-   "eps_cur": 248.728,
-   "eps_next": 245.852,
-   "eps_5y": 238.818,
-   "growth_used": -0.0116,
-   "per_median": 11.6,
-   "per_p90": 24.0,
+   "eps_cur": 235.874,
+   "eps_next": 244.318,
+   "eps_5y": 266.911,
+   "growth_used": 0.0358,
+   "per_median": 12.5,
+   "per_p90": 23.4,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.13,
+  "cash_to_debt": 0.15,
   "debt_to_equity": 314.9,
   "current_ratio": 1.14,
-  "fcf_positive": null,
+  "fcf_positive": false,
   "flags": [
    "現金薄",
-   "高レバレッジ"
+   "高レバレッジ",
+   "FCF赤字"
   ],
   "level": "alert"
  }

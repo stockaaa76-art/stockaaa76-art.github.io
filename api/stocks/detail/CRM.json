@@ -1,27 +1,27 @@
 {
  "sector": "米-テクノロジー",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 25.9,
-  "sector_per_p90": 128.8,
-  "sector_pbr_median": 8.32,
-  "sector_pbr_p90": 45.26
+  "sector_per_median": 23.1,
+  "sector_per_p90": 96.4,
+  "sector_pbr_median": 7.27,
+  "sector_pbr_p90": 38.17
  },
  "forecast": {
   "revenue": {
-   "cur_year": 46295338330.0,
-   "next_year": 50780788530.0
+   "cur_year": 46337466500.0,
+   "next_year": 50554635000.0
   },
   "eps": {
-   "cur_year": 16.75484,
-   "next_year": 16.01523
+   "cur_year": 17.26286,
+   "next_year": 16.12104
   },
   "growth": {
-   "next_year": -0.044099998,
+   "next_year": -0.0661,
    "long_term": null
   },
   "price_target": {
-   "mean": 287.0836,
+   "mean": 254.5486,
    "high": 475.0,
    "low": 165.0
   },
@@ -36,34 +36,34 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 335.1,
-   "mid": 433.95,
-   "high": 2158.02
+   "low": 345.26,
+   "mid": 398.77,
+   "high": 1664.14
   },
   "y1": {
-   "low": 320.3,
-   "mid": 414.79,
-   "high": 2062.76
+   "low": 322.42,
+   "mid": 372.4,
+   "high": 1554.07
   },
   "y5": {
-   "low": 257.76,
-   "mid": 307.88,
-   "high": 358.01
+   "low": 245.06,
+   "mid": 292.71,
+   "high": 340.37
   },
   "assumptions": {
-   "eps_cur": 16.755,
-   "eps_next": 16.015,
-   "eps_5y": 14.32,
-   "growth_used": -0.0441,
-   "per_median": 25.9,
-   "per_p90": 128.8,
+   "eps_cur": 17.263,
+   "eps_next": 16.121,
+   "eps_5y": 13.615,
+   "growth_used": -0.0661,
+   "per_median": 23.1,
+   "per_p90": 96.4,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.27,
-  "debt_to_equity": 110.4,
-  "current_ratio": 0.84,
+  "cash_to_debt": 0.17,
+  "debt_to_equity": 103.2,
+  "current_ratio": 0.73,
   "fcf_positive": true,
   "flags": [
    "現金薄",

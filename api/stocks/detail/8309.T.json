@@ -1,29 +1,29 @@
 {
  "sector": "日本-銀行・金融",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 14.2,
-  "sector_per_p90": 19.6,
-  "sector_pbr_median": 1.5,
+  "sector_per_median": 13.3,
+  "sector_per_p90": 16.2,
+  "sector_pbr_median": 1.48,
   "sector_pbr_p90": 1.69
  },
  "forecast": {
   "revenue": {
-   "cur_year": 1048623886359.0,
-   "next_year": 1144946003890.0
+   "cur_year": 1028102945400.0,
+   "next_year": 1174199881070.0
   },
   "eps": {
-   "cur_year": 143.50221,
-   "next_year": 152.231
+   "cur_year": 148.3921,
+   "next_year": 158.29274
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 1815.4546,
+   "mean": 1855.4546,
    "high": 2220.0,
-   "low": 1130.0
+   "low": 1330.0
   },
   "ex_dividend_date": "2027-03-31",
   "ex_dividend_schedule": [
@@ -34,32 +34,32 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 2037.73,
-   "mid": 2037.73,
-   "high": 2812.64
+   "low": 1973.61,
+   "mid": 1973.61,
+   "high": 2403.95
   },
   "y1": {
-   "low": 2161.68,
-   "mid": 2161.68,
-   "high": 2983.73
+   "low": 2105.29,
+   "mid": 2105.29,
+   "high": 2564.34
   },
   "y5": {
-   "low": 3180.6,
-   "mid": 3799.05,
-   "high": 4417.5
+   "low": 3354.31,
+   "mid": 4006.54,
+   "high": 4658.77
   },
   "assumptions": {
-   "eps_cur": 143.502,
-   "eps_next": 152.231,
-   "eps_5y": 176.7,
-   "growth_used": 0.0608,
-   "per_median": 14.2,
-   "per_p90": 19.6,
+   "eps_cur": 148.392,
+   "eps_next": 158.293,
+   "eps_5y": 186.351,
+   "growth_used": 0.0667,
+   "per_median": 13.3,
+   "per_p90": 16.2,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 1.35,
+  "cash_to_debt": 1.27,
   "debt_to_equity": null,
   "current_ratio": null,
   "fcf_positive": null,

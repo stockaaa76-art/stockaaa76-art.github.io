@@ -1,28 +1,28 @@
 {
  "sector": "日本-医薬品",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 21.3,
-  "sector_per_p90": 299.8,
-  "sector_pbr_median": 1.95,
-  "sector_pbr_p90": 5.41
+  "sector_per_median": 19.6,
+  "sector_per_p90": 330.2,
+  "sector_pbr_median": 2.09,
+  "sector_pbr_p90": 5.88
  },
  "forecast": {
   "revenue": {
-   "cur_year": 4706632387880.0,
-   "next_year": 4805861616070.0
+   "cur_year": 4727809004790.0,
+   "next_year": 4834966801440.0
   },
   "eps": {
-   "cur_year": 138.18758,
-   "next_year": 201.1915
+   "cur_year": 494.40625,
+   "next_year": 520.9475
   },
   "growth": {
-   "next_year": null,
+   "next_year": 0.0537,
    "long_term": null
   },
   "price_target": {
-   "mean": 6759.5625,
-   "high": 7600.0,
+   "mean": 7361.5,
+   "high": 9050.0,
    "low": 5800.0
   },
   "ex_dividend_date": "2027-03-31",
@@ -34,27 +34,27 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 2763.75,
-   "mid": 2943.4,
-   "high": 41428.64
+   "low": 9690.36,
+   "mid": 9690.36,
+   "high": 163252.94
   },
   "y1": {
-   "low": 4023.83,
-   "mid": 4285.38,
-   "high": 60317.21
+   "low": 10210.57,
+   "mid": 10210.57,
+   "high": 172016.86
   },
   "y5": {
-   "low": 9802.83,
-   "mid": 11708.93,
-   "high": 13615.04
+   "low": 10699.28,
+   "mid": 12779.69,
+   "high": 14860.11
   },
   "assumptions": {
-   "eps_cur": 138.188,
-   "eps_next": 201.191,
-   "eps_5y": 544.601,
-   "growth_used": 0.4559,
-   "per_median": 21.3,
-   "per_p90": 299.8,
+   "eps_cur": 494.406,
+   "eps_next": 520.947,
+   "eps_5y": 594.404,
+   "growth_used": 0.0537,
+   "per_median": 19.6,
+   "per_p90": 330.2,
    "per_terminal": "18-25"
   }
  },

@@ -1,27 +1,27 @@
 {
  "sector": "日本-ヘルスケア",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 26.4,
-  "sector_per_p90": 155.3,
-  "sector_pbr_median": 2.4,
-  "sector_pbr_p90": 8.93
+  "sector_per_median": 25.2,
+  "sector_per_p90": 188.2,
+  "sector_pbr_median": 2.78,
+  "sector_pbr_p90": 10.81
  },
  "forecast": {
   "revenue": {
-   "cur_year": 1081993105350.0,
-   "next_year": 1121208553030.0
+   "cur_year": 1082806158370.0,
+   "next_year": 1119528018260.0
   },
   "eps": {
-   "cur_year": 98.05332,
-   "next_year": 113.88055
+   "cur_year": 101.76338,
+   "next_year": 114.09095
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 2084.6155,
+   "mean": 2093.8462,
    "high": 3300.0,
    "low": 1800.0
   },
@@ -33,34 +33,34 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 1961.07,
-   "mid": 2588.61,
-   "high": 15227.68
+   "low": 2035.27,
+   "mid": 2564.44,
+   "high": 19151.87
   },
   "y1": {
-   "low": 2277.61,
-   "mid": 3006.45,
-   "high": 17685.65
+   "low": 2281.82,
+   "mid": 2875.09,
+   "high": 21471.92
   },
   "y5": {
-   "low": 3007.2,
-   "mid": 3591.94,
-   "high": 4176.67
+   "low": 2747.88,
+   "mid": 3282.19,
+   "high": 3816.5
   },
   "assumptions": {
-   "eps_cur": 98.053,
-   "eps_next": 113.881,
-   "eps_5y": 167.067,
-   "growth_used": 0.1614,
-   "per_median": 26.4,
-   "per_p90": 155.3,
+   "eps_cur": 101.763,
+   "eps_next": 114.091,
+   "eps_5y": 152.66,
+   "growth_used": 0.1211,
+   "per_median": 25.2,
+   "per_p90": 188.2,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.37,
-  "debt_to_equity": 42.6,
-  "current_ratio": 1.36,
+  "cash_to_debt": 0.47,
+  "debt_to_equity": 44.5,
+  "current_ratio": 1.67,
   "fcf_positive": true,
   "flags": [],
   "level": "ok"

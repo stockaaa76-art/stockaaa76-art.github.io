@@ -1,68 +1,68 @@
 {
  "sector": "米-一般消費財",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 21.0,
-  "sector_per_p90": 439.4,
-  "sector_pbr_median": 4.23,
-  "sector_pbr_p90": 19.77
+  "sector_per_median": 22.5,
+  "sector_per_p90": 451.3,
+  "sector_pbr_median": 4.48,
+  "sector_pbr_p90": 19.64
  },
  "forecast": {
   "revenue": {
-   "cur_year": 171534005980.0,
-   "next_year": 177248485950.0
+   "cur_year": 172148386420.0,
+   "next_year": 177257514290.0
   },
   "eps": {
-   "cur_year": 15.01992,
-   "next_year": 15.96921
+   "cur_year": 14.97245,
+   "next_year": 15.68439
   },
   "growth": {
-   "next_year": 0.063200004,
+   "next_year": 0.0476,
    "long_term": null
   },
   "price_target": {
-   "mean": 379.0,
-   "high": 425.0,
+   "mean": 375.65625,
+   "high": 420.0,
    "low": 310.0
   },
-  "ex_dividend_date": "2026-12-03",
+  "ex_dividend_date": "2027-03-04",
   "ex_dividend_schedule": [
-   "2026-12-03",
    "2027-03-04",
    "2027-06-03",
-   "2027-09-02"
+   "2027-09-02",
+   "2027-12-02"
   ],
   "dividend_frequency": "四半期"
  },
  "theoretical_price": {
   "now": {
-   "low": 300.4,
-   "mid": 315.42,
-   "high": 6599.75
+   "low": 299.45,
+   "mid": 336.88,
+   "high": 6757.07
   },
   "y1": {
-   "low": 319.38,
-   "mid": 335.35,
-   "high": 7016.87
+   "low": 313.69,
+   "mid": 352.9,
+   "high": 7078.37
   },
   "y5": {
-   "low": 335.55,
-   "mid": 400.8,
-   "high": 466.05
+   "low": 317.42,
+   "mid": 379.14,
+   "high": 440.86
   },
   "assumptions": {
-   "eps_cur": 15.02,
-   "eps_next": 15.969,
-   "eps_5y": 18.642,
-   "growth_used": 0.0632,
-   "per_median": 21.0,
-   "per_p90": 439.4,
+   "eps_cur": 14.972,
+   "eps_next": 15.684,
+   "eps_5y": 17.635,
+   "growth_used": 0.0476,
+   "per_median": 22.5,
+   "per_p90": 451.3,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
   "cash_to_debt": 0.03,
-  "debt_to_equity": 380.3,
+  "debt_to_equity": 341.7,
   "current_ratio": 1.08,
   "fcf_positive": true,
   "flags": [

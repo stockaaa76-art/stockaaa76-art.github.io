@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-02 01:35",
+ "generated_at": "2026-12-07 03:21",
  "note": "支払余力の一次スクリーン（倒産確率の予測ではない・BT未検証）。判定=現金/総負債<0.30 / D/E>200% / 流動比率<1.0 / FCF赤字 の抵触数。2件以上=alert・1件=watch・0件=ok。⚠️高配当還元型や設備産業は業態としてフラグが立つため、それ自体は異常ではない。",
  "stocks": {
   "7203.T": {
@@ -108,8 +108,10 @@
    ]
   },
   "6752.T": {
-   "level": "ok",
-   "flags": []
+   "level": "watch",
+   "flags": [
+    "FCF赤字"
+   ]
   },
   "9022.T": {
    "level": "watch",
@@ -288,21 +290,21 @@
   "8802.T": {
    "level": "watch",
    "flags": [
-    "現金薄"
+    "FCF赤字"
    ]
   },
   "8801.T": {
-   "level": "watch",
+   "level": "alert",
    "flags": [
-    "現金薄"
+    "現金薄",
+    "FCF赤字"
    ]
   },
   "8804.T": {
    "level": "alert",
    "flags": [
     "現金薄",
-    "高レバレッジ",
-    "FCF赤字"
+    "高レバレッジ"
    ]
   },
   "8411.T": {
@@ -377,8 +379,10 @@
    "flags": []
   },
   "8766.T": {
-   "level": "ok",
-   "flags": []
+   "level": "watch",
+   "flags": [
+    "FCF赤字"
+   ]
   },
   "8031.T": {
    "level": "alert",
@@ -395,15 +399,18 @@
    ]
   },
   "5401.T": {
-   "level": "watch",
+   "level": "alert",
    "flags": [
-    "現金薄"
+    "現金薄",
+    "FCF赤字"
    ]
   },
   "9101.T": {
-   "level": "watch",
+   "level": "alert",
    "flags": [
-    "現金薄"
+    "現金薄",
+    "流動性難",
+    "FCF赤字"
    ]
   },
   "2914.T": {
@@ -509,7 +516,8 @@
    "level": "alert",
    "flags": [
     "現金薄",
-    "流動性難"
+    "流動性難",
+    "FCF赤字"
    ]
   },
   "9531.T": {
@@ -519,10 +527,9 @@
    ]
   },
   "6326.T": {
-   "level": "alert",
+   "level": "watch",
    "flags": [
-    "現金薄",
-    "FCF赤字"
+    "現金薄"
    ]
   },
   "6305.T": {
@@ -549,9 +556,10 @@
    ]
   },
   "5406.T": {
-   "level": "watch",
+   "level": "alert",
    "flags": [
-    "現金薄"
+    "現金薄",
+    "FCF赤字"
    ]
   },
   "5802.T": {
@@ -567,20 +575,26 @@
    "flags": []
   },
   "5631.T": {
-   "level": "ok",
-   "flags": []
+   "level": "watch",
+   "flags": [
+    "FCF赤字"
+   ]
   },
   "8750.T": {
    "level": "ok",
    "flags": []
   },
   "8725.T": {
-   "level": "ok",
-   "flags": []
+   "level": "watch",
+   "flags": [
+    "FCF赤字"
+   ]
   },
   "8630.T": {
-   "level": "ok",
-   "flags": []
+   "level": "watch",
+   "flags": [
+    "FCF赤字"
+   ]
   },
   "8604.T": {
    "level": "watch",
@@ -605,10 +619,8 @@
    ]
   },
   "3402.T": {
-   "level": "watch",
-   "flags": [
-    "現金薄"
-   ]
+   "level": "ok",
+   "flags": []
   },
   "4021.T": {
    "level": "ok",
@@ -619,9 +631,10 @@
    "flags": []
   },
   "8830.T": {
-   "level": "watch",
+   "level": "alert",
    "flags": [
-    "現金薄"
+    "現金薄",
+    "FCF赤字"
    ]
   },
   "3003.T": {
@@ -720,21 +733,24 @@
    "level": "alert",
    "flags": [
     "現金薄",
-    "高レバレッジ"
+    "高レバレッジ",
+    "FCF赤字"
    ]
   },
   "9504.T": {
    "level": "alert",
    "flags": [
     "現金薄",
-    "高レバレッジ"
+    "高レバレッジ",
+    "FCF赤字"
    ]
   },
   "9507.T": {
    "level": "alert",
    "flags": [
     "現金薄",
-    "流動性難"
+    "流動性難",
+    "FCF赤字"
    ]
   },
   "7011.T": {
@@ -785,7 +801,8 @@
    "level": "alert",
    "flags": [
     "現金薄",
-    "高レバレッジ"
+    "高レバレッジ",
+    "流動性難"
    ]
   },
   "GIS": {
@@ -831,10 +848,8 @@
    "flags": []
   },
   "MPC": {
-   "level": "watch",
-   "flags": [
-    "現金薄"
-   ]
+   "level": "ok",
+   "flags": []
   },
   "VLO": {
    "level": "ok",
@@ -881,9 +896,10 @@
    ]
   },
   "9104.T": {
-   "level": "watch",
+   "level": "alert",
    "flags": [
-    "現金薄"
+    "現金薄",
+    "FCF赤字"
    ]
   },
   "2897.T": {
@@ -916,10 +932,8 @@
    ]
   },
   "5943.T": {
-   "level": "watch",
-   "flags": [
-    "FCF赤字"
-   ]
+   "level": "ok",
+   "flags": []
   },
   "PLTR": {
    "level": "ok",
@@ -942,8 +956,10 @@
    "flags": []
   },
   "6273.T": {
-   "level": "ok",
-   "flags": []
+   "level": "watch",
+   "flags": [
+    "FCF赤字"
+   ]
   },
   "6178.T": {
    "level": "ok",
@@ -1011,18 +1027,18 @@
    "flags": []
   },
   "CVX": {
-   "level": "watch",
-   "flags": [
-    "現金薄"
-   ]
+   "level": "ok",
+   "flags": []
   },
   "PYPL": {
    "level": "ok",
    "flags": []
   },
   "MDT": {
-   "level": "ok",
-   "flags": []
+   "level": "watch",
+   "flags": [
+    "現金薄"
+   ]
   },
   "ABT": {
    "level": "watch",
@@ -1134,8 +1150,10 @@
    "flags": []
   },
   "6963.T": {
-   "level": "ok",
-   "flags": []
+   "level": "watch",
+   "flags": [
+    "FCF赤字"
+   ]
   },
   "7729.T": {
    "level": "ok",
@@ -1157,7 +1175,7 @@
    "level": "alert",
    "flags": [
     "現金薄",
-    "流動性難"
+    "FCF赤字"
    ]
   },
   "1326.T": {
@@ -1165,8 +1183,10 @@
    "flags": []
   },
   "4973.T": {
-   "level": "ok",
-   "flags": []
+   "level": "watch",
+   "flags": [
+    "FCF赤字"
+   ]
   },
   "8081.T": {
    "level": "ok",
@@ -1297,9 +1317,10 @@
    "flags": []
   },
   "5232.T": {
-   "level": "watch",
+   "level": "alert",
    "flags": [
-    "現金薄"
+    "現金薄",
+    "FCF赤字"
    ]
   },
   "5301.T": {
@@ -1319,8 +1340,10 @@
    "flags": []
   },
   "6134.T": {
-   "level": "ok",
-   "flags": []
+   "level": "watch",
+   "flags": [
+    "FCF赤字"
+   ]
   },
   "5471.T": {
    "level": "watch",
@@ -1335,17 +1358,23 @@
    ]
   },
   "5016.T": {
-   "level": "ok",
-   "flags": []
+   "level": "alert",
+   "flags": [
+    "現金薄",
+    "FCF赤字"
+   ]
   },
   "4182.T": {
-   "level": "ok",
-   "flags": []
-  },
-  "5801.T": {
    "level": "watch",
    "flags": [
     "現金薄"
+   ]
+  },
+  "5801.T": {
+   "level": "alert",
+   "flags": [
+    "現金薄",
+    "FCF赤字"
    ]
   },
   "2531.T": {
@@ -1379,9 +1408,10 @@
    "flags": []
   },
   "6674.T": {
-   "level": "watch",
+   "level": "alert",
    "flags": [
-    "現金薄"
+    "現金薄",
+    "FCF赤字"
    ]
   },
   "6269.T": {
@@ -1456,7 +1486,7 @@
   "DELL": {
    "level": "watch",
    "flags": [
-    "流動性難"
+    "FCF赤字"
    ]
   },
   "HUM": {
@@ -1505,8 +1535,10 @@
    ]
   },
   "MRNA": {
-   "level": "ok",
-   "flags": []
+   "level": "watch",
+   "flags": [
+    "FCF赤字"
+   ]
   },
   "ON": {
    "level": "ok",
@@ -1588,10 +1620,8 @@
    ]
   },
   "ADI": {
-   "level": "watch",
-   "flags": [
-    "現金薄"
-   ]
+   "level": "ok",
+   "flags": []
   },
   "LULU": {
    "level": "ok",

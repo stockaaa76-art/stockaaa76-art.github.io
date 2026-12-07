@@ -1,29 +1,29 @@
 {
  "sector": "日本-ヘルスケア",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 26.4,
-  "sector_per_p90": 155.3,
-  "sector_pbr_median": 2.4,
-  "sector_pbr_p90": 8.93
+  "sector_per_median": 25.2,
+  "sector_per_p90": 188.2,
+  "sector_pbr_median": 2.78,
+  "sector_pbr_p90": 10.81
  },
  "forecast": {
   "revenue": {
-   "cur_year": 891874927700.0,
-   "next_year": 943760863000.0
+   "cur_year": 921900014110.0,
+   "next_year": 977528009550.0
   },
   "eps": {
-   "cur_year": 279.10922,
-   "next_year": 350.17633
+   "cur_year": 311.8255,
+   "next_year": 369.0735
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 7010.0,
-   "high": 9400.0,
-   "low": 4100.0
+   "mean": 6663.636,
+   "high": 8000.0,
+   "low": 5500.0
   },
   "ex_dividend_date": "2027-03-31",
   "ex_dividend_schedule": [
@@ -34,34 +34,34 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 5582.18,
-   "mid": 7368.48,
-   "high": 43345.66
+   "low": 6236.51,
+   "mid": 7858.0,
+   "high": 58685.56
   },
   "y1": {
-   "low": 7003.53,
-   "mid": 9244.66,
-   "high": 54382.38
+   "low": 7381.47,
+   "mid": 9300.65,
+   "high": 69459.63
   },
   "y5": {
-   "low": 11348.02,
-   "mid": 13554.58,
-   "high": 15761.14
+   "low": 10242.89,
+   "mid": 12234.56,
+   "high": 14226.23
   },
   "assumptions": {
-   "eps_cur": 279.109,
-   "eps_next": 350.176,
-   "eps_5y": 630.446,
-   "growth_used": 0.2546,
-   "per_median": 26.4,
-   "per_p90": 155.3,
+   "eps_cur": 311.825,
+   "eps_next": 369.074,
+   "eps_5y": 569.049,
+   "growth_used": 0.1836,
+   "per_median": 25.2,
+   "per_p90": 188.2,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.8,
-  "debt_to_equity": 31.6,
-  "current_ratio": 1.93,
+  "cash_to_debt": 0.72,
+  "debt_to_equity": 27.5,
+  "current_ratio": 2.17,
   "fcf_positive": false,
   "flags": [
    "FCF赤字"

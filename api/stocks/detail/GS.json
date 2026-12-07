@@ -1,69 +1,69 @@
 {
  "sector": "米-金融",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 14.1,
-  "sector_per_p90": 33.6,
-  "sector_pbr_median": 2.55,
-  "sector_pbr_p90": 21.23
+  "sector_per_median": 13.5,
+  "sector_per_p90": 35.1,
+  "sector_pbr_median": 2.47,
+  "sector_pbr_p90": 22.48
  },
  "forecast": {
   "revenue": {
-   "cur_year": 73196867800.0,
-   "next_year": 74202219010.0
+   "cur_year": 73578772790.0,
+   "next_year": 74388850310.0
   },
   "eps": {
-   "cur_year": 71.46981,
-   "next_year": 74.49318
+   "cur_year": 71.52498,
+   "next_year": 74.65762
   },
   "growth": {
-   "next_year": 0.0361,
+   "next_year": 0.039300002,
    "long_term": null
   },
   "price_target": {
-   "mean": 1031.1428,
+   "mean": 1022.6667,
    "high": 1250.0,
    "low": 730.0
   },
-  "ex_dividend_date": "2026-12-02",
+  "ex_dividend_date": "2027-03-04",
   "ex_dividend_schedule": [
-   "2026-12-02",
    "2027-03-04",
    "2027-06-04",
-   "2027-09-04"
+   "2027-09-04",
+   "2027-12-05"
   ],
   "dividend_frequency": "四半期"
  },
  "theoretical_price": {
   "now": {
-   "low": 1007.72,
-   "mid": 1007.72,
-   "high": 2401.39
+   "low": 965.59,
+   "mid": 965.59,
+   "high": 2510.53
   },
   "y1": {
-   "low": 1050.35,
-   "mid": 1050.35,
-   "high": 2502.97
+   "low": 1007.88,
+   "mid": 1007.88,
+   "high": 2620.48
   },
   "y5": {
-   "low": 1457.22,
-   "mid": 1740.57,
-   "high": 2023.92
+   "low": 1474.31,
+   "mid": 1760.98,
+   "high": 2047.65
   },
   "assumptions": {
-   "eps_cur": 71.47,
-   "eps_next": 74.493,
-   "eps_5y": 80.957,
-   "growth_used": 0.0361,
-   "per_median": 14.1,
-   "per_p90": 33.6,
+   "eps_cur": 71.525,
+   "eps_next": 74.658,
+   "eps_5y": 81.906,
+   "growth_used": 0.0393,
+   "per_median": 13.5,
+   "per_p90": 35.1,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 1.2,
-  "debt_to_equity": 671.2,
-  "current_ratio": 2.63,
+  "cash_to_debt": 1.22,
+  "debt_to_equity": 756.0,
+  "current_ratio": 1.61,
   "fcf_positive": null,
   "flags": [
    "高レバレッジ"

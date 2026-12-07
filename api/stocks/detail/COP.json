@@ -1,69 +1,69 @@
 {
  "sector": "米-エネルギー",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 17.3,
-  "sector_per_p90": 26.1,
-  "sector_pbr_median": 3.04,
-  "sector_pbr_p90": 6.6
+  "sector_per_median": 14.5,
+  "sector_per_p90": 23.5,
+  "sector_pbr_median": 2.74,
+  "sector_pbr_p90": 4.46
  },
  "forecast": {
   "revenue": {
-   "cur_year": 73554295110.0,
-   "next_year": 69573035410.0
+   "cur_year": 75872644610.0,
+   "next_year": 72431535150.0
   },
   "eps": {
-   "cur_year": 11.4013,
-   "next_year": 10.75049
+   "cur_year": 11.96859,
+   "next_year": 11.4346
   },
   "growth": {
-   "next_year": -0.0571,
+   "next_year": -0.0446,
    "long_term": null
   },
   "price_target": {
-   "mean": 151.48148,
-   "high": 189.0,
-   "low": 126.0
+   "mean": 153.33333,
+   "high": 185.0,
+   "low": 122.0
   },
-  "ex_dividend_date": "2026-11-18",
+  "ex_dividend_date": "2027-02-17",
   "ex_dividend_schedule": [
-   "2026-11-18",
-   "2027-02-19",
-   "2027-05-23",
-   "2027-08-24"
+   "2027-02-17",
+   "2027-05-21",
+   "2027-08-22",
+   "2027-11-23"
   ],
   "dividend_frequency": "四半期"
  },
  "theoretical_price": {
   "now": {
-   "low": 197.24,
-   "mid": 197.24,
-   "high": 297.57
+   "low": 173.54,
+   "mid": 173.54,
+   "high": 281.26
   },
   "y1": {
-   "low": 185.98,
-   "mid": 185.98,
-   "high": 280.59
+   "low": 165.8,
+   "mid": 165.8,
+   "high": 268.71
   },
   "y5": {
-   "low": 167.29,
-   "mid": 199.82,
-   "high": 232.35
+   "low": 183.8,
+   "mid": 219.53,
+   "high": 255.27
   },
   "assumptions": {
-   "eps_cur": 11.401,
-   "eps_next": 10.75,
-   "eps_5y": 9.294,
-   "growth_used": -0.0571,
-   "per_median": 17.3,
-   "per_p90": 26.1,
+   "eps_cur": 11.969,
+   "eps_next": 11.435,
+   "eps_5y": 10.211,
+   "growth_used": -0.0446,
+   "per_median": 14.5,
+   "per_p90": 23.5,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.33,
-  "debt_to_equity": 35.6,
-  "current_ratio": 1.54,
+  "cash_to_debt": 0.43,
+  "debt_to_equity": 35.2,
+  "current_ratio": 1.52,
   "fcf_positive": true,
   "flags": [],
   "level": "ok"

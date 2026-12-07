@@ -1,29 +1,29 @@
 {
  "sector": "日本-情報通信・サービス",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 19.9,
-  "sector_per_p90": 45.9,
-  "sector_pbr_median": 1.44,
-  "sector_pbr_p90": 14.74
+  "sector_per_median": 23.6,
+  "sector_per_p90": 36.1,
+  "sector_pbr_median": 1.47,
+  "sector_pbr_p90": 12.85
  },
  "forecast": {
   "revenue": {
-   "cur_year": 2299954089370.0,
-   "next_year": 2505908251610.0
+   "cur_year": 2325076108760.0,
+   "next_year": 2531343216290.0
   },
   "eps": {
-   "cur_year": 29.6568,
-   "next_year": 34.12259
+   "cur_year": 31.97,
+   "next_year": 35.05333
   },
   "growth": {
-   "next_year": null,
+   "next_year": 0.0964,
    "long_term": null
   },
   "price_target": {
-   "mean": 594.8461,
+   "mean": 609.46155,
    "high": 750.0,
-   "low": 470.0
+   "low": 480.0
   },
   "ex_dividend_date": "2027-03-30",
   "ex_dividend_schedule": [
@@ -33,34 +33,34 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 590.17,
-   "mid": 590.17,
-   "high": 1361.25
+   "low": 639.4,
+   "mid": 754.49,
+   "high": 1154.12
   },
   "y1": {
-   "low": 679.04,
-   "mid": 679.04,
-   "high": 1566.23
+   "low": 701.07,
+   "mid": 827.26,
+   "high": 1265.43
   },
   "y5": {
-   "low": 879.23,
-   "mid": 1050.19,
-   "high": 1221.15
+   "low": 796.92,
+   "mid": 951.88,
+   "high": 1106.83
   },
   "assumptions": {
-   "eps_cur": 29.657,
-   "eps_next": 34.123,
-   "eps_5y": 48.846,
-   "growth_used": 0.1506,
-   "per_median": 19.9,
-   "per_p90": 45.9,
+   "eps_cur": 31.97,
+   "eps_next": 35.053,
+   "eps_5y": 44.273,
+   "growth_used": 0.0964,
+   "per_median": 23.6,
+   "per_p90": 36.1,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.53,
-  "debt_to_equity": 61.3,
-  "current_ratio": 1.42,
+  "cash_to_debt": 0.54,
+  "debt_to_equity": 61.7,
+  "current_ratio": 1.43,
   "fcf_positive": true,
   "flags": [],
   "level": "ok"

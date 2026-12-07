@@ -1,29 +1,29 @@
 {
  "sector": "日本-不動産",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 14.3,
-  "sector_per_p90": 21.1,
-  "sector_pbr_median": 1.32,
-  "sector_pbr_p90": 1.69
+  "sector_per_median": 13.8,
+  "sector_per_p90": 19.6,
+  "sector_pbr_median": 1.23,
+  "sector_pbr_p90": 1.75
  },
  "forecast": {
   "revenue": {
-   "cur_year": 1068777757659.0,
-   "next_year": 1088764802840.0
+   "cur_year": 1069002706120.0,
+   "next_year": 1090502219510.0
   },
   "eps": {
-   "cur_year": 100.8525,
-   "next_year": 107.83784
+   "cur_year": 101.44125,
+   "next_year": 107.02103
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 1071.4546,
+   "mean": 1075.091,
    "high": 1280.0,
-   "low": 900.0
+   "low": 980.0
   },
   "ex_dividend_date": "2027-03-31",
   "ex_dividend_schedule": [
@@ -34,32 +34,32 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 1442.19,
-   "mid": 1442.19,
-   "high": 2127.99
+   "low": 1399.89,
+   "mid": 1399.89,
+   "high": 1988.25
   },
   "y1": {
-   "low": 1542.08,
-   "mid": 1542.08,
-   "high": 2275.38
+   "low": 1476.89,
+   "mid": 1476.89,
+   "high": 2097.61
   },
   "y5": {
-   "low": 2299.09,
-   "mid": 2746.13,
-   "high": 3193.17
+   "low": 2204.91,
+   "mid": 2633.64,
+   "high": 3062.37
   },
   "assumptions": {
-   "eps_cur": 100.853,
-   "eps_next": 107.838,
-   "eps_5y": 127.727,
-   "growth_used": 0.0693,
-   "per_median": 14.3,
-   "per_p90": 21.1,
+   "eps_cur": 101.441,
+   "eps_next": 107.021,
+   "eps_5y": 122.495,
+   "growth_used": 0.055,
+   "per_median": 13.8,
+   "per_p90": 19.6,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.11,
+  "cash_to_debt": 0.02,
   "debt_to_equity": 208.9,
   "current_ratio": 2.9,
   "fcf_positive": false,

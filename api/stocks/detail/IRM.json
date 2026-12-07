@@ -1,6 +1,6 @@
 {
  "sector": "Real Estate",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
   "sector_per_median": null,
   "sector_per_p90": null,
@@ -9,21 +9,21 @@
  },
  "forecast": {
   "revenue": {
-   "cur_year": 8036662330.0,
-   "next_year": 8756208790.0
+   "cur_year": 8012379150.0,
+   "next_year": 8743766040.0
   },
   "eps": {
-   "cur_year": 2.48246,
-   "next_year": 2.7297
+   "cur_year": 2.51699,
+   "next_year": 2.71601
   },
   "growth": {
-   "next_year": 0.0996,
+   "next_year": 0.0791,
    "long_term": null
   },
   "price_target": {
-   "mean": 144.0,
+   "mean": 138.72726,
    "high": 155.0,
-   "low": 132.0
+   "low": 124.0
   },
   "ex_dividend_date": "2026-12-15",
   "ex_dividend_schedule": [
@@ -38,7 +38,7 @@
  "financial_health": {
   "cash_to_debt": 0.01,
   "debt_to_equity": null,
-  "current_ratio": 0.73,
+  "current_ratio": 0.56,
   "fcf_positive": false,
   "flags": [
    "現金薄",

@@ -1,29 +1,29 @@
 {
  "sector": "日本-自動車・輸送機",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 19.4,
-  "sector_per_p90": 20.3,
-  "sector_pbr_median": 0.97,
-  "sector_pbr_p90": 1.34
+  "sector_per_median": 10.1,
+  "sector_per_p90": 19.9,
+  "sector_pbr_median": 1.1,
+  "sector_pbr_p90": 1.48
  },
  "forecast": {
   "revenue": {
-   "cur_year": 23643423237440.0,
-   "next_year": 24178413116250.0
+   "cur_year": 23843272418630.0,
+   "next_year": 24280180240840.0
   },
   "eps": {
-   "cur_year": 156.33423,
-   "next_year": 219.7501
+   "cur_year": 174.46486,
+   "next_year": 237.77068
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 1812.5,
-   "high": 2200.0,
-   "low": 1400.0
+   "mean": 1911.875,
+   "high": 2350.0,
+   "low": 1500.0
   },
   "ex_dividend_date": "2027-03-31",
   "ex_dividend_schedule": [
@@ -34,34 +34,34 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 3032.88,
-   "mid": 3032.88,
-   "high": 3173.58
+   "low": 1762.1,
+   "mid": 1762.1,
+   "high": 3471.85
   },
   "y1": {
-   "low": 4263.15,
-   "mid": 4263.15,
-   "high": 4460.93
+   "low": 2401.48,
+   "mid": 2401.48,
+   "high": 4731.64
   },
   "y5": {
-   "low": 9708.94,
-   "mid": 11596.79,
-   "high": 13484.64
+   "low": 9646.37,
+   "mid": 11522.06,
+   "high": 13397.74
   },
   "assumptions": {
-   "eps_cur": 156.334,
-   "eps_next": 219.75,
-   "eps_5y": 539.385,
-   "growth_used": 0.4056,
-   "per_median": 19.4,
-   "per_p90": 20.3,
+   "eps_cur": 174.465,
+   "eps_next": 237.771,
+   "eps_5y": 535.91,
+   "growth_used": 0.3629,
+   "per_median": 10.1,
+   "per_p90": 19.9,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.38,
-  "debt_to_equity": 113.8,
-  "current_ratio": 1.29,
+  "cash_to_debt": 0.39,
+  "debt_to_equity": 117.3,
+  "current_ratio": 1.32,
   "fcf_positive": true,
   "flags": [],
   "level": "ok"

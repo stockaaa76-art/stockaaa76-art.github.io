@@ -1,28 +1,28 @@
 {
  "sector": "日本-エンタメ・ゲーム",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 23.5,
-  "sector_per_p90": 51.7,
-  "sector_pbr_median": 3.06,
-  "sector_pbr_p90": 5.51
+  "sector_per_median": 26.9,
+  "sector_per_p90": 241.1,
+  "sector_pbr_median": 3.29,
+  "sector_pbr_p90": 6.07
  },
  "forecast": {
   "revenue": {
-   "cur_year": 511908368720.0,
-   "next_year": 522457316450.0
+   "cur_year": 522724444270.0,
+   "next_year": 534069402750.0
   },
   "eps": {
-   "cur_year": 141.75468,
-   "next_year": 142.6793
+   "cur_year": 161.38808,
+   "next_year": 146.02956
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 2970.6667,
-   "high": 3600.0,
+   "mean": 3021.2222,
+   "high": 3800.0,
    "low": 2270.0
   },
   "ex_dividend_date": "2027-03-30",
@@ -34,34 +34,34 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 2835.09,
-   "mid": 3331.23,
-   "high": 7328.72
+   "low": 3227.76,
+   "mid": 4341.34,
+   "high": 38910.67
   },
   "y1": {
-   "low": 2853.59,
-   "mid": 3352.96,
-   "high": 7376.52
+   "low": 2920.59,
+   "mid": 3928.2,
+   "high": 35207.73
   },
   "y5": {
-   "low": 2610.36,
-   "mid": 3117.93,
-   "high": 3625.5
+   "low": 2055.6,
+   "mid": 2455.3,
+   "high": 2855.0
   },
   "assumptions": {
-   "eps_cur": 141.755,
-   "eps_next": 142.679,
-   "eps_5y": 145.02,
-   "growth_used": 0.0065,
-   "per_median": 23.5,
-   "per_p90": 51.7,
+   "eps_cur": 161.388,
+   "eps_next": 146.03,
+   "eps_5y": 114.2,
+   "growth_used": -0.0952,
+   "per_median": 26.9,
+   "per_p90": 241.1,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 17.06,
-  "debt_to_equity": 4.5,
-  "current_ratio": 5.85,
+  "cash_to_debt": 26.52,
+  "debt_to_equity": 3.9,
+  "current_ratio": 2.09,
   "fcf_positive": true,
   "flags": [],
   "level": "ok"

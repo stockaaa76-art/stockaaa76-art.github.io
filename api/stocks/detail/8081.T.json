@@ -1,11 +1,11 @@
 {
  "sector": "Industrials",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 22.0,
-  "sector_per_p90": 39.3,
-  "sector_pbr_median": 2.17,
-  "sector_pbr_p90": 8.87
+  "sector_per_median": 16.3,
+  "sector_per_p90": 40.3,
+  "sector_pbr_median": 1.74,
+  "sector_pbr_p90": 9.36
  },
  "forecast": {
   "revenue": {
@@ -36,8 +36,8 @@
  "financial_health": {
   "cash_to_debt": null,
   "debt_to_equity": null,
-  "current_ratio": 2.03,
-  "fcf_positive": null,
+  "current_ratio": 2.05,
+  "fcf_positive": true,
   "flags": [],
   "level": "ok"
  }

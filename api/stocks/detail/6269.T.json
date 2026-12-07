@@ -1,6 +1,6 @@
 {
  "sector": "Energy",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
   "sector_per_median": null,
   "sector_per_p90": null,
@@ -9,11 +9,11 @@
  },
  "forecast": {
   "revenue": {
-   "cur_year": 740574442500.0,
+   "cur_year": 731263000000.0,
    "next_year": 752308855000.0
   },
   "eps": {
-   "cur_year": 899.0936,
+   "cur_year": 908.323,
    "next_year": 958.3169
   },
   "growth": {
@@ -34,9 +34,9 @@
  },
  "theoretical_price": null,
  "financial_health": {
-  "cash_to_debt": 4.55,
-  "debt_to_equity": 25.1,
-  "current_ratio": 0.99,
+  "cash_to_debt": 5.1,
+  "debt_to_equity": 18.8,
+  "current_ratio": 1.0,
   "fcf_positive": true,
   "flags": [
    "流動性難"

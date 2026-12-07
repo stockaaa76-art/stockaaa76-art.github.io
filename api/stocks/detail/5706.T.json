@@ -1,19 +1,19 @@
 {
  "sector": "日本-鉄鋼・非鉄",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 12.4,
-  "sector_per_p90": 41.3,
-  "sector_pbr_median": 1.84,
-  "sector_pbr_p90": 10.67
+  "sector_per_median": 10.6,
+  "sector_per_p90": 19.0,
+  "sector_pbr_median": 1.58,
+  "sector_pbr_p90": 5.58
  },
  "forecast": {
   "revenue": {
-   "cur_year": 862284496030.0,
-   "next_year": 903259780560.0
+   "cur_year": 842513308040.0,
+   "next_year": 894073802510.0
   },
   "eps": {
-   "cur_year": 155.50616,
+   "cur_year": 145.0325,
    "next_year": 176.33745
   },
   "growth": {
@@ -21,8 +21,8 @@
    "long_term": null
   },
   "price_target": {
-   "mean": 4530.0,
-   "high": 6890.0,
+   "mean": 4531.0,
+   "high": 6900.0,
    "low": 3200.0
   },
   "ex_dividend_date": "2027-03-31",
@@ -34,35 +34,35 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 1928.28,
-   "mid": 1928.28,
-   "high": 6422.4
+   "low": 1537.34,
+   "mid": 1537.34,
+   "high": 2755.62
   },
   "y1": {
-   "low": 2186.58,
-   "mid": 2186.58,
-   "high": 7282.74
+   "low": 1869.18,
+   "mid": 1869.18,
+   "high": 3350.41
   },
   "y5": {
-   "low": 4374.4,
-   "mid": 5224.97,
-   "high": 6075.55
+   "low": 5254.97,
+   "mid": 6276.77,
+   "high": 7298.57
   },
   "assumptions": {
-   "eps_cur": 155.506,
+   "eps_cur": 145.032,
    "eps_next": 176.337,
-   "eps_5y": 243.022,
-   "growth_used": 0.134,
-   "per_median": 12.4,
-   "per_p90": 41.3,
+   "eps_5y": 291.943,
+   "growth_used": 0.2158,
+   "per_median": 10.6,
+   "per_p90": 19.0,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.45,
-  "debt_to_equity": 27.8,
-  "current_ratio": 2.42,
-  "fcf_positive": null,
+  "cash_to_debt": 0.49,
+  "debt_to_equity": 28.0,
+  "current_ratio": 2.33,
+  "fcf_positive": true,
   "flags": [],
   "level": "ok"
  }

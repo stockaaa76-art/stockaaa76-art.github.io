@@ -1,28 +1,28 @@
 {
  "sector": "米-生活必需品",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 30.5,
-  "sector_per_p90": 48.8,
-  "sector_pbr_median": 9.99,
-  "sector_pbr_p90": 12.53
+  "sector_per_median": 28.2,
+  "sector_per_p90": 52.7,
+  "sector_pbr_median": 10.03,
+  "sector_pbr_p90": 13.68
  },
  "forecast": {
   "revenue": {
-   "cur_year": 43578347770.0,
-   "next_year": 45653371470.0
+   "cur_year": 43627292650.0,
+   "next_year": 45628550520.0
   },
   "eps": {
-   "cur_year": 8.35348,
-   "next_year": 9.05754
+   "cur_year": 8.3455,
+   "next_year": 9.008
   },
   "growth": {
-   "next_year": 0.084300004,
+   "next_year": 0.0794,
    "long_term": null
   },
   "price_target": {
-   "mean": 210.8,
-   "high": 230.0,
+   "mean": 212.0625,
+   "high": 240.0,
    "low": 175.0
   },
   "ex_dividend_date": "2027-01-08",
@@ -36,27 +36,27 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 167.07,
-   "mid": 254.78,
-   "high": 407.65
+   "low": 166.91,
+   "mid": 235.34,
+   "high": 439.81
   },
   "y1": {
-   "low": 181.15,
-   "mid": 276.25,
-   "high": 442.01
+   "low": 180.16,
+   "mid": 254.03,
+   "high": 474.72
   },
   "y5": {
-   "low": 200.14,
-   "mid": 239.05,
-   "high": 277.97
+   "low": 196.75,
+   "mid": 235.0,
+   "high": 273.26
   },
   "assumptions": {
-   "eps_cur": 8.353,
-   "eps_next": 9.058,
-   "eps_5y": 11.119,
-   "growth_used": 0.0843,
-   "per_median": 30.5,
-   "per_p90": 48.8,
+   "eps_cur": 8.345,
+   "eps_next": 9.008,
+   "eps_5y": 10.93,
+   "growth_used": 0.0794,
+   "per_median": 28.2,
+   "per_p90": 52.7,
    "per_terminal": "18-25"
   }
  },

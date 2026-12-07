@@ -1,69 +1,69 @@
 {
  "sector": "米-一般消費財",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 21.0,
-  "sector_per_p90": 439.4,
-  "sector_pbr_median": 4.23,
-  "sector_pbr_p90": 19.77
+  "sector_per_median": 22.5,
+  "sector_per_p90": 451.3,
+  "sector_pbr_median": 4.48,
+  "sector_pbr_p90": 19.64
  },
  "forecast": {
   "revenue": {
-   "cur_year": 28147785660.0,
-   "next_year": 28867584910.0
+   "cur_year": 27868724200.0,
+   "next_year": 28043212290.0
   },
   "eps": {
-   "cur_year": 12.88163,
-   "next_year": 13.72926
+   "cur_year": 12.93596,
+   "next_year": 13.64071
   },
   "growth": {
-   "next_year": 0.065799996,
+   "next_year": 0.0545,
    "long_term": null
   },
   "price_target": {
-   "mean": 291.75,
-   "high": 390.0,
+   "mean": 297.9655,
+   "high": 360.0,
    "low": 230.0
   },
-  "ex_dividend_date": "2026-12-01",
+  "ex_dividend_date": "2027-03-02",
   "ex_dividend_schedule": [
-   "2026-12-01",
    "2027-03-02",
    "2027-06-01",
-   "2027-08-31"
+   "2027-08-31",
+   "2027-11-30"
   ],
   "dividend_frequency": "四半期"
  },
  "theoretical_price": {
   "now": {
-   "low": 257.63,
-   "mid": 270.51,
-   "high": 5660.19
+   "low": 258.72,
+   "mid": 291.06,
+   "high": 5838.0
   },
   "y1": {
-   "low": 274.59,
-   "mid": 288.31,
-   "high": 6032.64
+   "low": 272.81,
+   "mid": 306.92,
+   "high": 6156.05
   },
   "y5": {
-   "low": 290.29,
-   "mid": 346.74,
-   "high": 403.18
+   "low": 280.7,
+   "mid": 335.28,
+   "high": 389.86
   },
   "assumptions": {
-   "eps_cur": 12.882,
-   "eps_next": 13.729,
-   "eps_5y": 16.127,
-   "growth_used": 0.0658,
-   "per_median": 21.0,
-   "per_p90": 439.4,
+   "eps_cur": 12.936,
+   "eps_next": 13.641,
+   "eps_5y": 15.594,
+   "growth_used": 0.0545,
+   "per_median": 22.5,
+   "per_p90": 451.3,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
   "cash_to_debt": 0.02,
   "debt_to_equity": null,
-  "current_ratio": 1.08,
+  "current_ratio": 1.23,
   "fcf_positive": true,
   "flags": [
    "現金薄"

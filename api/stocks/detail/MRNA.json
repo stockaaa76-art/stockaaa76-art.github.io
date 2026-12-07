@@ -1,38 +1,40 @@
 {
  "sector": "Healthcare",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 28.0,
-  "sector_per_p90": 39.2,
-  "sector_pbr_median": 7.3,
-  "sector_pbr_p90": 13.08
+  "sector_per_median": 22.4,
+  "sector_per_p90": 41.9,
+  "sector_pbr_median": 5.85,
+  "sector_pbr_p90": 14.97
  },
  "forecast": {
   "revenue": {
-   "cur_year": 2101977460.0,
-   "next_year": 2443741010.0
+   "cur_year": 2412661570.0,
+   "next_year": 2695619520.0
   },
   "eps": {
-   "cur_year": -8.4936,
-   "next_year": -4.89741
+   "cur_year": -7.24458,
+   "next_year": -4.33037
   },
   "growth": {
-   "next_year": 0.4627,
+   "next_year": 0.4415,
    "long_term": null
   },
   "price_target": {
-   "mean": 138.36842,
-   "high": 251.0,
+   "mean": 166.36842,
+   "high": 305.0,
    "low": 45.0
   }
  },
  "theoretical_price": null,
  "financial_health": {
-  "cash_to_debt": 3.99,
-  "debt_to_equity": 19.0,
-  "current_ratio": 2.29,
-  "fcf_positive": true,
-  "flags": [],
-  "level": "ok"
+  "cash_to_debt": 1.22,
+  "debt_to_equity": 61.9,
+  "current_ratio": 3.62,
+  "fcf_positive": false,
+  "flags": [
+   "FCF赤字"
+  ],
+  "level": "watch"
  }
 }

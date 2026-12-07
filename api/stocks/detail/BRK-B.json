@@ -1,61 +1,61 @@
 {
  "sector": "米-金融",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 14.1,
-  "sector_per_p90": 33.6,
-  "sector_pbr_median": 2.55,
-  "sector_pbr_p90": 21.23
+  "sector_per_median": 13.5,
+  "sector_per_p90": 35.1,
+  "sector_pbr_median": 2.47,
+  "sector_pbr_p90": 22.48
  },
  "forecast": {
   "revenue": {
-   "cur_year": 390271050000.0,
-   "next_year": 415344400000.0
+   "cur_year": 419516750000.0,
+   "next_year": 422997500000.0
   },
   "eps": {
-   "cur_year": 22.47001,
-   "next_year": 22.43148
+   "cur_year": 22.72563,
+   "next_year": 22.81662
   },
   "growth": {
-   "next_year": -0.0017,
+   "next_year": 0.004,
    "long_term": null
   },
   "price_target": {
-   "mean": 555.6667,
+   "mean": 564.6667,
    "high": 628.0,
    "low": 510.0
   }
  },
  "theoretical_price": {
   "now": {
-   "low": 316.83,
-   "mid": 316.83,
-   "high": 754.99
+   "low": 306.8,
+   "mid": 306.8,
+   "high": 797.67
   },
   "y1": {
-   "low": 316.28,
-   "mid": 316.28,
-   "high": 753.7
+   "low": 308.02,
+   "mid": 308.02,
+   "high": 800.86
   },
   "y5": {
-   "low": 402.06,
-   "mid": 480.24,
-   "high": 558.42
+   "low": 414.82,
+   "mid": 495.48,
+   "high": 576.14
   },
   "assumptions": {
-   "eps_cur": 22.47,
-   "eps_next": 22.431,
-   "eps_5y": 22.337,
-   "growth_used": -0.0017,
-   "per_median": 14.1,
-   "per_p90": 33.6,
+   "eps_cur": 22.726,
+   "eps_next": 22.817,
+   "eps_5y": 23.046,
+   "growth_used": 0.004,
+   "per_median": 13.5,
+   "per_p90": 35.1,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 2.84,
+  "cash_to_debt": 2.89,
   "debt_to_equity": 17.1,
-  "current_ratio": 2.89,
+  "current_ratio": 2.62,
   "fcf_positive": true,
   "flags": [],
   "level": "ok"

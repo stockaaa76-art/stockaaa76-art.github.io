@@ -1,29 +1,29 @@
 {
  "sector": "Basic Materials",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 17.4,
-  "sector_per_p90": 45.0,
-  "sector_pbr_median": 1.2,
-  "sector_pbr_p90": 3.63
+  "sector_per_median": 17.2,
+  "sector_per_p90": 45.8,
+  "sector_pbr_median": 1.1,
+  "sector_pbr_p90": 3.37
  },
  "forecast": {
   "revenue": {
-   "cur_year": 881527272730.0,
-   "next_year": 891218181820.0
+   "cur_year": 876881818180.0,
+   "next_year": 890909090910.0
   },
   "eps": {
-   "cur_year": 289.1878,
-   "next_year": 316.3053
+   "cur_year": 311.881,
+   "next_year": 320.35632
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 5268.1816,
-   "high": 6400.0,
-   "low": 3900.0
+   "mean": 4831.8184,
+   "high": 6200.0,
+   "low": 3650.0
   },
   "ex_dividend_date": "2027-03-31",
   "ex_dividend_schedule": [
@@ -34,36 +34,38 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 5031.87,
-   "mid": 5031.87,
-   "high": 13013.45
+   "low": 5364.35,
+   "mid": 5364.35,
+   "high": 14284.15
   },
   "y1": {
-   "low": 5503.71,
-   "mid": 5503.71,
-   "high": 14233.74
+   "low": 5510.13,
+   "mid": 5510.13,
+   "high": 14672.32
   },
   "y5": {
-   "low": 7147.04,
-   "mid": 8536.74,
-   "high": 9926.45
+   "low": 6168.01,
+   "mid": 7367.35,
+   "high": 8566.69
   },
   "assumptions": {
-   "eps_cur": 289.188,
-   "eps_next": 316.305,
-   "eps_5y": 397.058,
-   "growth_used": 0.0938,
-   "per_median": 17.4,
-   "per_p90": 45.0,
+   "eps_cur": 311.881,
+   "eps_next": 320.356,
+   "eps_5y": 342.667,
+   "growth_used": 0.0272,
+   "per_median": 17.2,
+   "per_p90": 45.8,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.3,
-  "debt_to_equity": 31.3,
-  "current_ratio": 1.91,
-  "fcf_positive": null,
-  "flags": [],
-  "level": "ok"
+  "cash_to_debt": 0.29,
+  "debt_to_equity": 30.0,
+  "current_ratio": 2.08,
+  "fcf_positive": true,
+  "flags": [
+   "現金薄"
+  ],
+  "level": "watch"
  }
 }

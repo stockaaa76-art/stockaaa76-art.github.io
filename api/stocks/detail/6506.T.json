@@ -1,29 +1,29 @@
 {
  "sector": "日本-機械",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 24.0,
-  "sector_per_p90": 39.0,
-  "sector_pbr_median": 1.84,
-  "sector_pbr_p90": 3.62
+  "sector_per_median": 17.7,
+  "sector_per_p90": 33.1,
+  "sector_pbr_median": 1.76,
+  "sector_pbr_p90": 3.16
  },
  "forecast": {
   "revenue": {
-   "cur_year": 593851324760.0,
-   "next_year": 648222839170.0
+   "cur_year": 596999619520.0,
+   "next_year": 655687435280.0
   },
   "eps": {
-   "cur_year": 175.92393,
-   "next_year": 222.58688
+   "cur_year": 178.71307,
+   "next_year": 226.42656
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 5998.3335,
+   "mean": 5662.222,
    "high": 7500.0,
-   "low": 4800.0
+   "low": 4400.0
   },
   "ex_dividend_date": "2027-02-26",
   "ex_dividend_schedule": [
@@ -34,27 +34,27 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 3518.48,
-   "mid": 4222.17,
-   "high": 6861.03
+   "low": 3163.22,
+   "mid": 3163.22,
+   "high": 5915.4
   },
   "y1": {
-   "low": 4451.74,
-   "mid": 5342.09,
-   "high": 8680.89
+   "low": 4007.75,
+   "mid": 4007.75,
+   "high": 7494.72
   },
   "y5": {
-   "low": 7378.52,
-   "mid": 8813.24,
-   "high": 10247.95
+   "low": 7533.58,
+   "mid": 8998.45,
+   "high": 10463.31
   },
   "assumptions": {
-   "eps_cur": 175.924,
-   "eps_next": 222.587,
-   "eps_5y": 409.918,
-   "growth_used": 0.2652,
-   "per_median": 24.0,
-   "per_p90": 39.0,
+   "eps_cur": 178.713,
+   "eps_next": 226.427,
+   "eps_5y": 418.532,
+   "growth_used": 0.267,
+   "per_median": 17.7,
+   "per_p90": 33.1,
    "per_terminal": "18-25"
   }
  },

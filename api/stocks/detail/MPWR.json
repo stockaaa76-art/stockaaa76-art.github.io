@@ -1,28 +1,28 @@
 {
  "sector": "Technology",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 31.4,
-  "sector_per_p90": 59.4,
-  "sector_pbr_median": 4.3,
-  "sector_pbr_p90": 19.34
+  "sector_per_median": 23.9,
+  "sector_per_p90": 58.3,
+  "sector_pbr_median": 3.59,
+  "sector_pbr_p90": 17.65
  },
  "forecast": {
   "revenue": {
-   "cur_year": 4335745070.0,
-   "next_year": 6425606140.0
+   "cur_year": 4343611730.0,
+   "next_year": 6575332870.0
   },
   "eps": {
-   "cur_year": 29.24781,
-   "next_year": 44.18892
+   "cur_year": 29.23958,
+   "next_year": 46.64835
   },
   "growth": {
-   "next_year": 0.5108,
+   "next_year": 0.59540004,
    "long_term": null
   },
   "price_target": {
-   "mean": 1822.6,
-   "high": 2100.0,
+   "mean": 1831.3572,
+   "high": 2163.0,
    "low": 1500.0
   },
   "ex_dividend_date": "2026-12-31",
@@ -36,35 +36,35 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 584.96,
-   "mid": 918.38,
-   "high": 1737.32
+   "low": 584.79,
+   "mid": 698.83,
+   "high": 1704.67
   },
   "y1": {
-   "low": 883.78,
-   "mid": 1387.53,
-   "high": 2624.82
+   "low": 932.97,
+   "mid": 1114.9,
+   "high": 2719.6
   },
   "y5": {
-   "low": 2324.33,
-   "mid": 2776.28,
-   "high": 3228.23
+   "low": 2323.67,
+   "mid": 2775.5,
+   "high": 3227.32
   },
   "assumptions": {
-   "eps_cur": 29.248,
-   "eps_next": 44.189,
-   "eps_5y": 129.129,
+   "eps_cur": 29.24,
+   "eps_next": 46.648,
+   "eps_5y": 129.093,
    "growth_used": 0.5,
-   "per_median": 31.4,
-   "per_p90": 59.4,
+   "per_median": 23.9,
+   "per_p90": 58.3,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": null,
-  "debt_to_equity": null,
+  "cash_to_debt": 51.06,
+  "debt_to_equity": 0.6,
   "current_ratio": 3.7,
-  "fcf_positive": null,
+  "fcf_positive": true,
   "flags": [],
   "level": "ok"
  }

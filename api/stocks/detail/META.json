@@ -1,29 +1,29 @@
 {
  "sector": "米-通信・メディア",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 14.6,
-  "sector_per_p90": 22.9,
-  "sector_pbr_median": 5.19,
-  "sector_pbr_p90": 8.7
+  "sector_per_median": 14.8,
+  "sector_per_p90": 23.1,
+  "sector_pbr_median": 5.25,
+  "sector_pbr_p90": 8.13
  },
  "forecast": {
   "revenue": {
-   "cur_year": 256875736220.0,
-   "next_year": 312411418640.0
+   "cur_year": 256909699760.0,
+   "next_year": 313291307170.0
   },
   "eps": {
-   "cur_year": 29.12343,
-   "next_year": 33.92516
+   "cur_year": 29.00527,
+   "next_year": 33.79662
   },
   "growth": {
-   "next_year": 0.19049999,
+   "next_year": 0.21120001,
    "long_term": null
   },
   "price_target": {
-   "mean": 848.3765,
+   "mean": 844.2607,
    "high": 1050.0,
-   "low": 629.06
+   "low": 685.0
   },
   "ex_dividend_date": "2026-12-21",
   "ex_dividend_schedule": [
@@ -36,27 +36,27 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 425.2,
-   "mid": 425.2,
-   "high": 666.93
+   "low": 429.28,
+   "mid": 429.28,
+   "high": 670.02
   },
   "y1": {
-   "low": 495.31,
-   "mid": 495.31,
-   "high": 776.89
+   "low": 500.19,
+   "mid": 500.19,
+   "high": 780.7
   },
   "y5": {
-   "low": 977.13,
-   "mid": 1167.13,
-   "high": 1357.13
+   "low": 1036.33,
+   "mid": 1237.84,
+   "high": 1439.35
   },
   "assumptions": {
-   "eps_cur": 29.123,
-   "eps_next": 33.925,
-   "eps_5y": 54.285,
-   "growth_used": 0.1905,
-   "per_median": 14.6,
-   "per_p90": 22.9,
+   "eps_cur": 29.005,
+   "eps_next": 33.797,
+   "eps_5y": 57.574,
+   "growth_used": 0.2112,
+   "per_median": 14.8,
+   "per_p90": 23.1,
    "per_terminal": "18-25"
   }
  },

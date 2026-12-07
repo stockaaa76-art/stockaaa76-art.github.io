@@ -1,211 +1,211 @@
 {
- "generated_at": "2026-11-02 01:35",
- "month": "2026-11",
+ "generated_at": "2026-12-07 03:21",
+ "month": "2026-12",
  "n_tickers": 332,
  "note": "予測ユニバースの業種別 PER/PBR 分布（月次）。外れ値は除外（PER>500・PBR>50・マイナスを除く）。⚠️中央値との比較は割安/割高の目安であって、将来リターンの予測ではない（BT未検証）。",
  "sectors": {
   "Technology": {
    "n": 42,
-   "per_median": 31.4,
-   "per_p90": 59.4,
-   "pbr_median": 4.3,
-   "pbr_p90": 19.34
+   "per_median": 23.9,
+   "per_p90": 58.3,
+   "pbr_median": 3.59,
+   "pbr_p90": 17.65
   },
   "Industrials": {
    "n": 25,
-   "per_median": 22.0,
-   "per_p90": 39.3,
-   "pbr_median": 2.17,
-   "pbr_p90": 8.87
+   "per_median": 16.3,
+   "per_p90": 40.3,
+   "pbr_median": 1.74,
+   "pbr_p90": 9.36
   },
   "日本-電機・精密・半導体": {
    "n": 15,
-   "per_median": 26.8,
-   "per_p90": 51.3,
-   "pbr_median": 2.8,
-   "pbr_p90": 14.8
+   "per_median": 24.2,
+   "per_p90": 46.9,
+   "pbr_median": 2.75,
+   "pbr_p90": 13.73
   },
   "米-テクノロジー": {
    "n": 13,
-   "per_median": 25.9,
-   "per_p90": 128.8,
-   "pbr_median": 8.32,
-   "pbr_p90": 45.26
+   "per_median": 23.1,
+   "per_p90": 96.4,
+   "pbr_median": 7.27,
+   "pbr_p90": 38.17
+  },
+  "Basic Materials": {
+   "n": 10,
+   "per_median": 17.2,
+   "per_p90": 45.8,
+   "pbr_median": 1.1,
+   "pbr_p90": 3.37
   },
   "米-ヘルスケア": {
    "n": 9,
-   "per_median": 38.4,
-   "per_p90": 46.0,
-   "pbr_median": 3.6,
-   "pbr_p90": 31.37
-  },
-  "Basic Materials": {
-   "n": 9,
-   "per_median": 17.4,
-   "per_p90": 45.0,
-   "pbr_median": 1.2,
-   "pbr_p90": 3.63
+   "per_median": 38.5,
+   "per_p90": 46.2,
+   "pbr_median": 3.52,
+   "pbr_p90": 31.52
   },
   "日本-銀行・金融": {
    "n": 8,
-   "per_median": 14.2,
-   "per_p90": 19.6,
-   "pbr_median": 1.5,
+   "per_median": 13.3,
+   "per_p90": 16.2,
+   "pbr_median": 1.48,
    "pbr_p90": 1.69
+  },
+  "日本-エンタメ・ゲーム": {
+   "n": 8,
+   "per_median": 26.9,
+   "per_p90": 241.1,
+   "pbr_median": 3.29,
+   "pbr_p90": 6.07
   },
   "米-通信・メディア": {
    "n": 8,
-   "per_median": 14.6,
-   "per_p90": 22.9,
-   "pbr_median": 5.19,
-   "pbr_p90": 8.7
+   "per_median": 14.8,
+   "per_p90": 23.1,
+   "pbr_median": 5.25,
+   "pbr_p90": 8.13
   },
   "米-一般消費財": {
    "n": 8,
-   "per_median": 21.0,
-   "per_p90": 439.4,
-   "pbr_median": 4.23,
-   "pbr_p90": 19.77
+   "per_median": 22.5,
+   "per_p90": 451.3,
+   "pbr_median": 4.48,
+   "pbr_p90": 19.64
   },
   "米-金融": {
    "n": 8,
-   "per_median": 14.1,
-   "per_p90": 33.6,
-   "pbr_median": 2.55,
-   "pbr_p90": 21.23
+   "per_median": 13.5,
+   "per_p90": 35.1,
+   "pbr_median": 2.47,
+   "pbr_p90": 22.48
   },
   "米-エネルギー": {
    "n": 8,
-   "per_median": 17.3,
-   "per_p90": 26.1,
-   "pbr_median": 3.04,
-   "pbr_p90": 6.6
+   "per_median": 14.5,
+   "per_p90": 23.5,
+   "pbr_median": 2.74,
+   "pbr_p90": 4.46
   },
   "日本-素材・化学": {
    "n": 7,
-   "per_median": 18.8,
-   "per_p90": 33.5,
-   "pbr_median": 1.07,
-   "pbr_p90": 4.17
-  },
-  "日本-エンタメ・ゲーム": {
-   "n": 7,
-   "per_median": 23.5,
-   "per_p90": 51.7,
-   "pbr_median": 3.06,
-   "pbr_p90": 5.51
+   "per_median": 18.0,
+   "per_p90": 27.2,
+   "pbr_median": 1.23,
+   "pbr_p90": 3.44
   },
   "日本-医薬品": {
    "n": 7,
-   "per_median": 21.3,
-   "per_p90": 299.8,
-   "pbr_median": 1.95,
-   "pbr_p90": 5.41
+   "per_median": 19.6,
+   "per_p90": 330.2,
+   "pbr_median": 2.09,
+   "pbr_p90": 5.88
   },
   "日本-機械": {
    "n": 7,
-   "per_median": 24.0,
-   "per_p90": 39.0,
-   "pbr_median": 1.84,
-   "pbr_p90": 3.62
+   "per_median": 17.7,
+   "per_p90": 33.1,
+   "pbr_median": 1.76,
+   "pbr_p90": 3.16
   },
   "米-生活必需品": {
    "n": 7,
-   "per_median": 30.5,
-   "per_p90": 48.8,
-   "pbr_median": 9.99,
-   "pbr_p90": 12.53
+   "per_median": 28.2,
+   "per_p90": 52.7,
+   "pbr_median": 10.03,
+   "pbr_p90": 13.68
   },
   "日本-不動産": {
    "n": 7,
-   "per_median": 14.3,
-   "per_p90": 21.1,
-   "pbr_median": 1.32,
-   "pbr_p90": 1.69
+   "per_median": 13.8,
+   "per_p90": 19.6,
+   "pbr_median": 1.23,
+   "pbr_p90": 1.75
   },
   "日本-ヘルスケア": {
    "n": 7,
-   "per_median": 26.4,
-   "per_p90": 155.3,
-   "pbr_median": 2.4,
-   "pbr_p90": 8.93
+   "per_median": 25.2,
+   "per_p90": 188.2,
+   "pbr_median": 2.78,
+   "pbr_p90": 10.81
   },
   "日本-小売業": {
    "n": 7,
-   "per_median": 21.7,
-   "per_p90": 42.6,
-   "pbr_median": 1.91,
-   "pbr_p90": 8.1
-  },
-  "日本-金融（保険・証券）": {
-   "n": 7,
-   "per_median": 11.8,
-   "per_p90": 50.1,
-   "pbr_median": 1.19,
-   "pbr_p90": 2.02
+   "per_median": 22.3,
+   "per_p90": 45.2,
+   "pbr_median": 2.0,
+   "pbr_p90": 8.61
   },
   "日本-鉄鋼・非鉄": {
    "n": 7,
-   "per_median": 12.4,
-   "per_p90": 41.3,
-   "pbr_median": 1.84,
-   "pbr_p90": 10.67
+   "per_median": 10.6,
+   "per_p90": 19.0,
+   "pbr_median": 1.58,
+   "pbr_p90": 5.58
   },
   "日本-食品": {
    "n": 7,
-   "per_median": 18.6,
-   "per_p90": 35.4,
-   "pbr_median": 2.04,
-   "pbr_p90": 6.28
+   "per_median": 18.1,
+   "per_p90": 26.4,
+   "pbr_median": 2.1,
+   "pbr_p90": 5.34
   },
   "Consumer Cyclical": {
    "n": 7,
-   "per_median": 17.1,
-   "per_p90": 32.8,
-   "pbr_median": 2.5,
-   "pbr_p90": 9.13
+   "per_median": 12.8,
+   "per_p90": 34.8,
+   "pbr_median": 2.39,
+   "pbr_p90": 7.3
   },
   "日本-情報通信・サービス": {
    "n": 6,
-   "per_median": 19.9,
-   "per_p90": 45.9,
-   "pbr_median": 1.44,
-   "pbr_p90": 14.74
+   "per_median": 23.6,
+   "per_p90": 36.1,
+   "pbr_median": 1.47,
+   "pbr_p90": 12.85
   },
   "日本-商社・卸売": {
    "n": 6,
-   "per_median": 15.1,
-   "per_p90": 20.0,
-   "pbr_median": 1.82,
-   "pbr_p90": 2.35
+   "per_median": 14.7,
+   "per_p90": 18.6,
+   "pbr_median": 1.99,
+   "pbr_p90": 2.37
   },
   "日本-運輸・物流": {
    "n": 6,
-   "per_median": 14.5,
-   "per_p90": 47.8,
-   "pbr_median": 1.11,
-   "pbr_p90": 1.6
+   "per_median": 17.1,
+   "per_p90": 93.1,
+   "pbr_median": 1.33,
+   "pbr_p90": 1.81
   },
   "日本-電力・ガス": {
    "n": 6,
-   "per_median": 11.6,
-   "per_p90": 24.0,
-   "pbr_median": 0.82,
-   "pbr_p90": 1.23
+   "per_median": 12.5,
+   "per_p90": 23.4,
+   "pbr_median": 0.79,
+   "pbr_p90": 1.33
+  },
+  "日本-金融（保険・証券）": {
+   "n": 6,
+   "per_median": 12.8,
+   "per_p90": 71.4,
+   "pbr_median": 1.2,
+   "pbr_p90": 2.13
   },
   "日本-自動車・輸送機": {
    "n": 4,
-   "per_median": 19.4,
-   "per_p90": 20.3,
-   "pbr_median": 0.97,
-   "pbr_p90": 1.34
+   "per_median": 10.1,
+   "per_p90": 19.9,
+   "pbr_median": 1.1,
+   "pbr_p90": 1.48
   },
   "Healthcare": {
    "n": 4,
-   "per_median": 28.0,
-   "per_p90": 39.2,
-   "pbr_median": 7.3,
-   "pbr_p90": 13.08
+   "per_median": 22.4,
+   "per_p90": 41.9,
+   "pbr_median": 5.85,
+   "pbr_p90": 14.97
   }
  }
 }

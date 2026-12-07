@@ -1,27 +1,27 @@
 {
  "sector": "Consumer Cyclical",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 17.1,
-  "sector_per_p90": 32.8,
-  "sector_pbr_median": 2.5,
-  "sector_pbr_p90": 9.13
+  "sector_per_median": 12.8,
+  "sector_per_p90": 34.8,
+  "sector_pbr_median": 2.39,
+  "sector_pbr_p90": 7.3
  },
  "forecast": {
   "revenue": {
-   "cur_year": 669138285710.0,
-   "next_year": 700826666670.0
+   "cur_year": 668232500000.0,
+   "next_year": 701400000000.0
   },
   "eps": {
-   "cur_year": 423.9668,
-   "next_year": 458.13498
+   "cur_year": 446.89,
+   "next_year": 460.2394
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 7002.222,
+   "mean": 6646.6665,
    "high": 8200.0,
    "low": 5300.0
   },
@@ -34,38 +34,39 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 7249.83,
-   "mid": 7249.83,
-   "high": 13906.11
+   "low": 5720.19,
+   "mid": 5720.19,
+   "high": 15551.77
   },
   "y1": {
-   "low": 7834.11,
-   "mid": 7834.11,
-   "high": 15026.83
+   "low": 5891.06,
+   "mid": 5891.06,
+   "high": 16016.33
   },
   "y5": {
-   "low": 10034.39,
-   "mid": 11985.52,
-   "high": 13936.65
+   "low": 8920.09,
+   "mid": 10654.55,
+   "high": 12389.01
   },
   "assumptions": {
-   "eps_cur": 423.967,
-   "eps_next": 458.135,
-   "eps_5y": 557.466,
-   "growth_used": 0.0806,
-   "per_median": 17.1,
-   "per_p90": 32.8,
+   "eps_cur": 446.89,
+   "eps_next": 460.239,
+   "eps_5y": 495.56,
+   "growth_used": 0.0299,
+   "per_median": 12.8,
+   "per_p90": 34.8,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.28,
-  "debt_to_equity": 30.9,
-  "current_ratio": 1.52,
-  "fcf_positive": null,
+  "cash_to_debt": 0.24,
+  "debt_to_equity": 32.5,
+  "current_ratio": 1.66,
+  "fcf_positive": false,
   "flags": [
-   "現金薄"
+   "現金薄",
+   "FCF赤字"
   ],
-  "level": "watch"
+  "level": "alert"
  }
 }

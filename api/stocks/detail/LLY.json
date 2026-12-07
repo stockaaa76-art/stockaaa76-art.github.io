@@ -1,62 +1,62 @@
 {
  "sector": "米-ヘルスケア",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 38.4,
-  "sector_per_p90": 46.0,
-  "sector_pbr_median": 3.6,
-  "sector_pbr_p90": 31.37
+  "sector_per_median": 38.5,
+  "sector_per_p90": 46.2,
+  "sector_pbr_median": 3.52,
+  "sector_pbr_p90": 31.52
  },
  "forecast": {
   "revenue": {
-   "cur_year": 91654783150.0,
-   "next_year": 104831700600.0
+   "cur_year": 91799134240.0,
+   "next_year": 106922819940.0
   },
   "eps": {
-   "cur_year": 35.17341,
-   "next_year": 49.46488
+   "cur_year": 35.48566,
+   "next_year": 51.08293
   },
   "growth": {
-   "next_year": 0.4063,
+   "next_year": 0.4395,
    "long_term": null
   },
   "price_target": {
-   "mean": 1403.6427,
-   "high": 1650.0,
-   "low": 930.0
+   "mean": 1491.9231,
+   "high": 1720.0,
+   "low": 940.0
   },
-  "ex_dividend_date": "2026-11-13",
+  "ex_dividend_date": "2027-02-12",
   "ex_dividend_schedule": [
-   "2026-11-13",
    "2027-02-12",
    "2027-05-14",
-   "2027-08-13"
+   "2027-08-13",
+   "2027-11-12"
   ],
   "dividend_frequency": "四半期"
  },
  "theoretical_price": {
   "now": {
-   "low": 703.47,
-   "mid": 1350.66,
-   "high": 1617.98
+   "low": 709.71,
+   "mid": 1366.2,
+   "high": 1639.44
   },
   "y1": {
-   "low": 989.3,
-   "mid": 1899.45,
-   "high": 2275.38
+   "low": 1021.66,
+   "mid": 1966.69,
+   "high": 2360.03
   },
   "y5": {
-   "low": 2188.25,
-   "mid": 2613.75,
-   "high": 3039.24
+   "low": 2411.24,
+   "mid": 2880.09,
+   "high": 3348.94
   },
   "assumptions": {
-   "eps_cur": 35.173,
-   "eps_next": 49.465,
-   "eps_5y": 121.57,
-   "growth_used": 0.4063,
-   "per_median": 38.4,
-   "per_p90": 46.0,
+   "eps_cur": 35.486,
+   "eps_next": 51.083,
+   "eps_5y": 133.958,
+   "growth_used": 0.4395,
+   "per_median": 38.5,
+   "per_p90": 46.2,
    "per_terminal": "18-25"
   }
  },

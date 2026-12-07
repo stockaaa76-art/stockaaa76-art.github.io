@@ -1,69 +1,69 @@
 {
  "sector": "米-テクノロジー",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 25.9,
-  "sector_per_p90": 128.8,
-  "sector_pbr_median": 8.32,
-  "sector_pbr_p90": 45.26
+  "sector_per_median": 23.1,
+  "sector_per_p90": 96.4,
+  "sector_pbr_median": 7.27,
+  "sector_pbr_p90": 38.17
  },
  "forecast": {
   "revenue": {
-   "cur_year": 42871029270.0,
-   "next_year": 44862374450.0
+   "cur_year": 45380255020.0,
+   "next_year": 52365154320.0
   },
   "eps": {
-   "cur_year": 10.52469,
-   "next_year": 10.18637
+   "cur_year": 9.62328,
+   "next_year": 12.14303
   },
   "growth": {
-   "next_year": -0.0321,
+   "next_year": 0.2618,
    "long_term": null
   },
   "price_target": {
-   "mean": 196.3,
-   "high": 400.0,
+   "mean": 185.42857,
+   "high": 305.0,
    "low": 100.0
   },
-  "ex_dividend_date": "2026-12-03",
+  "ex_dividend_date": "2027-03-04",
   "ex_dividend_schedule": [
-   "2026-12-03",
    "2027-03-04",
    "2027-06-03",
-   "2027-09-02"
+   "2027-09-02",
+   "2027-12-02"
   ],
   "dividend_frequency": "四半期"
  },
  "theoretical_price": {
   "now": {
-   "low": 210.49,
-   "mid": 272.59,
-   "high": 1355.58
+   "low": 192.47,
+   "mid": 222.3,
+   "high": 927.68
   },
   "y1": {
-   "low": 203.73,
-   "mid": 263.83,
-   "high": 1312.0
+   "low": 242.86,
+   "mid": 280.5,
+   "high": 1170.59
   },
   "y5": {
-   "low": 169.08,
-   "mid": 201.95,
-   "high": 234.83
+   "low": 399.58,
+   "mid": 477.27,
+   "high": 554.97
   },
   "assumptions": {
-   "eps_cur": 10.525,
-   "eps_next": 10.186,
-   "eps_5y": 9.393,
-   "growth_used": -0.0321,
-   "per_median": 25.9,
-   "per_p90": 128.8,
+   "eps_cur": 9.623,
+   "eps_next": 12.143,
+   "eps_5y": 22.199,
+   "growth_used": 0.2618,
+   "per_median": 23.1,
+   "per_p90": 96.4,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.54,
-  "debt_to_equity": 55.2,
-  "current_ratio": 2.02,
+  "cash_to_debt": 0.48,
+  "debt_to_equity": 52.6,
+  "current_ratio": 1.86,
   "fcf_positive": true,
   "flags": [],
   "level": "ok"

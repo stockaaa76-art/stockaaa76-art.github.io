@@ -1,29 +1,29 @@
 {
  "sector": "日本-食品",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 18.6,
-  "sector_per_p90": 35.4,
-  "sector_pbr_median": 2.04,
-  "sector_pbr_p90": 6.28
+  "sector_per_median": 18.1,
+  "sector_per_p90": 26.4,
+  "sector_pbr_median": 2.1,
+  "sector_pbr_p90": 5.34
  },
  "forecast": {
   "revenue": {
-   "cur_year": 1740884157300.0,
-   "next_year": 1854367981280.0
+   "cur_year": 1749857264030.0,
+   "next_year": 1864932906100.0
   },
   "eps": {
-   "cur_year": 146.08018,
-   "next_year": 180.24156
+   "cur_year": 150.45715,
+   "next_year": 182.13942
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 6321.4287,
-   "high": 7300.0,
-   "low": 5800.0
+   "mean": 6057.143,
+   "high": 7200.0,
+   "low": 5100.0
   },
   "ex_dividend_date": "2027-03-31",
   "ex_dividend_schedule": [
@@ -34,34 +34,34 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 2717.09,
-   "mid": 2717.09,
-   "high": 5171.24
+   "low": 2723.27,
+   "mid": 2723.27,
+   "high": 3972.07
   },
   "y1": {
-   "low": 3352.49,
-   "mid": 3352.49,
-   "high": 6380.55
+   "low": 3296.72,
+   "mid": 3296.72,
+   "high": 4808.48
   },
   "y5": {
-   "low": 5585.84,
-   "mid": 6671.97,
-   "high": 7758.11
+   "low": 5365.55,
+   "mid": 6408.85,
+   "high": 7452.16
   },
   "assumptions": {
-   "eps_cur": 146.08,
-   "eps_next": 180.242,
-   "eps_5y": 310.324,
-   "growth_used": 0.2339,
-   "per_median": 18.6,
-   "per_p90": 35.4,
+   "eps_cur": 150.457,
+   "eps_next": 182.139,
+   "eps_5y": 298.086,
+   "growth_used": 0.2106,
+   "per_median": 18.1,
+   "per_p90": 26.4,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.35,
-  "debt_to_equity": 66.2,
-  "current_ratio": 1.45,
+  "cash_to_debt": 0.32,
+  "debt_to_equity": 59.9,
+  "current_ratio": 1.4,
   "fcf_positive": true,
   "flags": [],
   "level": "ok"

@@ -1,27 +1,27 @@
 {
  "sector": "米-金融",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 14.1,
-  "sector_per_p90": 33.6,
-  "sector_pbr_median": 2.55,
-  "sector_pbr_p90": 21.23
+  "sector_per_median": 13.5,
+  "sector_per_p90": 35.1,
+  "sector_pbr_median": 2.47,
+  "sector_pbr_p90": 22.48
  },
  "forecast": {
   "revenue": {
-   "cur_year": 82422447260.0,
-   "next_year": 86664537680.0
+   "cur_year": 82492812550.0,
+   "next_year": 86615045460.0
   },
   "eps": {
-   "cur_year": 12.91046,
-   "next_year": 13.68067
+   "cur_year": 12.90027,
+   "next_year": 13.62603
   },
   "growth": {
-   "next_year": 0.0592,
+   "next_year": 0.056799997,
    "long_term": null
   },
   "price_target": {
-   "mean": 211.31818,
+   "mean": 210.81818,
    "high": 262.0,
    "low": 185.0
   },
@@ -36,34 +36,34 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 182.04,
-   "mid": 182.04,
-   "high": 433.79
+   "low": 174.15,
+   "mid": 174.15,
+   "high": 452.8
   },
   "y1": {
-   "low": 192.9,
-   "mid": 192.9,
-   "high": 459.67
+   "low": 183.95,
+   "mid": 183.95,
+   "high": 478.27
   },
   "y5": {
-   "low": 284.6,
-   "mid": 339.93,
-   "high": 395.27
+   "low": 282.09,
+   "mid": 336.94,
+   "high": 391.79
   },
   "assumptions": {
-   "eps_cur": 12.91,
-   "eps_next": 13.681,
-   "eps_5y": 15.811,
-   "growth_used": 0.0592,
-   "per_median": 14.1,
-   "per_p90": 33.6,
+   "eps_cur": 12.9,
+   "eps_next": 13.626,
+   "eps_5y": 15.672,
+   "growth_used": 0.0568,
+   "per_median": 13.5,
+   "per_p90": 35.1,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 1.22,
-  "debt_to_equity": 517.3,
-  "current_ratio": null,
+  "cash_to_debt": 1.32,
+  "debt_to_equity": 489.8,
+  "current_ratio": 2.12,
   "fcf_positive": null,
   "flags": [
    "高レバレッジ"

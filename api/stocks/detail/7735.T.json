@@ -1,29 +1,29 @@
 {
  "sector": "日本-電機・精密・半導体",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 26.8,
-  "sector_per_p90": 51.3,
-  "sector_pbr_median": 2.8,
-  "sector_pbr_p90": 14.8
+  "sector_per_median": 24.2,
+  "sector_per_p90": 46.9,
+  "sector_pbr_median": 2.75,
+  "sector_pbr_p90": 13.73
  },
  "forecast": {
   "revenue": {
-   "cur_year": 750032523710.0,
-   "next_year": 904953019830.0
+   "cur_year": 747582201920.0,
+   "next_year": 918666983340.0
   },
   "eps": {
-   "cur_year": 633.5196,
-   "next_year": 838.74835
+   "cur_year": 621.6714,
+   "next_year": 850.71893
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 17337.5,
+   "mean": 14631.25,
    "high": 25000.0,
-   "low": 12500.0
+   "low": 7400.0
   },
   "ex_dividend_date": "2027-03-31",
   "ex_dividend_schedule": [
@@ -34,27 +34,27 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 12670.39,
-   "mid": 16978.33,
-   "high": 32499.56
+   "low": 12433.43,
+   "mid": 15044.45,
+   "high": 29156.39
   },
   "y1": {
-   "low": 16774.97,
-   "mid": 22478.46,
-   "high": 43027.79
+   "low": 17014.38,
+   "mid": 20587.4,
+   "high": 39898.72
   },
   "y5": {
-   "low": 31435.73,
-   "mid": 37548.23,
-   "high": 43660.73
+   "low": 34903.61,
+   "mid": 41690.42,
+   "high": 48477.24
   },
   "assumptions": {
-   "eps_cur": 633.52,
-   "eps_next": 838.748,
-   "eps_5y": 1746.429,
-   "growth_used": 0.324,
-   "per_median": 26.8,
-   "per_p90": 51.3,
+   "eps_cur": 621.671,
+   "eps_next": 850.719,
+   "eps_5y": 1939.09,
+   "growth_used": 0.3684,
+   "per_median": 24.2,
+   "per_p90": 46.9,
    "per_terminal": "18-25"
   }
  },

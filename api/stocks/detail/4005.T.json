@@ -1,29 +1,29 @@
 {
  "sector": "日本-素材・化学",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 18.8,
-  "sector_per_p90": 33.5,
-  "sector_pbr_median": 1.07,
-  "sector_pbr_p90": 4.17
+  "sector_per_median": 18.0,
+  "sector_per_p90": 27.2,
+  "sector_pbr_median": 1.23,
+  "sector_pbr_p90": 3.44
  },
  "forecast": {
   "revenue": {
-   "cur_year": 2478943482870.0,
-   "next_year": 2478122989650.0
+   "cur_year": 2476450000000.0,
+   "next_year": 2514087500000.0
   },
   "eps": {
-   "cur_year": 64.21238,
-   "next_year": 56.40407
+   "cur_year": 66.10369,
+   "next_year": 55.48474
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 667.7778,
+   "mean": 678.125,
    "high": 870.0,
-   "low": 500.0
+   "low": 540.0
   },
   "ex_dividend_date": "2027-03-31",
   "ex_dividend_schedule": [
@@ -34,34 +34,34 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 1207.19,
-   "mid": 1207.19,
-   "high": 2151.11
+   "low": 1189.87,
+   "mid": 1189.87,
+   "high": 1798.02
   },
   "y1": {
-   "low": 1060.4,
-   "mid": 1060.4,
-   "high": 1889.54
+   "low": 998.73,
+   "mid": 998.73,
+   "high": 1509.18
   },
   "y5": {
-   "low": 739.34,
-   "mid": 883.1,
-   "high": 1026.87
+   "low": 652.93,
+   "mid": 779.88,
+   "high": 906.84
   },
   "assumptions": {
-   "eps_cur": 64.212,
-   "eps_next": 56.404,
-   "eps_5y": 41.075,
-   "growth_used": -0.1216,
-   "per_median": 18.8,
-   "per_p90": 33.5,
+   "eps_cur": 66.104,
+   "eps_next": 55.485,
+   "eps_5y": 36.274,
+   "growth_used": -0.1606,
+   "per_median": 18.0,
+   "per_p90": 27.2,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.25,
-  "debt_to_equity": 80.2,
-  "current_ratio": 1.5,
+  "cash_to_debt": 0.19,
+  "debt_to_equity": 73.3,
+  "current_ratio": 1.55,
   "fcf_positive": true,
   "flags": [
    "現金薄"

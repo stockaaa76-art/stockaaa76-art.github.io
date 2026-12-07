@@ -1,27 +1,27 @@
 {
  "sector": "日本-商社・卸売",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 15.1,
-  "sector_per_p90": 20.0,
-  "sector_pbr_median": 1.82,
-  "sector_pbr_p90": 2.35
+  "sector_per_median": 14.7,
+  "sector_per_p90": 18.6,
+  "sector_pbr_median": 1.99,
+  "sector_pbr_p90": 2.37
  },
  "forecast": {
   "revenue": {
-   "cur_year": 15544917550100.0,
-   "next_year": 16060924141440.0
+   "cur_year": 15610625579220.0,
+   "next_year": 16101368585880.0
   },
   "eps": {
-   "cur_year": 142.07962,
-   "next_year": 150.49168
+   "cur_year": 143.18962,
+   "next_year": 152.9887
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 2532.0,
+   "mean": 2562.0,
    "high": 3200.0,
    "low": 2100.0
   },
@@ -34,34 +34,34 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 2145.4,
-   "mid": 2145.4,
-   "high": 2841.59
+   "low": 2104.89,
+   "mid": 2104.89,
+   "high": 2663.33
   },
   "y1": {
-   "low": 2272.42,
-   "mid": 2272.42,
-   "high": 3009.83
+   "low": 2248.93,
+   "mid": 2248.93,
+   "high": 2845.59
   },
   "y5": {
-   "low": 3132.04,
-   "mid": 3741.05,
-   "high": 4350.06
+   "low": 3255.24,
+   "mid": 3888.2,
+   "high": 4521.17
   },
   "assumptions": {
-   "eps_cur": 142.08,
-   "eps_next": 150.492,
-   "eps_5y": 174.002,
-   "growth_used": 0.0592,
-   "per_median": 15.1,
-   "per_p90": 20.0,
+   "eps_cur": 143.19,
+   "eps_next": 152.989,
+   "eps_5y": 180.847,
+   "growth_used": 0.0684,
+   "per_median": 14.7,
+   "per_p90": 18.6,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.16,
-  "debt_to_equity": 72.9,
-  "current_ratio": 1.35,
+  "cash_to_debt": 0.14,
+  "debt_to_equity": 72.8,
+  "current_ratio": 1.36,
   "fcf_positive": true,
   "flags": [
    "現金薄"

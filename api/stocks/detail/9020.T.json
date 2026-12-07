@@ -1,29 +1,29 @@
 {
  "sector": "日本-運輸・物流",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 14.5,
-  "sector_per_p90": 47.8,
-  "sector_pbr_median": 1.11,
-  "sector_pbr_p90": 1.6
+  "sector_per_median": 17.1,
+  "sector_per_p90": 93.1,
+  "sector_pbr_median": 1.33,
+  "sector_pbr_p90": 1.81
  },
  "forecast": {
   "revenue": {
-   "cur_year": 3340097165570.0,
-   "next_year": 3504959592940.0
+   "cur_year": 3356049726250.0,
+   "next_year": 3526975618710.0
   },
   "eps": {
-   "cur_year": 240.84859,
-   "next_year": 264.97705
+   "cur_year": 244.5805,
+   "next_year": 272.8738
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 4022.5,
+   "mean": 4180.8335,
    "high": 4630.0,
-   "low": 3400.0
+   "low": 3500.0
   },
   "ex_dividend_date": "2027-03-31",
   "ex_dividend_schedule": [
@@ -34,27 +34,27 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 3492.3,
-   "mid": 3492.3,
-   "high": 11512.56
+   "low": 4182.33,
+   "mid": 4182.33,
+   "high": 22770.44
   },
   "y1": {
-   "low": 3842.17,
-   "mid": 3842.17,
-   "high": 12665.9
+   "low": 4666.14,
+   "mid": 4666.14,
+   "high": 25404.55
   },
   "y5": {
-   "low": 6078.05,
-   "mid": 7259.89,
-   "high": 8441.74
+   "low": 6489.57,
+   "mid": 7751.43,
+   "high": 9013.3
   },
   "assumptions": {
-   "eps_cur": 240.849,
-   "eps_next": 264.977,
-   "eps_5y": 337.669,
-   "growth_used": 0.1002,
-   "per_median": 14.5,
-   "per_p90": 47.8,
+   "eps_cur": 244.581,
+   "eps_next": 272.874,
+   "eps_5y": 360.532,
+   "growth_used": 0.1157,
+   "per_median": 17.1,
+   "per_p90": 93.1,
    "per_terminal": "18-25"
   }
  },

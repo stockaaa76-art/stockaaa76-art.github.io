@@ -1,29 +1,29 @@
 {
  "sector": "日本-鉄鋼・非鉄",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 12.4,
-  "sector_per_p90": 41.3,
-  "sector_pbr_median": 1.84,
-  "sector_pbr_p90": 10.67
+  "sector_per_median": 10.6,
+  "sector_per_p90": 19.0,
+  "sector_pbr_median": 1.58,
+  "sector_pbr_p90": 5.58
  },
  "forecast": {
   "revenue": {
-   "cur_year": 2702000593980.0,
-   "next_year": 2724566685200.0
+   "cur_year": 2714579410960.0,
+   "next_year": 2745282887910.0
   },
   "eps": {
-   "cur_year": 255.7553,
-   "next_year": 245.97781
+   "cur_year": 257.63773,
+   "next_year": 254.30484
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 2095.7144,
-   "high": 2500.0,
-   "low": 1630.0
+   "mean": 2137.1428,
+   "high": 2380.0,
+   "low": 1750.0
   },
   "ex_dividend_date": "2027-03-31",
   "ex_dividend_schedule": [
@@ -34,38 +34,39 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 3171.37,
-   "mid": 3171.37,
-   "high": 10562.69
+   "low": 2730.96,
+   "mid": 2730.96,
+   "high": 4895.12
   },
   "y1": {
-   "low": 3050.12,
-   "mid": 3050.12,
-   "high": 10158.88
+   "low": 2695.63,
+   "mid": 2695.63,
+   "high": 4831.79
   },
   "y5": {
-   "low": 4019.01,
-   "mid": 4800.49,
-   "high": 5581.96
+   "low": 4431.19,
+   "mid": 5292.81,
+   "high": 6154.43
   },
   "assumptions": {
-   "eps_cur": 255.755,
-   "eps_next": 245.978,
-   "eps_5y": 223.279,
-   "growth_used": -0.0382,
-   "per_median": 12.4,
-   "per_p90": 41.3,
+   "eps_cur": 257.638,
+   "eps_next": 254.305,
+   "eps_5y": 246.177,
+   "growth_used": -0.0129,
+   "per_median": 10.6,
+   "per_p90": 19.0,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
   "cash_to_debt": 0.24,
-  "debt_to_equity": 55.4,
-  "current_ratio": 1.6,
-  "fcf_positive": null,
+  "debt_to_equity": 55.1,
+  "current_ratio": 1.61,
+  "fcf_positive": false,
   "flags": [
-   "現金薄"
+   "現金薄",
+   "FCF赤字"
   ],
-  "level": "watch"
+  "level": "alert"
  }
 }

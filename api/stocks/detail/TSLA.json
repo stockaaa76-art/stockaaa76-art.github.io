@@ -1,54 +1,54 @@
 {
  "sector": "米-一般消費財",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 21.0,
-  "sector_per_p90": 439.4,
-  "sector_pbr_median": 4.23,
-  "sector_pbr_p90": 19.77
+  "sector_per_median": 22.5,
+  "sector_per_p90": 451.3,
+  "sector_pbr_median": 4.48,
+  "sector_pbr_p90": 19.64
  },
  "forecast": {
   "revenue": {
-   "cur_year": 107858928650.0,
-   "next_year": 122458192040.0
+   "cur_year": 107153792040.0,
+   "next_year": 122349001880.0
   },
   "eps": {
-   "cur_year": 1.74045,
-   "next_year": 2.15531
+   "cur_year": 1.72745,
+   "next_year": 2.16499
   },
   "growth": {
-   "next_year": 0.2384,
+   "next_year": 0.2533,
    "long_term": null
   },
   "price_target": {
-   "mean": 411.8155,
+   "mean": 422.70853,
    "high": 600.0,
    "low": 128.11
   }
  },
  "theoretical_price": {
   "now": {
-   "low": 34.81,
-   "mid": 36.55,
-   "high": 764.75
+   "low": 34.55,
+   "mid": 38.87,
+   "high": 779.6
   },
   "y1": {
-   "low": 43.11,
-   "mid": 45.26,
-   "high": 947.04
+   "low": 43.3,
+   "mid": 48.71,
+   "high": 977.06
   },
   "y5": {
-   "low": 67.46,
-   "mid": 80.57,
-   "high": 93.69
+   "low": 69.96,
+   "mid": 83.57,
+   "high": 97.17
   },
   "assumptions": {
-   "eps_cur": 1.74,
-   "eps_next": 2.155,
-   "eps_5y": 3.748,
-   "growth_used": 0.2384,
-   "per_median": 21.0,
-   "per_p90": 439.4,
+   "eps_cur": 1.727,
+   "eps_next": 2.165,
+   "eps_5y": 3.887,
+   "growth_used": 0.2533,
+   "per_median": 22.5,
+   "per_p90": 451.3,
    "per_terminal": "18-25"
   }
  },

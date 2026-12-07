@@ -1,28 +1,28 @@
 {
  "sector": "Basic Materials",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 17.4,
-  "sector_per_p90": 45.0,
-  "sector_pbr_median": 1.2,
-  "sector_pbr_p90": 3.63
+  "sector_per_median": 17.2,
+  "sector_per_p90": 45.8,
+  "sector_pbr_median": 1.1,
+  "sector_pbr_p90": 3.37
  },
  "forecast": {
   "revenue": {
-   "cur_year": 236357142860.0,
-   "next_year": 254885714290.0
+   "cur_year": 238600000000.0,
+   "next_year": 255314285710.0
   },
   "eps": {
-   "cur_year": 115.66442,
-   "next_year": 176.96773
+   "cur_year": 120.41204,
+   "next_year": 178.30583
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 2129.0952,
-   "high": 2270.0,
+   "mean": 2071.0,
+   "high": 2200.0,
    "low": 2000.0
   },
   "ex_dividend_date": "2027-03-31",
@@ -34,38 +34,39 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 2012.56,
-   "mid": 2012.56,
-   "high": 5204.9
+   "low": 2071.09,
+   "mid": 2071.09,
+   "high": 5514.87
   },
   "y1": {
-   "low": 3079.24,
-   "mid": 3079.24,
-   "high": 7963.55
+   "low": 3066.86,
+   "mid": 3066.86,
+   "high": 8166.41
   },
   "y5": {
-   "low": 9191.86,
-   "mid": 10979.17,
-   "high": 12766.48
+   "low": 9110.2,
+   "mid": 10881.62,
+   "high": 12653.05
   },
   "assumptions": {
-   "eps_cur": 115.664,
-   "eps_next": 176.968,
-   "eps_5y": 510.659,
-   "growth_used": 0.5,
-   "per_median": 17.4,
-   "per_p90": 45.0,
+   "eps_cur": 120.412,
+   "eps_next": 178.306,
+   "eps_5y": 506.122,
+   "growth_used": 0.4808,
+   "per_median": 17.2,
+   "per_p90": 45.8,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.17,
-  "debt_to_equity": 44.6,
-  "current_ratio": 1.26,
-  "fcf_positive": null,
+  "cash_to_debt": 0.3,
+  "debt_to_equity": 45.5,
+  "current_ratio": 1.31,
+  "fcf_positive": false,
   "flags": [
-   "現金薄"
+   "現金薄",
+   "FCF赤字"
   ],
-  "level": "watch"
+  "level": "alert"
  }
 }

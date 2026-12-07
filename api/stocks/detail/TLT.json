@@ -1,11 +1,11 @@
 {
  "sector": "unknown",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 17.5,
-  "sector_per_p90": 29.4,
-  "sector_pbr_median": 1.45,
-  "sector_pbr_p90": 2.44
+  "sector_per_median": 17.8,
+  "sector_per_p90": 26.9,
+  "sector_pbr_median": 1.46,
+  "sector_pbr_p90": 2.04
  },
  "forecast": {
   "revenue": {
@@ -22,14 +22,14 @@
    "high": null,
    "low": null
   },
-  "ex_dividend_date": "2026-11-30",
+  "ex_dividend_date": "2027-01-05",
   "ex_dividend_schedule": [
-   "2026-11-30",
-   "2026-12-30",
-   "2027-01-29",
-   "2027-02-28"
+   "2027-01-05",
+   "2027-02-06",
+   "2027-03-10",
+   "2027-04-11"
   ],
-  "dividend_frequency": "月次"
+  "dividend_frequency": "年11回"
  },
  "theoretical_price": null,
  "financial_health": {

@@ -1,54 +1,54 @@
 {
  "sector": "Consumer Cyclical",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 17.1,
-  "sector_per_p90": 32.8,
-  "sector_pbr_median": 2.5,
-  "sector_pbr_p90": 9.13
+  "sector_per_median": 12.8,
+  "sector_per_p90": 34.8,
+  "sector_pbr_median": 2.39,
+  "sector_pbr_p90": 7.3
  },
  "forecast": {
   "revenue": {
-   "cur_year": 10468158520.0,
-   "next_year": 10341914940.0
+   "cur_year": 10458981020.0,
+   "next_year": 10310890550.0
   },
   "eps": {
-   "cur_year": 9.64282,
-   "next_year": 8.61624
+   "cur_year": 9.71024,
+   "next_year": 8.4586
   },
   "growth": {
-   "next_year": -0.08930001,
+   "next_year": -0.0885,
    "long_term": null
   },
   "price_target": {
-   "mean": 103.66429,
+   "mean": 104.22759,
    "high": 255.0,
    "low": 44.0
   }
  },
  "theoretical_price": {
   "now": {
-   "low": 164.89,
-   "mid": 164.89,
-   "high": 316.28
+   "low": 124.29,
+   "mid": 124.29,
+   "high": 337.92
   },
   "y1": {
-   "low": 147.34,
-   "mid": 147.34,
-   "high": 282.61
+   "low": 108.27,
+   "mid": 108.27,
+   "high": 294.36
   },
   "y5": {
-   "low": 125.56,
-   "mid": 149.98,
-   "high": 174.39
+   "low": 126.82,
+   "mid": 151.48,
+   "high": 176.14
   },
   "assumptions": {
-   "eps_cur": 9.643,
-   "eps_next": 8.616,
-   "eps_5y": 6.976,
-   "growth_used": -0.0893,
-   "per_median": 17.1,
-   "per_p90": 32.8,
+   "eps_cur": 9.71,
+   "eps_next": 8.459,
+   "eps_5y": 7.046,
+   "growth_used": -0.0885,
+   "per_median": 12.8,
+   "per_p90": 34.8,
    "per_terminal": "18-25"
   }
  },

@@ -1,6 +1,6 @@
 {
  "sector": "Consumer Defensive",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
   "sector_per_median": null,
   "sector_per_p90": null,
@@ -33,10 +33,10 @@
  },
  "theoretical_price": null,
  "financial_health": {
-  "cash_to_debt": 0.71,
-  "debt_to_equity": 44.9,
-  "current_ratio": 1.62,
-  "fcf_positive": null,
+  "cash_to_debt": 0.59,
+  "debt_to_equity": 41.5,
+  "current_ratio": 1.78,
+  "fcf_positive": true,
   "flags": [],
   "level": "ok"
  }

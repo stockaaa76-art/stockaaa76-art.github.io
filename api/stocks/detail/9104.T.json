@@ -1,27 +1,27 @@
 {
  "sector": "日本-運輸・物流",
- "updated_at": "2026-11-02 01:35",
+ "updated_at": "2026-12-07 03:21",
  "valuation": {
-  "sector_per_median": 14.5,
-  "sector_per_p90": 47.8,
-  "sector_pbr_median": 1.11,
-  "sector_pbr_p90": 1.6
+  "sector_per_median": 17.1,
+  "sector_per_p90": 93.1,
+  "sector_pbr_median": 1.33,
+  "sector_pbr_p90": 1.81
  },
  "forecast": {
   "revenue": {
-   "cur_year": 2262000827130.0,
-   "next_year": 2314017033340.0
+   "cur_year": 2380581310320.0,
+   "next_year": 2262073780060.0
   },
   "eps": {
-   "cur_year": 910.3036,
-   "next_year": 684.9447
+   "cur_year": 986.8056,
+   "next_year": 733.38165
   },
   "growth": {
    "next_year": null,
    "long_term": null
   },
   "price_target": {
-   "mean": 7756.364,
+   "mean": 7974.5454,
    "high": 10000.0,
    "low": 4120.0
   },
@@ -34,38 +34,39 @@
  },
  "theoretical_price": {
   "now": {
-   "low": 13199.4,
-   "mid": 13199.4,
-   "high": 43512.51
+   "low": 16874.38,
+   "mid": 16874.38,
+   "high": 91871.6
   },
   "y1": {
-   "low": 9931.7,
-   "mid": 9931.7,
-   "high": 32740.36
+   "low": 12540.83,
+   "mid": 12540.83,
+   "high": 68277.83
   },
   "y5": {
-   "low": 7661.31,
-   "mid": 9151.01,
-   "high": 10640.71
+   "low": 8305.17,
+   "mid": 9920.06,
+   "high": 11534.96
   },
   "assumptions": {
-   "eps_cur": 910.304,
-   "eps_next": 684.945,
-   "eps_5y": 425.628,
+   "eps_cur": 986.806,
+   "eps_next": 733.382,
+   "eps_5y": 461.398,
    "growth_used": -0.2,
-   "per_median": 14.5,
-   "per_p90": 47.8,
+   "per_median": 17.1,
+   "per_p90": 93.1,
    "per_terminal": "18-25"
   }
  },
  "financial_health": {
-  "cash_to_debt": 0.07,
-  "debt_to_equity": 85.6,
-  "current_ratio": 1.09,
-  "fcf_positive": null,
+  "cash_to_debt": 0.12,
+  "debt_to_equity": 81.8,
+  "current_ratio": 1.39,
+  "fcf_positive": false,
   "flags": [
-   "現金薄"
+   "現金薄",
+   "FCF赤字"
   ],
-  "level": "watch"
+  "level": "alert"
  }
 }
