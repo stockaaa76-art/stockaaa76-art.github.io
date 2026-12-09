@@ -1,17 +1,33 @@
 {
-  "generated_at": "2026-12-08T16:26:14.783746+09:00",
-  "count": 4,
+  "generated_at": "2026-12-09T15:19:47.919901+09:00",
+  "count": 19,
   "candidates": [
     {
-      "ticker": "4680.T",
-      "name": "ラウンドワン",
+      "ticker": "4587.T",
+      "name": "ペプチドリーム",
+      "sector17": "医薬品",
+      "current": 853.0,
+      "change_1d": -17.822736030828512,
+      "change_5d": -29.96715927750411,
+      "change_20d": -22.94489611562782,
+      "deviation_25": -22.420692665890574,
+      "volume_ratio": 4.401972819130579,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高4.4倍"
+      ]
+    },
+    {
+      "ticker": "6532.T",
+      "name": "ベイカレント",
       "sector17": "情報通信・サービスその他",
-      "current": 1505.0,
-      "change_1d": 0.9728279100972737,
-      "change_5d": 6.889204545454541,
-      "change_20d": 17.76212832550861,
-      "deviation_25": 7.5522396592630825,
-      "volume_ratio": 1.0554701522659544,
+      "current": 15460.0,
+      "change_1d": 3.9327731092436924,
+      "change_5d": 6.952611553095811,
+      "change_20d": 24.526782118405155,
+      "deviation_25": 16.550819474390476,
+      "volume_ratio": 1.4633003041247448,
       "year_high": true,
       "in_prediction_universe": false,
       "detected_reasons": [
@@ -19,52 +35,275 @@
       ]
     },
     {
-      "ticker": "4587.T",
-      "name": "ペプチドリーム",
-      "sector17": "医薬品",
-      "current": 1038.0,
-      "change_1d": -8.465608465608465,
-      "change_5d": -11.884550084889645,
-      "change_20d": -4.155124653739617,
-      "deviation_25": -6.499963969157607,
-      "volume_ratio": 1.7158054958209876,
-      "year_high": false,
+      "ticker": "9735.T",
+      "name": "セコム",
+      "sector17": "情報通信・サービスその他",
+      "current": 7876.0,
+      "change_1d": 2.5120395678771335,
+      "change_5d": 2.0339422204948887,
+      "change_20d": 15.738427626745043,
+      "deviation_25": 7.922935679245802,
+      "volume_ratio": 0.7175413780179657,
+      "year_high": true,
       "in_prediction_universe": false,
       "detected_reasons": [
-        "出来高1.7倍"
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "8060.T",
+      "name": "キヤノンマーケティングジャパン",
+      "sector17": "商社・卸売",
+      "current": 4428.0,
+      "change_1d": 2.0041465100207434,
+      "change_5d": 5.0284629981024676,
+      "change_20d": 15.704206950614052,
+      "deviation_25": 8.603943883057008,
+      "volume_ratio": 0.9416909620991254,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "4680.T",
+      "name": "ラウンドワン",
+      "sector17": "情報通信・サービスその他",
+      "current": 1514.5,
+      "change_1d": 0.6312292358803928,
+      "change_5d": 7.449450159631077,
+      "change_20d": 14.56127080181544,
+      "deviation_25": 7.47537540094807,
+      "volume_ratio": 0.7747281873749121,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "8056.T",
+      "name": "ＢＩＰＲＯＧＹ",
+      "sector17": "情報通信・サービスその他",
+      "current": 5253.0,
+      "change_1d": 1.9010669253152201,
+      "change_5d": 3.548196333530451,
+      "change_20d": 13.997395833333325,
+      "deviation_25": 7.371493512333527,
+      "volume_ratio": 0.6364821120780259,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "4912.T",
+      "name": "ライオン",
+      "sector17": "素材・化学",
+      "current": 2423.0,
+      "change_1d": 3.4585824081981187,
+      "change_5d": 3.0187074829931992,
+      "change_20d": 13.675815153647664,
+      "deviation_25": 9.016467200575917,
+      "volume_ratio": 0.6255615119620641,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
       ]
     },
     {
       "ticker": "3626.T",
       "name": "ＴＩＳＩ",
       "sector17": "情報通信・サービスその他",
-      "current": 4630.0,
-      "change_1d": 0.477430555555558,
-      "change_5d": 6.192660550458706,
-      "change_20d": 9.17236500825278,
-      "deviation_25": 6.989684623063552,
-      "volume_ratio": 1.5227770600460597,
+      "current": 4710.0,
+      "change_1d": 1.7278617710583255,
+      "change_5d": 6.585200271554648,
+      "change_20d": 12.249761677788374,
+      "deviation_25": 8.476356299919852,
+      "volume_ratio": 0.8132156505653505,
       "year_high": true,
       "in_prediction_universe": false,
       "detected_reasons": [
-        "52週高値更新",
-        "出来高1.5倍"
+        "52週高値更新"
       ]
     },
     {
-      "ticker": "9069.T",
-      "name": "センコーグループホールディングス",
-      "sector17": "運輸・物流",
-      "current": 2235.0,
-      "change_1d": -2.6567944250871056,
-      "change_5d": -2.166776099803025,
-      "change_20d": -3.162911611785091,
-      "deviation_25": -4.456148150681405,
-      "volume_ratio": 1.6818642350557245,
+      "ticker": "3774.T",
+      "name": "インターネットイニシアティブ",
+      "sector17": "情報通信・サービスその他",
+      "current": 4318.0,
+      "change_1d": 2.4679639297579437,
+      "change_5d": 11.059670781893004,
+      "change_20d": 7.7883175237144275,
+      "deviation_25": 9.714204406862347,
+      "volume_ratio": 0.6484269069013858,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "3635.T",
+      "name": "コーエーテクモホールディングス",
+      "sector17": "情報通信・サービスその他",
+      "current": 2021.5,
+      "change_1d": 2.4841571609632407,
+      "change_5d": 3.0063694267515872,
+      "change_20d": 11.01043382756728,
+      "deviation_25": 5.278781755496986,
+      "volume_ratio": 0.5294316497499328,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "4733.T",
+      "name": "オービックビジネスコンサルタント",
+      "sector17": "情報通信・サービスその他",
+      "current": 11165.0,
+      "change_1d": 2.431192660550452,
+      "change_5d": 5.0329256820319745,
+      "change_20d": 10.92896174863387,
+      "deviation_25": 7.180158663113501,
+      "volume_ratio": 0.4769666294930085,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "2327.T",
+      "name": "日鉄ソリューションズ",
+      "sector17": "情報通信・サービスその他",
+      "current": 4321.0,
+      "change_1d": 1.4081201595869564,
+      "change_5d": 3.472222222222232,
+      "change_20d": 10.823288022569887,
+      "deviation_25": 6.66712746734075,
+      "volume_ratio": 1.4206212133673273,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "4716.T",
+      "name": "日本オラクル",
+      "sector17": "情報通信・サービスその他",
+      "current": 10585.0,
+      "change_1d": 0.8095238095238155,
+      "change_5d": 5.218687872763428,
+      "change_20d": 9.045019058411462,
+      "deviation_25": 5.366578139495992,
+      "volume_ratio": 0.48352218666205343,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "9616.T",
+      "name": "共立メンテナンス",
+      "sector17": "情報通信・サービスその他",
+      "current": 4187.0,
+      "change_1d": 1.9478938397857304,
+      "change_5d": 2.2466422466422387,
+      "change_20d": 6.377032520325199,
+      "deviation_25": 7.526605579981105,
+      "volume_ratio": 0.583620405836204,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "4544.T",
+      "name": "Ｈ．Ｕ．グループホールディングス",
+      "sector17": "情報通信・サービスその他",
+      "current": 4230.0,
+      "change_1d": 0.23696682464455776,
+      "change_5d": 3.019970774476377,
+      "change_20d": 6.254709871891495,
+      "deviation_25": 4.357866066670613,
+      "volume_ratio": 1.0335163708446309,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "8129.T",
+      "name": "東邦ホールディングス",
+      "sector17": "商社・卸売",
+      "current": 4094.0,
+      "change_1d": 1.111385527290687,
+      "change_5d": 4.12004069175993,
+      "change_20d": 4.332313965341483,
+      "deviation_25": 3.328521094767445,
+      "volume_ratio": 0.40593712259924425,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "7550.T",
+      "name": "ゼンショーホールディングス",
+      "sector17": "小売",
+      "current": 12935.0,
+      "change_1d": 1.4112112896903284,
+      "change_5d": -4.07860585836114,
+      "change_20d": 0.5050505050504972,
+      "deviation_25": -1.9674715413881438,
+      "volume_ratio": 2.2103651241805045,
       "year_high": false,
       "in_prediction_universe": false,
       "detected_reasons": [
-        "出来高1.7倍"
+        "出来高2.2倍"
+      ]
+    },
+    {
+      "ticker": "2206.T",
+      "name": "江崎グリコ",
+      "sector17": "食品",
+      "current": 5229.0,
+      "change_1d": 1.1803405572755388,
+      "change_5d": 1.2587141750580955,
+      "change_20d": 3.1564411126455028,
+      "deviation_25": 2.392887914153663,
+      "volume_ratio": 0.36744243319788206,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "6592.T",
+      "name": "マブチモーター",
+      "sector17": "電機・精密",
+      "current": 1833.0,
+      "change_1d": 0.9361233480176256,
+      "change_5d": 1.2427506213753103,
+      "change_20d": 0.9639217846323378,
+      "deviation_25": 3.280406585604978,
+      "volume_ratio": 0.6379476771526866,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
       ]
     }
   ]
