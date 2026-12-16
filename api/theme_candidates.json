@@ -1,113 +1,17 @@
 {
-  "generated_at": "2026-12-16T00:54:12.502475+09:00",
-  "count": 8,
+  "generated_at": "2026-12-16T18:54:04.569193+09:00",
+  "count": 20,
   "candidates": [
     {
-      "ticker": "8002.T",
-      "name": "丸紅",
-      "sector17": "商社・卸売",
-      "current": 4565.0,
-      "change_1d": -0.56632541929863,
-      "change_5d": -3.488372093023251,
-      "change_20d": -12.025438427442669,
-      "deviation_25": -4.800633967300627,
-      "volume_ratio": 1.7489116799837623,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高1.7倍"
-      ]
-    },
-    {
-      "ticker": "3038.T",
-      "name": "神戸物産",
-      "sector17": "商社・卸売",
-      "current": 2798.0,
-      "change_1d": -0.4801707273697331,
-      "change_5d": 0.883360374977471,
-      "change_20d": -11.089926914521763,
-      "deviation_25": -5.0643648677076385,
-      "volume_ratio": 1.9901532159596675,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高2.0倍"
-      ]
-    },
-    {
-      "ticker": "3549.T",
-      "name": "クスリのアオキホールディングス",
+      "ticker": "8233.T",
+      "name": "高島屋",
       "sector17": "小売",
-      "current": 5487.0,
-      "change_1d": 4.534196989902828,
-      "change_5d": 9.172304019100675,
-      "change_20d": 8.864765557685361,
-      "deviation_25": 9.369547399516453,
-      "volume_ratio": 2.2369362920544025,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高2.2倍"
-      ]
-    },
-    {
-      "ticker": "7181.T",
-      "name": "かんぽ生命保険",
-      "sector17": "金融（除く銀行）",
-      "current": 1751.5,
-      "change_1d": -0.595913734392739,
-      "change_5d": -3.0713890426120605,
-      "change_20d": -2.0413870246084986,
-      "deviation_25": -2.5862068965517238,
-      "volume_ratio": 1.5348065346891169,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高1.5倍"
-      ]
-    },
-    {
-      "ticker": "3197.T",
-      "name": "すかいらーくホールディングス",
-      "sector17": "小売",
-      "current": 3712.0,
-      "change_1d": 2.626486038153164,
-      "change_5d": 0.02694691457827414,
-      "change_20d": 1.7543859649122862,
-      "deviation_25": 0.33951084488463845,
-      "volume_ratio": 1.6238801762942388,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高1.6倍"
-      ]
-    },
-    {
-      "ticker": "9142.T",
-      "name": "九州旅客鉄道",
-      "sector17": "運輸・物流",
-      "current": 3793.0,
-      "change_1d": 0.8240297713981937,
-      "change_5d": 2.1545919741448927,
-      "change_20d": 0.1319957761351631,
-      "deviation_25": 1.9393470291654502,
-      "volume_ratio": 1.5383125412361462,
-      "year_high": false,
-      "in_prediction_universe": false,
-      "detected_reasons": [
-        "出来高1.5倍"
-      ]
-    },
-    {
-      "ticker": "4194.T",
-      "name": "ビジョナル",
-      "sector17": "情報通信・サービスその他",
-      "current": 10250.0,
-      "change_1d": 1.4851485148514865,
-      "change_5d": 0.9852216748768461,
-      "change_20d": 1.990049751243772,
-      "deviation_25": 1.7212223219035039,
-      "volume_ratio": 2.34849121627301,
+      "current": 1952.5,
+      "change_1d": -4.030474318014255,
+      "change_5d": -5.676328502415462,
+      "change_20d": -14.532720507769747,
+      "deviation_25": -9.121797736073878,
+      "volume_ratio": 2.282290503969842,
       "year_high": false,
       "in_prediction_universe": false,
       "detected_reasons": [
@@ -115,19 +19,310 @@
       ]
     },
     {
-      "ticker": "2371.T",
-      "name": "カカクコム",
+      "ticker": "9616.T",
+      "name": "共立メンテナンス",
       "sector17": "情報通信・サービスその他",
-      "current": 3775.0,
-      "change_1d": 0.4791056694170903,
-      "change_5d": 0.5326231691078487,
-      "change_20d": 1.0438972162740923,
-      "deviation_25": 0.878646328818955,
-      "volume_ratio": 1.8183799333144464,
+      "current": 4337.0,
+      "change_1d": 0.0,
+      "change_5d": 3.311100524059074,
+      "change_20d": 13.832020997375327,
+      "deviation_25": 7.784758534306224,
+      "volume_ratio": 1.1776931070315206,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "7189.T",
+      "name": "西日本フィナンシャルホールディングス",
+      "sector17": "銀行",
+      "current": 3938.0,
+      "change_1d": -0.6809583858764179,
+      "change_5d": -5.608820709491846,
+      "change_20d": -11.40607424071991,
+      "deviation_25": -8.085146111474174,
+      "volume_ratio": 1.5412173973242873,
       "year_high": false,
       "in_prediction_universe": false,
       "detected_reasons": [
-        "出来高1.8倍"
+        "出来高1.5倍"
+      ]
+    },
+    {
+      "ticker": "6753.T",
+      "name": "シャープ",
+      "sector17": "電機・精密",
+      "current": 450.0,
+      "change_1d": 7.913669064748197,
+      "change_5d": 6.132075471698117,
+      "change_20d": -10.358565737051794,
+      "deviation_25": -1.8923868492194962,
+      "volume_ratio": 1.9330572069359206,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "前日比+7.9%",
+        "出来高1.9倍"
+      ]
+    },
+    {
+      "ticker": "9202.T",
+      "name": "ＡＮＡホールディングス",
+      "sector17": "運輸・物流",
+      "current": 3553.0,
+      "change_1d": 2.687861271676306,
+      "change_5d": 10.23890784982935,
+      "change_20d": 5.838546321120042,
+      "deviation_25": 6.715924791253669,
+      "volume_ratio": 1.2192733766864832,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "3626.T",
+      "name": "ＴＩＳＩ",
+      "sector17": "情報通信・サービスその他",
+      "current": 4242.0,
+      "change_1d": -6.33693972179289,
+      "change_5d": -10.012728044123886,
+      "change_20d": -0.9110021023125414,
+      "deviation_25": -3.5698697897723175,
+      "volume_ratio": 1.7133459835547122,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.7倍"
+      ]
+    },
+    {
+      "ticker": "9024.T",
+      "name": "西武ホールディングス",
+      "sector17": "運輸・物流",
+      "current": 3400.0,
+      "change_1d": -7.78410631950095,
+      "change_5d": -3.9548022598870025,
+      "change_20d": -9.909909909909908,
+      "deviation_25": -5.252363117531655,
+      "volume_ratio": 1.726310249821998,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.7倍"
+      ]
+    },
+    {
+      "ticker": "3099.T",
+      "name": "三越伊勢丹ホールディングス",
+      "sector17": "小売",
+      "current": 1658.0,
+      "change_1d": -6.906232453677708,
+      "change_5d": -8.245711123408961,
+      "change_20d": -9.891304347826091,
+      "deviation_25": -9.202427110030442,
+      "volume_ratio": 2.2209644136565774,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高2.2倍"
+      ]
+    },
+    {
+      "ticker": "5830.T",
+      "name": "いよぎんホールディングス",
+      "sector17": "銀行",
+      "current": 2852.5,
+      "change_1d": 2.9040404040403978,
+      "change_5d": -1.9759450171821347,
+      "change_20d": -7.686084142394822,
+      "deviation_25": -4.531610830349075,
+      "volume_ratio": 2.413458689151693,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高2.4倍"
+      ]
+    },
+    {
+      "ticker": "9201.T",
+      "name": "日本航空",
+      "sector17": "運輸・物流",
+      "current": 3714.0,
+      "change_1d": 1.5308911973756167,
+      "change_5d": 6.93924560898358,
+      "change_20d": 4.2380016839741685,
+      "deviation_25": 4.649196956889257,
+      "volume_ratio": 1.723390961123557,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新",
+        "出来高1.7倍"
+      ]
+    },
+    {
+      "ticker": "4716.T",
+      "name": "日本オラクル",
+      "sector17": "情報通信・サービスその他",
+      "current": 10605.0,
+      "change_1d": 2.463768115942022,
+      "change_5d": 0.42613636363635354,
+      "change_20d": 5.891163255117315,
+      "deviation_25": 4.525186578197271,
+      "volume_ratio": 1.7398529350670933,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新",
+        "出来高1.7倍"
+      ]
+    },
+    {
+      "ticker": "6592.T",
+      "name": "マブチモーター",
+      "sector17": "電機・精密",
+      "current": 1847.0,
+      "change_1d": 0.7088331515812341,
+      "change_5d": 1.205479452054803,
+      "change_20d": 5.422374429223753,
+      "deviation_25": 3.4502072364736236,
+      "volume_ratio": 1.1748176974866187,
+      "year_high": true,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "52週高値更新"
+      ]
+    },
+    {
+      "ticker": "2127.T",
+      "name": "日本Ｍ＆Ａセンターホールディングス",
+      "sector17": "情報通信・サービスその他",
+      "current": 612.0,
+      "change_1d": -1.7814116547668846,
+      "change_5d": -1.3857518408404434,
+      "change_20d": -5.409582689335391,
+      "deviation_25": -2.6599905601526252,
+      "volume_ratio": 1.600302290668818,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.6倍"
+      ]
+    },
+    {
+      "ticker": "9072.T",
+      "name": "ニッコンホールディングス",
+      "sector17": "運輸・物流",
+      "current": 4295.0,
+      "change_1d": 1.440717997165808,
+      "change_5d": 4.832804491091047,
+      "change_20d": 3.7189084762134783,
+      "deviation_25": 3.7981168919049457,
+      "volume_ratio": 1.579496638594277,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.6倍"
+      ]
+    },
+    {
+      "ticker": "4194.T",
+      "name": "ビジョナル",
+      "sector17": "情報通信・サービスその他",
+      "current": 9781.0,
+      "change_1d": -4.435759648265758,
+      "change_5d": -4.3422982885085615,
+      "change_20d": -3.0143777887952417,
+      "deviation_25": -2.7250124316260615,
+      "volume_ratio": 4.5666822336380015,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高4.6倍"
+      ]
+    },
+    {
+      "ticker": "4061.T",
+      "name": "デンカ",
+      "sector17": "素材・化学",
+      "current": 2974.5,
+      "change_1d": 0.5068423720222981,
+      "change_5d": 2.6751812219537374,
+      "change_20d": 3.6050156739811934,
+      "deviation_25": 4.526127139192471,
+      "volume_ratio": 1.5561705653193252,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.6倍"
+      ]
+    },
+    {
+      "ticker": "7649.T",
+      "name": "スギホールディングス",
+      "sector17": "小売",
+      "current": 1380.0,
+      "change_1d": 0.9140767824497242,
+      "change_5d": 3.2547699214365844,
+      "change_20d": -3.4965034965035002,
+      "deviation_25": 0.28632472421261657,
+      "volume_ratio": 1.6972392403296885,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.7倍"
+      ]
+    },
+    {
+      "ticker": "8729.T",
+      "name": "ソニーフィナンシャルグループ",
+      "sector17": "金融（除く銀行）",
+      "current": 139.3000030517578,
+      "change_1d": -1.4154281364505028,
+      "change_5d": -2.723459482959334,
+      "change_20d": -3.4650033917231426,
+      "deviation_25": -3.705238575774472,
+      "volume_ratio": 1.9009594823087805,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.9倍"
+      ]
+    },
+    {
+      "ticker": "4666.T",
+      "name": "パーク２４",
+      "sector17": "不動産",
+      "current": 1805.0,
+      "change_1d": 0.8379888268156499,
+      "change_5d": -0.4961411245865466,
+      "change_20d": -2.9569892473118253,
+      "deviation_25": -0.6352736521078484,
+      "volume_ratio": 2.8183939223280885,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高2.8倍"
+      ]
+    },
+    {
+      "ticker": "7282.T",
+      "name": "豊田合成",
+      "sector17": "自動車・輸送機",
+      "current": 1029.5,
+      "change_1d": -2.2317188983855596,
+      "change_5d": -1.9523809523809499,
+      "change_20d": -0.5794302269435003,
+      "deviation_25": -1.0701149072405824,
+      "volume_ratio": 1.5087635757586857,
+      "year_high": false,
+      "in_prediction_universe": false,
+      "detected_reasons": [
+        "出来高1.5倍"
       ]
     }
   ]

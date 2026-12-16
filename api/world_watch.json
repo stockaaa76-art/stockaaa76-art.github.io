@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:48:09.213776",
+  "updated_at": "2026-12-16T09:46:07.481902",
   "note": "手選びの世界主要銘柄（日米以外）。価格と騰落のみの情報表示で、予測・ランキング評価の対象外です。売買シグナルではありません。",
   "regions": [
     {
@@ -8,119 +8,119 @@
         {
           "ticker": "ASML.AS",
           "name": "ASML",
-          "price": 1201.4,
+          "price": 1221.4,
           "currency": "EUR",
-          "chg_1d": -1.09,
-          "chg_5d": -1.77,
-          "chg_1mo": -8.05
+          "chg_1d": 2.0,
+          "chg_5d": 1.78,
+          "chg_1mo": -1.25
         },
         {
           "ticker": "SAP.DE",
           "name": "SAP",
-          "price": 182.96,
+          "price": 180.66,
           "currency": "EUR",
-          "chg_1d": -0.58,
-          "chg_5d": -4.18,
-          "chg_1mo": -14.26
+          "chg_1d": -1.59,
+          "chg_5d": -6.5,
+          "chg_1mo": -10.34
         },
         {
           "ticker": "MC.PA",
           "name": "LVMH",
-          "price": 369.05,
+          "price": 364.4,
           "currency": "EUR",
-          "chg_1d": -3.02,
-          "chg_5d": -6.58,
-          "chg_1mo": -7.36
+          "chg_1d": -1.62,
+          "chg_5d": -7.94,
+          "chg_1mo": -5.97
         },
         {
           "ticker": "NOVO-B.CO",
           "name": "ノボ ノルディスク",
-          "price": 273.65,
+          "price": 278.45,
           "currency": "DKK",
-          "chg_1d": -1.88,
-          "chg_5d": -2.89,
-          "chg_1mo": -4.07
+          "chg_1d": 1.49,
+          "chg_5d": -2.35,
+          "chg_1mo": 1.07
         },
         {
           "ticker": "NESN.SW",
           "name": "ネスレ",
-          "price": 87.63,
+          "price": 86.87,
           "currency": "CHF",
-          "chg_1d": 0.3,
-          "chg_5d": 0.03,
-          "chg_1mo": -0.56
+          "chg_1d": -0.94,
+          "chg_5d": 0.01,
+          "chg_1mo": 0.16
         },
         {
           "ticker": "SIE.DE",
           "name": "シーメンス",
-          "price": 252.2,
+          "price": 249.05,
           "currency": "EUR",
-          "chg_1d": -2.98,
-          "chg_5d": -4.81,
-          "chg_1mo": -7.47
+          "chg_1d": -1.17,
+          "chg_5d": -6.74,
+          "chg_1mo": -7.69
         },
         {
           "ticker": "TTE.PA",
           "name": "トタルエナジーズ",
-          "price": 73.97,
+          "price": 73.06,
           "currency": "EUR",
-          "chg_1d": -2.67,
-          "chg_5d": -8.07,
-          "chg_1mo": -9.75
+          "chg_1d": -1.15,
+          "chg_5d": -9.68,
+          "chg_1mo": -10.88
         },
         {
           "ticker": "AIR.PA",
           "name": "エアバス",
-          "price": 198.88,
+          "price": 198.8,
           "currency": "EUR",
-          "chg_1d": -0.81,
-          "chg_5d": 1.07,
-          "chg_1mo": -2.58
+          "chg_1d": -0.65,
+          "chg_5d": -1.44,
+          "chg_1mo": -1.14
         },
         {
           "ticker": "SU.PA",
           "name": "シュナイダーエレクトリック",
-          "price": 221.9,
+          "price": 222.65,
           "currency": "EUR",
-          "chg_1d": -2.35,
-          "chg_5d": -2.18,
-          "chg_1mo": -8.13
+          "chg_1d": -0.07,
+          "chg_5d": -3.15,
+          "chg_1mo": -5.9
         },
         {
           "ticker": "AZN.L",
           "name": "アストラゼネカ",
-          "price": 13998.0,
+          "price": 13800.0,
           "currency": "GBp",
-          "chg_1d": -1.24,
-          "chg_5d": -3.71,
-          "chg_1mo": -0.26
+          "chg_1d": -0.92,
+          "chg_5d": -4.55,
+          "chg_1mo": -0.01
         },
         {
           "ticker": "SHEL.L",
           "name": "シェル",
-          "price": 3526.5,
+          "price": 3493.5,
           "currency": "GBp",
-          "chg_1d": -1.89,
-          "chg_5d": -7.1,
-          "chg_1mo": -4.83
+          "chg_1d": -0.44,
+          "chg_5d": -8.56,
+          "chg_1mo": -4.9
         },
         {
           "ticker": "ULVR.L",
           "name": "ユニリーバ",
-          "price": 5082.0,
+          "price": 5063.0,
           "currency": "GBp",
-          "chg_1d": -0.97,
-          "chg_5d": -0.97,
-          "chg_1mo": 0.67
+          "chg_1d": -0.55,
+          "chg_5d": -0.3,
+          "chg_1mo": 2.17
         },
         {
           "ticker": "ALV.DE",
           "name": "アリアンツ",
-          "price": 450.8,
+          "price": 451.4,
           "currency": "EUR",
-          "chg_1d": -0.55,
-          "chg_5d": -4.09,
-          "chg_1mo": -5.13
+          "chg_1d": 0.27,
+          "chg_5d": -4.4,
+          "chg_1mo": -3.24
         }
       ]
     },
@@ -130,65 +130,65 @@
         {
           "ticker": "0700.HK",
           "name": "テンセント",
-          "price": 345.4,
+          "price": 342.4,
           "currency": "HKD",
-          "chg_1d": -1.65,
-          "chg_5d": -1.14,
-          "chg_1mo": -11.53
+          "chg_1d": -0.87,
+          "chg_5d": -1.5,
+          "chg_1mo": -8.94
         },
         {
           "ticker": "9988.HK",
           "name": "アリババ",
-          "price": 83.75,
+          "price": 82.1,
           "currency": "HKD",
-          "chg_1d": -1.7,
-          "chg_5d": -2.39,
-          "chg_1mo": -7.1
+          "chg_1d": -1.97,
+          "chg_5d": -4.31,
+          "chg_1mo": -3.92
         },
         {
           "ticker": "1299.HK",
           "name": "AIAグループ",
-          "price": 69.95,
+          "price": 68.75,
           "currency": "HKD",
-          "chg_1d": -1.41,
-          "chg_5d": -8.26,
-          "chg_1mo": -10.66
+          "chg_1d": -1.72,
+          "chg_5d": -10.83,
+          "chg_1mo": -11.12
         },
         {
           "ticker": "3690.HK",
           "name": "美団",
-          "price": 70.45,
+          "price": 68.95,
           "currency": "HKD",
-          "chg_1d": -1.74,
-          "chg_5d": 3.91,
-          "chg_1mo": -1.54
+          "chg_1d": -2.13,
+          "chg_5d": 2.6,
+          "chg_1mo": -2.2
         },
         {
           "ticker": "1211.HK",
           "name": "BYD",
-          "price": 58.15,
+          "price": 55.55,
           "currency": "HKD",
-          "chg_1d": -2.1,
-          "chg_5d": 5.73,
-          "chg_1mo": -10.68
+          "chg_1d": -4.47,
+          "chg_5d": 3.93,
+          "chg_1mo": -13.41
         },
         {
           "ticker": "1810.HK",
           "name": "シャオミ",
-          "price": 25.1,
+          "price": 24.64,
           "currency": "HKD",
-          "chg_1d": -0.4,
-          "chg_5d": 0.56,
-          "chg_1mo": -13.69
+          "chg_1d": -1.83,
+          "chg_5d": -0.08,
+          "chg_1mo": -17.04
         },
         {
           "ticker": "0005.HK",
           "name": "HSBC",
-          "price": 121.9,
+          "price": 118.7,
           "currency": "HKD",
-          "chg_1d": -1.06,
-          "chg_5d": -5.5,
-          "chg_1mo": -13.24
+          "chg_1d": -2.63,
+          "chg_5d": -6.9,
+          "chg_1mo": -14.3
         }
       ]
     },
@@ -198,38 +198,38 @@
         {
           "ticker": "005930.KS",
           "name": "サムスン電子",
-          "price": 175500.0,
+          "price": 174000.0,
           "currency": "KRW",
-          "chg_1d": -0.23,
-          "chg_5d": -5.39,
-          "chg_1mo": -14.81
+          "chg_1d": 1.34,
+          "chg_5d": -4.61,
+          "chg_1mo": -8.57
         },
         {
           "ticker": "000660.KS",
           "name": "SKハイニックス",
-          "price": 1191000.0,
+          "price": 1176000.0,
           "currency": "KRW",
-          "chg_1d": 2.23,
-          "chg_5d": -3.48,
-          "chg_1mo": -0.16
+          "chg_1d": 1.82,
+          "chg_5d": -4.31,
+          "chg_1mo": 9.18
         },
         {
           "ticker": "005380.KS",
           "name": "現代自動車",
-          "price": 271000.0,
+          "price": 266000.0,
           "currency": "KRW",
-          "chg_1d": -0.18,
-          "chg_5d": 1.12,
-          "chg_1mo": 1.54
+          "chg_1d": -1.12,
+          "chg_5d": -3.1,
+          "chg_1mo": 3.7
         },
         {
           "ticker": "373220.KS",
           "name": "LGエナジーソリューション",
-          "price": 346000.0,
+          "price": 359500.0,
           "currency": "KRW",
-          "chg_1d": 4.85,
-          "chg_5d": 14.57,
-          "chg_1mo": 6.63
+          "chg_1d": 3.16,
+          "chg_5d": 8.12,
+          "chg_1mo": 17.68
         }
       ]
     },
@@ -239,29 +239,29 @@
         {
           "ticker": "2330.TW",
           "name": "TSMC",
-          "price": 2000.0,
+          "price": 2020.0,
           "currency": "TWD",
-          "chg_1d": -2.44,
-          "chg_5d": -5.79,
-          "chg_1mo": -9.41
+          "chg_1d": 1.0,
+          "chg_5d": -4.4,
+          "chg_1mo": -6.6
         },
         {
           "ticker": "2317.TW",
           "name": "鴻海精密",
-          "price": 206.0,
+          "price": 212.0,
           "currency": "TWD",
-          "chg_1d": -1.44,
-          "chg_5d": -5.07,
-          "chg_1mo": -5.72
+          "chg_1d": 2.91,
+          "chg_5d": -1.62,
+          "chg_1mo": -3.2
         },
         {
           "ticker": "2454.TW",
           "name": "メディアテック",
-          "price": 3355.0,
+          "price": 3510.0,
           "currency": "TWD",
-          "chg_1d": -2.75,
-          "chg_5d": -11.13,
-          "chg_1mo": -11.59
+          "chg_1d": 4.62,
+          "chg_5d": -2.64,
+          "chg_1mo": -8.59
         }
       ]
     },
@@ -271,47 +271,47 @@
         {
           "ticker": "RELIANCE.NS",
           "name": "リライアンス",
-          "price": 1271.0,
+          "price": 1241.0,
           "currency": "INR",
-          "chg_1d": -0.99,
-          "chg_5d": -4.23,
-          "chg_1mo": -5.13
+          "chg_1d": -2.36,
+          "chg_5d": -6.33,
+          "chg_1mo": -7.72
         },
         {
           "ticker": "INFY.NS",
           "name": "インフォシス",
-          "price": 1164.1,
+          "price": 1122.7,
           "currency": "INR",
-          "chg_1d": -2.11,
-          "chg_5d": -5.27,
-          "chg_1mo": 1.98
+          "chg_1d": -3.56,
+          "chg_5d": -10.38,
+          "chg_1mo": -1.96
         },
         {
           "ticker": "TCS.NS",
           "name": "タタ・コンサルタンシー",
-          "price": 2630.0,
+          "price": 2572.4,
           "currency": "INR",
-          "chg_1d": 0.59,
-          "chg_5d": -1.39,
-          "chg_1mo": 9.24
+          "chg_1d": -2.19,
+          "chg_5d": -4.48,
+          "chg_1mo": 6.96
         },
         {
           "ticker": "D05.SI",
           "name": "DBSグループ",
-          "price": 61.03,
+          "price": 60.8,
           "currency": "SGD",
-          "chg_1d": -2.21,
-          "chg_5d": -6.82,
-          "chg_1mo": -12.69
+          "chg_1d": -0.38,
+          "chg_5d": -6.27,
+          "chg_1mo": -10.19
         },
         {
           "ticker": "U11.SI",
           "name": "UOB銀行",
-          "price": 33.84,
+          "price": 34.0,
           "currency": "SGD",
-          "chg_1d": -1.71,
-          "chg_5d": -4.27,
-          "chg_1mo": -10.36
+          "chg_1d": 0.47,
+          "chg_5d": -3.35,
+          "chg_1mo": -7.36
         }
       ]
     }
