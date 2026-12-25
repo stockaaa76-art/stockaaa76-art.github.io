@@ -1,0 +1,69 @@
+{
+ "sector": "日本-電機・精密・半導体",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 24.2,
+  "sector_per_p90": 46.9,
+  "sector_pbr_median": 2.75,
+  "sector_pbr_p90": 13.73
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 7795556685380.0,
+   "next_year": 8005475396080.0
+  },
+  "eps": {
+   "cur_year": 153.4813,
+   "next_year": 181.3947
+  },
+  "growth": {
+   "next_year": null,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 2062.2222,
+   "high": 2500.0,
+   "low": 1670.0
+  },
+  "ex_dividend_date": "2027-03-31",
+  "ex_dividend_schedule": [
+   "2027-03-31",
+   "2027-09-30"
+  ],
+  "dividend_frequency": "半期"
+ },
+ "theoretical_price": {
+  "now": {
+   "low": 3069.63,
+   "mid": 3714.25,
+   "high": 7198.27
+  },
+  "y1": {
+   "low": 3627.89,
+   "mid": 4389.75,
+   "high": 8507.41
+  },
+  "y5": {
+   "low": 5014.96,
+   "mid": 5990.1,
+   "high": 6965.23
+  },
+  "assumptions": {
+   "eps_cur": 153.481,
+   "eps_next": 181.395,
+   "eps_5y": 278.609,
+   "growth_used": 0.1819,
+   "per_median": 24.2,
+   "per_p90": 46.9,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 1.05,
+  "debt_to_equity": 22.5,
+  "current_ratio": 2.25,
+  "fcf_positive": true,
+  "flags": [],
+  "level": "ok"
+ }
+}

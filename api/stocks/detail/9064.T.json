@@ -1,0 +1,69 @@
+{
+ "sector": "日本-運輸・物流",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 17.1,
+  "sector_per_p90": 93.1,
+  "sector_pbr_median": 1.33,
+  "sector_pbr_p90": 1.81
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 1899441315880.0,
+   "next_year": 1950454377480.0
+  },
+  "eps": {
+   "cur_year": 46.2568,
+   "next_year": 116.44619
+  },
+  "growth": {
+   "next_year": null,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 2038.1818,
+   "high": 2500.0,
+   "low": 1420.0
+  },
+  "ex_dividend_date": "2027-03-31",
+  "ex_dividend_schedule": [
+   "2027-03-31",
+   "2027-09-30"
+  ],
+  "dividend_frequency": "半期"
+ },
+ "theoretical_price": {
+  "now": {
+   "low": 790.99,
+   "mid": 790.99,
+   "high": 4306.51
+  },
+  "y1": {
+   "low": 1991.23,
+   "mid": 1991.23,
+   "high": 10841.14
+  },
+  "y5": {
+   "low": 3676.03,
+   "mid": 4390.82,
+   "high": 5105.6
+  },
+  "assumptions": {
+   "eps_cur": 46.257,
+   "eps_next": 116.446,
+   "eps_5y": 204.224,
+   "growth_used": 0.5,
+   "per_median": 17.1,
+   "per_p90": 93.1,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 1.11,
+  "debt_to_equity": 32.0,
+  "current_ratio": 1.54,
+  "fcf_positive": true,
+  "flags": [],
+  "level": "ok"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "sector": "日本-電力・ガス",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 12.5,
+  "sector_per_p90": 23.4,
+  "sector_pbr_median": 0.79,
+  "sector_pbr_p90": 1.33
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 2309280000000.0,
+   "next_year": 2257350000000.0
+  },
+  "eps": {
+   "cur_year": 391.91,
+   "next_year": 452.02
+  },
+  "growth": {
+   "next_year": null,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 6668.3335,
+   "high": 7300.0,
+   "low": 5460.0
+  },
+  "ex_dividend_date": "2027-03-31",
+  "ex_dividend_schedule": [
+   "2027-03-31",
+   "2027-09-30"
+  ],
+  "dividend_frequency": "半期"
+ },
+ "theoretical_price": {
+  "now": {
+   "low": 4898.88,
+   "mid": 4898.88,
+   "high": 9170.69
+  },
+  "y1": {
+   "low": 5650.25,
+   "mid": 5650.25,
+   "high": 10577.27
+  },
+  "y5": {
+   "low": 11721.22,
+   "mid": 14000.34,
+   "high": 16279.47
+  },
+  "assumptions": {
+   "eps_cur": 391.91,
+   "eps_next": 452.02,
+   "eps_5y": 651.179,
+   "growth_used": 0.1534,
+   "per_median": 12.5,
+   "per_p90": 23.4,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 0.26,
+  "debt_to_equity": 38.6,
+  "current_ratio": 1.43,
+  "fcf_positive": true,
+  "flags": [
+   "現金薄"
+  ],
+  "level": "watch"
+ }
+}

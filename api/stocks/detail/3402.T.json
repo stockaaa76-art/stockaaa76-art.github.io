@@ -1,0 +1,69 @@
+{
+ "sector": "日本-素材・化学",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 18.0,
+  "sector_per_p90": 27.2,
+  "sector_pbr_median": 1.23,
+  "sector_pbr_p90": 3.44
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 2841736000000.0,
+   "next_year": 2942167444440.0
+  },
+  "eps": {
+   "cur_year": 79.8655,
+   "next_year": 90.44646
+  },
+  "growth": {
+   "next_year": null,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 1567.0,
+   "high": 1800.0,
+   "low": 1060.0
+  },
+  "ex_dividend_date": "2027-03-31",
+  "ex_dividend_schedule": [
+   "2027-03-31",
+   "2027-09-30"
+  ],
+  "dividend_frequency": "半期"
+ },
+ "theoretical_price": {
+  "now": {
+   "low": 1437.58,
+   "mid": 1437.58,
+   "high": 2172.34
+  },
+  "y1": {
+   "low": 1628.04,
+   "mid": 1628.04,
+   "high": 2460.14
+  },
+  "y5": {
+   "low": 2236.12,
+   "mid": 2670.93,
+   "high": 3105.73
+  },
+  "assumptions": {
+   "eps_cur": 79.865,
+   "eps_next": 90.446,
+   "eps_5y": 124.229,
+   "growth_used": 0.1325,
+   "per_median": 18.0,
+   "per_p90": 27.2,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 0.33,
+  "debt_to_equity": 42.9,
+  "current_ratio": 1.78,
+  "fcf_positive": true,
+  "flags": [],
+  "level": "ok"
+ }
+}

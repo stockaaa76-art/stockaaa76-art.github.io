@@ -1,0 +1,71 @@
+{
+ "sector": "米-金融",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 13.5,
+  "sector_per_p90": 35.1,
+  "sector_pbr_median": 2.47,
+  "sector_pbr_p90": 22.48
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 207497270900.0,
+   "next_year": 217654956840.0
+  },
+  "eps": {
+   "cur_year": 23.91318,
+   "next_year": 25.66724
+  },
+  "growth": {
+   "next_year": 0.0734,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 373.125,
+   "high": 425.0,
+   "low": 312.0
+  },
+  "ex_dividend_date": "2027-01-06",
+  "ex_dividend_schedule": [
+   "2027-01-06",
+   "2027-04-08",
+   "2027-07-09",
+   "2027-10-09"
+  ],
+  "dividend_frequency": "四半期"
+ },
+ "theoretical_price": {
+  "now": {
+   "low": 322.83,
+   "mid": 322.83,
+   "high": 839.35
+  },
+  "y1": {
+   "low": 346.51,
+   "mid": 346.51,
+   "high": 900.92
+  },
+  "y5": {
+   "low": 552.68,
+   "mid": 660.14,
+   "high": 767.6
+  },
+  "assumptions": {
+   "eps_cur": 23.913,
+   "eps_next": 25.667,
+   "eps_5y": 30.704,
+   "growth_used": 0.0734,
+   "per_median": 13.5,
+   "per_p90": 35.1,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 1.19,
+  "debt_to_equity": null,
+  "current_ratio": null,
+  "fcf_positive": null,
+  "flags": [],
+  "level": "ok"
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "sector": "日本-医薬品",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 19.6,
+  "sector_per_p90": 330.2,
+  "sector_pbr_median": 2.09,
+  "sector_pbr_p90": 5.88
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 2747775077050.0,
+   "next_year": 2815585247840.0
+  },
+  "eps": {
+   "cur_year": 713.9504,
+   "next_year": 731.5919
+  },
+  "growth": {
+   "next_year": null,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 14823.077,
+   "high": 18800.0,
+   "low": 10200.0
+  },
+  "ex_dividend_date": "2026-12-29",
+  "ex_dividend_schedule": [
+   "2026-12-29",
+   "2027-06-30"
+  ],
+  "dividend_frequency": "半期"
+ },
+ "theoretical_price": {
+  "now": {
+   "low": 13993.43,
+   "mid": 13993.43,
+   "high": 235746.42
+  },
+  "y1": {
+   "low": 14339.2,
+   "mid": 14339.2,
+   "high": 241571.65
+  },
+  "y5": {
+   "low": 14000.71,
+   "mid": 16723.07,
+   "high": 19445.43
+  },
+  "assumptions": {
+   "eps_cur": 713.95,
+   "eps_next": 731.592,
+   "eps_5y": 777.817,
+   "growth_used": 0.0247,
+   "per_median": 19.6,
+   "per_p90": 330.2,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 2.47,
+  "debt_to_equity": 5.8,
+  "current_ratio": 2.28,
+  "fcf_positive": true,
+  "flags": [],
+  "level": "ok"
+ }
+}

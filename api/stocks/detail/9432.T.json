@@ -1,0 +1,72 @@
+{
+ "sector": "日本-情報通信・サービス",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 23.6,
+  "sector_per_p90": 36.1,
+  "sector_pbr_median": 1.47,
+  "sector_pbr_p90": 12.85
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 15331670525210.0,
+   "next_year": 15868198337990.0
+  },
+  "eps": {
+   "cur_year": 12.60691,
+   "next_year": 13.76647
+  },
+  "growth": {
+   "next_year": null,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 186.64285,
+   "high": 280.0,
+   "low": 150.0
+  },
+  "ex_dividend_date": "2027-03-31",
+  "ex_dividend_schedule": [
+   "2027-03-31",
+   "2027-09-30"
+  ],
+  "dividend_frequency": "半期"
+ },
+ "theoretical_price": {
+  "now": {
+   "low": 252.14,
+   "mid": 297.52,
+   "high": 455.11
+  },
+  "y1": {
+   "low": 275.33,
+   "mid": 324.89,
+   "high": 496.97
+  },
+  "y5": {
+   "low": 309.75,
+   "mid": 369.98,
+   "high": 430.21
+  },
+  "assumptions": {
+   "eps_cur": 12.607,
+   "eps_next": 13.766,
+   "eps_5y": 17.208,
+   "growth_used": 0.092,
+   "per_median": 23.6,
+   "per_p90": 36.1,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 0.12,
+  "debt_to_equity": 180.0,
+  "current_ratio": 0.53,
+  "fcf_positive": true,
+  "flags": [
+   "現金薄",
+   "流動性難"
+  ],
+  "level": "alert"
+ }
+}

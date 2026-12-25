@@ -1,0 +1,71 @@
+{
+ "sector": "日本-機械",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 17.7,
+  "sector_per_p90": 33.1,
+  "sector_pbr_median": 1.76,
+  "sector_pbr_p90": 3.16
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 1494696049760.0,
+   "next_year": 1546913794110.0
+  },
+  "eps": {
+   "cur_year": 442.92365,
+   "next_year": 510.67447
+  },
+  "growth": {
+   "next_year": null,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 6131.1113,
+   "high": 9430.0,
+   "low": 4300.0
+  },
+  "ex_dividend_date": "2027-03-31",
+  "ex_dividend_schedule": [
+   "2027-03-31",
+   "2027-09-30"
+  ],
+  "dividend_frequency": "半期"
+ },
+ "theoretical_price": {
+  "now": {
+   "low": 7839.75,
+   "mid": 7839.75,
+   "high": 14660.77
+  },
+  "y1": {
+   "low": 9038.94,
+   "mid": 9038.94,
+   "high": 16903.32
+  },
+  "y5": {
+   "low": 13229.73,
+   "mid": 15802.18,
+   "high": 18374.63
+  },
+  "assumptions": {
+   "eps_cur": 442.924,
+   "eps_next": 510.674,
+   "eps_5y": 734.985,
+   "growth_used": 0.153,
+   "per_median": 17.7,
+   "per_p90": 33.1,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 0.21,
+  "debt_to_equity": 59.2,
+  "current_ratio": 1.67,
+  "fcf_positive": true,
+  "flags": [
+   "現金薄"
+  ],
+  "level": "watch"
+ }
+}

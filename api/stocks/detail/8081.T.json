@@ -1,0 +1,44 @@
+{
+ "sector": "Industrials",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 16.3,
+  "sector_per_p90": 40.3,
+  "sector_pbr_median": 1.74,
+  "sector_pbr_p90": 9.36
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 0.0,
+   "next_year": 0.0
+  },
+  "eps": {
+   "cur_year": null,
+   "next_year": null
+  },
+  "growth": {
+   "next_year": null,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": null,
+   "high": null,
+   "low": null
+  },
+  "ex_dividend_date": "2027-03-31",
+  "ex_dividend_schedule": [
+   "2027-03-31",
+   "2027-09-30"
+  ],
+  "dividend_frequency": "半期"
+ },
+ "theoretical_price": null,
+ "financial_health": {
+  "cash_to_debt": null,
+  "debt_to_equity": null,
+  "current_ratio": 2.05,
+  "fcf_positive": true,
+  "flags": [],
+  "level": "ok"
+ }
+}

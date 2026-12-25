@@ -1,0 +1,61 @@
+{
+ "sector": "日本-食品",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 18.1,
+  "sector_per_p90": 26.4,
+  "sector_pbr_median": 2.1,
+  "sector_pbr_p90": 5.34
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 3867139416210.0,
+   "next_year": 3844135013420.0
+  },
+  "eps": {
+   "cur_year": -4.07146,
+   "next_year": 365.7973
+  },
+  "growth": {
+   "next_year": null,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 6696.0,
+   "high": 8500.0,
+   "low": 5200.0
+  },
+  "ex_dividend_date": "2026-12-29",
+  "ex_dividend_schedule": [
+   "2026-12-29",
+   "2027-06-30"
+  ],
+  "dividend_frequency": "半期"
+ },
+ "theoretical_price": {
+  "now": null,
+  "y1": {
+   "low": 6620.93,
+   "mid": 6620.93,
+   "high": 9657.05
+  },
+  "y5": null,
+  "assumptions": {
+   "eps_cur": null,
+   "eps_next": 365.797,
+   "eps_5y": null,
+   "growth_used": null,
+   "per_median": 18.1,
+   "per_p90": 26.4,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 0.58,
+  "debt_to_equity": 45.2,
+  "current_ratio": 1.91,
+  "fcf_positive": true,
+  "flags": [],
+  "level": "ok"
+ }
+}

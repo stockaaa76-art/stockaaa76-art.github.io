@@ -1,0 +1,61 @@
+{
+ "sector": "日本-小売業",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 22.3,
+  "sector_per_p90": 45.2,
+  "sector_pbr_median": 2.0,
+  "sector_pbr_p90": 8.61
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 1038022444440.0,
+   "next_year": 993131079360.0
+  },
+  "eps": {
+   "cur_year": null,
+   "next_year": 179.32831
+  },
+  "growth": {
+   "next_year": null,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 3526.3635,
+   "high": 4200.0,
+   "low": 2830.0
+  },
+  "ex_dividend_date": "2027-03-31",
+  "ex_dividend_schedule": [
+   "2027-03-31",
+   "2027-09-30"
+  ],
+  "dividend_frequency": "半期"
+ },
+ "theoretical_price": {
+  "now": null,
+  "y1": {
+   "low": 3586.57,
+   "mid": 3999.02,
+   "high": 8105.64
+  },
+  "y5": null,
+  "assumptions": {
+   "eps_cur": null,
+   "eps_next": 179.328,
+   "eps_5y": null,
+   "growth_used": null,
+   "per_median": 22.3,
+   "per_p90": 45.2,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 1.16,
+  "debt_to_equity": 11.2,
+  "current_ratio": 1.43,
+  "fcf_positive": true,
+  "flags": [],
+  "level": "ok"
+ }
+}
