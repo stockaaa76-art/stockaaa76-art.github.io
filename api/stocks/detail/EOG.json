@@ -1,0 +1,71 @@
+{
+ "sector": "米-エネルギー",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 14.5,
+  "sector_per_p90": 23.5,
+  "sector_pbr_median": 2.74,
+  "sector_pbr_p90": 4.46
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 32501761830.0,
+   "next_year": 29049952300.0
+  },
+  "eps": {
+   "cur_year": 18.81283,
+   "next_year": 17.0108
+  },
+  "growth": {
+   "next_year": -0.0958,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 167.48276,
+   "high": 200.0,
+   "low": 147.0
+  },
+  "ex_dividend_date": "2027-01-15",
+  "ex_dividend_schedule": [
+   "2027-01-15",
+   "2027-04-16",
+   "2027-07-16",
+   "2027-10-15"
+  ],
+  "dividend_frequency": "四半期"
+ },
+ "theoretical_price": {
+  "now": {
+   "low": 272.79,
+   "mid": 272.79,
+   "high": 442.1
+  },
+  "y1": {
+   "low": 246.66,
+   "mid": 246.66,
+   "high": 399.75
+  },
+  "y5": {
+   "low": 239.05,
+   "mid": 285.53,
+   "high": 332.01
+  },
+  "assumptions": {
+   "eps_cur": 18.813,
+   "eps_next": 17.011,
+   "eps_5y": 13.28,
+   "growth_used": -0.0958,
+   "per_median": 14.5,
+   "per_p90": 23.5,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 0.7,
+  "debt_to_equity": 25.0,
+  "current_ratio": 1.9,
+  "fcf_positive": true,
+  "flags": [],
+  "level": "ok"
+ }
+}

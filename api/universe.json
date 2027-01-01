@@ -1,0 +1,3655 @@
+{
+  "metadata": {
+    "generated_at": "2025-09-22 03:03:16",
+    "total_count": 359,
+    "core_count": 209,
+    "active_count": 150,
+    "version": "1.0",
+    "selection_criteria": {
+      "core": "Major indices + Top market cap + Strategic importance",
+      "active": "Composite score: 30% liquidity + 20% volatility + 25% market_cap + 25% prediction_fitness"
+    },
+    "total_stocks": 359,
+    "updated_at": "2026-07-23",
+    "note": "手動運用。銘柄数の正本 = core_universe+active_universe の unique ティッカー数（total_stocks）。他docはこの値を参照する"
+  },
+  "core_universe": [
+    {
+      "ticker": "^N225",
+      "name": "日経平均株価",
+      "category": "jp_indices",
+      "tier": "core",
+      "weight": 1.0
+    },
+    {
+      "ticker": "1330.T",
+      "name": "上場インデックスファンド225",
+      "category": "jp_indices",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "1306.T",
+      "name": "TOPIX連動型上場投資信託",
+      "category": "jp_indices",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "1308.T",
+      "name": "上場インデックスファンドTOPIX",
+      "category": "jp_indices",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "7203.T",
+      "name": "トヨタ自動車",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 1.0
+    },
+    {
+      "ticker": "6758.T",
+      "name": "ソニーG",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.9
+    },
+    {
+      "ticker": "9984.T",
+      "name": "ソフトバンクG",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.9
+    },
+    {
+      "ticker": "6861.T",
+      "name": "キーエンス",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "8306.T",
+      "name": "三菱UFJフィナンシャル・グループ",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "4063.T",
+      "name": "信越化学工業",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "8035.T",
+      "name": "東京エレクトロン",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "7974.T",
+      "name": "任天堂",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "6367.T",
+      "name": "ダイキン工業",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "9432.T",
+      "name": "日本電信電話",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "4519.T",
+      "name": "中外製薬",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "8058.T",
+      "name": "三菱商事",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "4578.T",
+      "name": "大塚ホールディングス",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "7267.T",
+      "name": "本田技研工業",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "4502.T",
+      "name": "武田薬品工業",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8316.T",
+      "name": "三井住友フィナンシャルG",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "6954.T",
+      "name": "ファナック",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "7182.T",
+      "name": "ゆうちょ銀行",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "8001.T",
+      "name": "伊藤忠商事",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "5108.T",
+      "name": "ブリヂストン",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "6503.T",
+      "name": "三菱電機",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "4568.T",
+      "name": "第一三共",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "6752.T",
+      "name": "パナソニック",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "9022.T",
+      "name": "東海旅客鉄道",
+      "category": "nikkei_225_core",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 1.0
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 1.0
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet A",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.9
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet C",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.9
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.9
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "META",
+      "name": "Meta",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "IBM",
+      "name": "IBM",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "V",
+      "name": "Visa",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "HD",
+      "name": "Home Depot",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "UNH",
+      "name": "UnitedHealth",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "DIS",
+      "name": "Disney",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "PFE",
+      "name": "Pfizer",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "KO",
+      "name": "Coca-Cola",
+      "category": "us_mega_caps",
+      "tier": "core",
+      "weight": 0.5
+    },
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 1.0
+    },
+    {
+      "ticker": "^NDX",
+      "name": "NASDAQ 100",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.9
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "上海総合",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "^HSI",
+      "name": "ハンセン",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "^FTSE",
+      "name": "FTSE 100",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "SPY",
+      "name": "SPDR S&P 500",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "QQQ",
+      "name": "インベスコQQQ",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "VTI",
+      "name": "バンガード・トータル",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "EWJ",
+      "name": "iシェアーズ MSCI 日本",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "GLD",
+      "name": "SPDR ゴールド",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "SLV",
+      "name": "iシェアーズ シルバー",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "USO",
+      "name": "原油ETF",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "BTC-USD",
+      "name": "ビットコイン",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "ETH-USD",
+      "name": "イーサリアム",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "USDJPY=X",
+      "name": "ドル/円",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "SCHD",
+      "name": "SCHD（米国増配ETF）",
+      "category": "global_etfs",
+      "tier": "core",
+      "weight": 1.0
+    },
+    {
+      "ticker": "8802.T",
+      "name": "三菱地所",
+      "category": "jp_real_estate",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "8801.T",
+      "name": "三井不動産",
+      "category": "jp_real_estate",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "8804.T",
+      "name": "東急不動産HD",
+      "category": "jp_real_estate",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8411.T",
+      "name": "みずほFG",
+      "category": "jp_finance",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "2413.T",
+      "name": "エムスリー",
+      "category": "jp_healthcare",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "4689.T",
+      "name": "LINEヤフー",
+      "category": "jp_it",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "3659.T",
+      "name": "ネクソン",
+      "category": "jp_entertainment",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "9020.T",
+      "name": "東日本旅客鉄道",
+      "category": "jp_transport",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "9766.T",
+      "name": "コナミグループ",
+      "category": "jp_entertainment",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "6902.T",
+      "name": "デンソー",
+      "category": "jp_auto",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "1617.T",
+      "name": "食品上場投信",
+      "category": "jp_stocks",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "1621.T",
+      "name": "医薬品上場投信",
+      "category": "jp_stocks",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "1622.T",
+      "name": "自動車・輸送機上場投信",
+      "category": "jp_stocks",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "1626.T",
+      "name": "情報通信・サービス上場投信",
+      "category": "jp_stocks",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "7741.T",
+      "name": "HOYA",
+      "category": "jp_tech",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "6594.T",
+      "name": "日本電産",
+      "category": "jp_tech",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "9434.T",
+      "name": "ソフトバンク",
+      "category": "jp_it",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "6098.T",
+      "name": "リクルートホールディングス",
+      "category": "jp_it",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "9983.T",
+      "name": "ファーストリテイリング",
+      "category": "jp_retail",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "8766.T",
+      "name": "東京海上ホールディングス",
+      "category": "jp_finance",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "8031.T",
+      "name": "三井物産",
+      "category": "jp_trading",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "4901.T",
+      "name": "富士フイルムホールディングス",
+      "category": "jp_material",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "5401.T",
+      "name": "日本製鉄",
+      "category": "jp_material",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "9101.T",
+      "name": "日本郵船",
+      "category": "jp_transport",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "2914.T",
+      "name": "日本たばこ産業",
+      "category": "jp_consumer",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "1618.T",
+      "name": "エネルギー資源上場投信",
+      "category": "jp_etf_sector",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "1619.T",
+      "name": "建設・資材上場投信",
+      "category": "jp_etf_sector",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "1620.T",
+      "name": "素材・化学上場投信",
+      "category": "jp_etf_sector",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "1623.T",
+      "name": "鉄鋼・非鉄上場投信",
+      "category": "jp_etf_sector",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "1624.T",
+      "name": "機械上場投信",
+      "category": "jp_etf_sector",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "1625.T",
+      "name": "電機・精密上場投信",
+      "category": "jp_etf_sector",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "1627.T",
+      "name": "電力・ガス上場投信",
+      "category": "jp_etf_sector",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "1628.T",
+      "name": "運輸・物流上場投信",
+      "category": "jp_etf_sector",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "1629.T",
+      "name": "商社・卸売上場投信",
+      "category": "jp_etf_sector",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "1630.T",
+      "name": "小売業上場投信",
+      "category": "jp_etf_sector",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "1631.T",
+      "name": "金融（除く銀行）上場投信",
+      "category": "jp_etf_sector",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "1632.T",
+      "name": "銀行業上場投信",
+      "category": "jp_etf_sector",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "1633.T",
+      "name": "不動産上場投信",
+      "category": "jp_etf_sector",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "^DJI",
+      "name": "ダウ平均",
+      "category": "us_indices",
+      "tier": "core",
+      "weight": 1.0
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "category": "us_indices",
+      "tier": "core",
+      "weight": 1.0
+    },
+    {
+      "ticker": "^RUT",
+      "name": "ラッセル2000",
+      "category": "us_indices",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "^GDAXI",
+      "name": "DAX",
+      "category": "eu_indices",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "^FCHI",
+      "name": "CAC40",
+      "category": "eu_indices",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "^STOXX50E",
+      "name": "EURO STOXX50",
+      "category": "eu_indices",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "category": "asia_indices",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "^TWII",
+      "name": "台湾加権",
+      "category": "asia_indices",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "CL=F",
+      "name": "原油WTI",
+      "category": "commodities",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "GC=F",
+      "name": "金先物",
+      "category": "commodities",
+      "tier": "core",
+      "weight": 0.8
+    },
+    {
+      "ticker": "SI=F",
+      "name": "銀先物",
+      "category": "commodities",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "2802.T",
+      "name": "味の素",
+      "category": "jp_consumer",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "2503.T",
+      "name": "キリンホールディングス",
+      "category": "jp_consumer",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "2502.T",
+      "name": "アサヒグループHD",
+      "category": "jp_consumer",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "9697.T",
+      "name": "カプコン",
+      "category": "jp_entertainment",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "7832.T",
+      "name": "バンダイナムコHD",
+      "category": "jp_entertainment",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "8267.T",
+      "name": "イオン",
+      "category": "jp_retail",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "3088.T",
+      "name": "マツキヨコクミンHD",
+      "category": "jp_retail",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "7733.T",
+      "name": "オリンパス",
+      "category": "jp_healthcare",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "6869.T",
+      "name": "シスメックス",
+      "category": "jp_healthcare",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "9503.T",
+      "name": "関西電力",
+      "category": "jp_utility",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "9531.T",
+      "name": "東京ガス",
+      "category": "jp_utility",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "6326.T",
+      "name": "クボタ",
+      "category": "jp_machinery",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "6305.T",
+      "name": "日立建機",
+      "category": "jp_machinery",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "COP",
+      "name": "ConocoPhillips",
+      "category": "us_energy",
+      "tier": "core",
+      "weight": 0.7
+    },
+    {
+      "ticker": "SLB",
+      "name": "SLB",
+      "category": "us_energy",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "5713.T",
+      "name": "住友金属鉱山",
+      "category": "jp_steel",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "5406.T",
+      "name": "神戸製鋼所",
+      "category": "jp_steel",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "5802.T",
+      "name": "住友電気工業",
+      "category": "jp_steel",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "5706.T",
+      "name": "三井金属鉱業",
+      "category": "jp_steel",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "3436.T",
+      "name": "SUMCO",
+      "category": "jp_steel",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "5631.T",
+      "name": "日本製鋼所",
+      "category": "jp_steel",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8750.T",
+      "name": "第一生命保険",
+      "category": "jp_finance",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8725.T",
+      "name": "MS&ADインシュアランス",
+      "category": "jp_finance",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8630.T",
+      "name": "SOMPOホールディングス",
+      "category": "jp_finance",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8604.T",
+      "name": "野村ホールディングス",
+      "category": "jp_finance",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8601.T",
+      "name": "大和証券グループ本社",
+      "category": "jp_finance",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "4452.T",
+      "name": "花王",
+      "category": "jp_material",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "4005.T",
+      "name": "住友化学",
+      "category": "jp_material",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "3402.T",
+      "name": "東レ",
+      "category": "jp_material",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "4021.T",
+      "name": "日産化学",
+      "category": "jp_material",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "6988.T",
+      "name": "日東電工",
+      "category": "jp_material",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8830.T",
+      "name": "住友不動産",
+      "category": "jp_real_estate",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "3003.T",
+      "name": "ヒューリック",
+      "category": "jp_real_estate",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "3231.T",
+      "name": "野村不動産ホールディングス",
+      "category": "jp_real_estate",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8952.T",
+      "name": "ジャパンリアルエステイト",
+      "category": "jp_real_estate",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "9684.T",
+      "name": "スクウェア・エニックス",
+      "category": "jp_entertainment",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "6460.T",
+      "name": "セガサミーHD",
+      "category": "jp_entertainment",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "2432.T",
+      "name": "ディー・エヌ・エー",
+      "category": "jp_entertainment",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "3765.T",
+      "name": "ガンホー・オンライン",
+      "category": "jp_entertainment",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "9843.T",
+      "name": "ニトリホールディングス",
+      "category": "jp_retail",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "3086.T",
+      "name": "J.フロントリテイリング",
+      "category": "jp_retail",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "2670.T",
+      "name": "エービーシー・マート",
+      "category": "jp_retail",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8308.T",
+      "name": "りそなホールディングス",
+      "category": "jp_finance",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8309.T",
+      "name": "三井住友トラスト・ホールディングス",
+      "category": "jp_finance",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8473.T",
+      "name": "SBIホールディングス",
+      "category": "jp_finance",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8354.T",
+      "name": "福岡フィナンシャルグループ",
+      "category": "jp_finance",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "6645.T",
+      "name": "オムロン",
+      "category": "jp_healthcare",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "9989.T",
+      "name": "サンドラッグ",
+      "category": "jp_healthcare",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "4307.T",
+      "name": "野村総合研究所",
+      "category": "jp_healthcare",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "9532.T",
+      "name": "大阪ガス",
+      "category": "jp_utility",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "9506.T",
+      "name": "東北電力",
+      "category": "jp_utility",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "9504.T",
+      "name": "中国電力",
+      "category": "jp_utility",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "9507.T",
+      "name": "四国電力",
+      "category": "jp_utility",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "7011.T",
+      "name": "三菱重工業",
+      "category": "jp_machinery",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "6506.T",
+      "name": "安川電機",
+      "category": "jp_machinery",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "6474.T",
+      "name": "不二越",
+      "category": "jp_machinery",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "MCD",
+      "name": "McDonald's",
+      "category": "us_consumer",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "NKE",
+      "name": "Nike",
+      "category": "us_consumer",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "SBUX",
+      "name": "Starbucks",
+      "category": "us_consumer",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "TGT",
+      "name": "Target",
+      "category": "us_consumer",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "PM",
+      "name": "Philip Morris",
+      "category": "us_staples",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "CL",
+      "name": "Colgate",
+      "category": "us_staples",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "GIS",
+      "name": "General Mills",
+      "category": "us_staples",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "MO",
+      "name": "Altria",
+      "category": "us_staples",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "BAC",
+      "name": "Bank of America",
+      "category": "us_finance",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "category": "us_finance",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "MS",
+      "name": "Morgan Stanley",
+      "category": "us_finance",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire B",
+      "category": "us_finance",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "EOG",
+      "name": "EOG Resources",
+      "category": "us_energy",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "PSX",
+      "name": "Phillips 66",
+      "category": "us_energy",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "MPC",
+      "name": "Marathon Petroleum",
+      "category": "us_energy",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "VLO",
+      "name": "Valero Energy",
+      "category": "us_energy",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "8015.T",
+      "name": "豊田通商",
+      "category": "jp_trading",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "2768.T",
+      "name": "双日",
+      "category": "jp_trading",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "9025.T",
+      "name": "鴻池運輸",
+      "category": "jp_trading",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "4523.T",
+      "name": "エーザイ",
+      "category": "jp_pharma",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "4507.T",
+      "name": "塩野義製薬",
+      "category": "jp_pharma",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "4506.T",
+      "name": "住友ファーマ",
+      "category": "jp_pharma",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "9064.T",
+      "name": "ヤマトホールディングス",
+      "category": "jp_transport",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "9143.T",
+      "name": "SGホールディングス",
+      "category": "jp_transport",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "9104.T",
+      "name": "商船三井",
+      "category": "jp_transport",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "2897.T",
+      "name": "日清食品ホールディングス",
+      "category": "jp_consumer",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "2801.T",
+      "name": "キッコーマン",
+      "category": "jp_consumer",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "2875.T",
+      "name": "東洋水産",
+      "category": "jp_consumer",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "7272.T",
+      "name": "ヤマハ発動機",
+      "category": "jp_auto",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "7261.T",
+      "name": "マツダ",
+      "category": "jp_auto",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "4755.T",
+      "name": "楽天グループ",
+      "category": "jp_it",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "5943.T",
+      "name": "日本特殊陶業",
+      "category": "jp_material",
+      "tier": "core",
+      "weight": 0.6
+    },
+    {
+      "ticker": "^VIX",
+      "name": "CBOE Volatility Index",
+      "category": "macro_indicators",
+      "tier": "macro",
+      "weight": 0.0
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10-Year Treasury Yield",
+      "category": "macro_indicators",
+      "tier": "macro",
+      "weight": 0.0
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies",
+      "category": "us_tech",
+      "tier": "core",
+      "weight": 0.7
+    }
+  ],
+  "active_universe": [
+    {
+      "ticker": "AVGO",
+      "name": "AVGO",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.9563323566907136,
+      "component_scores": {
+        "liquidity": 0.9809105850917774,
+        "volatility": 1.9940761875229758,
+        "market_cap": 0.5529757746343409,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "9501.T",
+      "name": "9501.T",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.95254701790694,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 2.0,
+        "market_cap": 0.5101880716277603,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "4543.T",
+      "name": "4543.T",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.8498847649584577,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.3245869913266641,
+        "market_cap": 0.6398694667724995,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "6273.T",
+      "name": "6273.T",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.7931423087313083,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.075238685372173,
+        "market_cap": 0.6123782866274947,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "6178.T",
+      "name": "6178.T",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.7660464499028515,
+      "component_scores": {
+        "liquidity": 0.9786020340592299,
+        "volatility": 0.9100716442642571,
+        "market_cap": 0.6618060433289248,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "LLY",
+      "name": "LLY",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.7206076361716491,
+      "component_scores": {
+        "liquidity": 0.8826689413649156,
+        "volatility": 1.0825530822781175,
+        "market_cap": 0.45718534922620374,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "3382.T",
+      "name": "3382.T",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.6899692536527079,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 0.48438642966212847,
+        "market_cap": 0.672367870881129,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "ADBE",
+      "name": "ADBE",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.6529416714925681,
+      "component_scores": {
+        "liquidity": 0.8058690307806232,
+        "volatility": 1.0587382307793818,
+        "market_cap": 0.297733264410019,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "TXN",
+      "name": "TXN",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.6511344232107399,
+      "component_scores": {
+        "liquidity": 0.7800630788243426,
+        "volatility": 1.0817089905949246,
+        "market_cap": 0.3030948057778088,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "IWM",
+      "name": "IWM",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.6309902602055292,
+      "component_scores": {
+        "liquidity": 0.9842096765512287,
+        "volatility": 0.7929011350367945,
+        "market_cap": 0.20858852093120644,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "TMO",
+      "name": "TMO",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.6243955034580778,
+      "component_scores": {
+        "liquidity": 0.7338044305089458,
+        "volatility": 1.0031749386007365,
+        "market_cap": 0.314476746340987,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "DHR",
+      "name": "DHR",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.615299143850963,
+      "component_scores": {
+        "liquidity": 0.708890922788594,
+        "volatility": 1.0315488062919436,
+        "market_cap": 0.28528842302398427,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "XOM",
+      "name": "XOM",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.6129413722792278,
+      "component_scores": {
+        "liquidity": 0.8083386778875132,
+        "volatility": 0.7015342783517766,
+        "market_cap": 0.4205316529704743,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "COST",
+      "name": "COST",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.6074430563680493,
+      "component_scores": {
+        "liquidity": 0.8262853116110755,
+        "volatility": 0.6649358316528051,
+        "market_cap": 0.4062811862166627,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "ACN",
+      "name": "ACN",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.6060727006659284,
+      "component_scores": {
+        "liquidity": 0.7613410205818929,
+        "volatility": 0.8964602906096091,
+        "market_cap": 0.293513345477755,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "LOW",
+      "name": "LOW",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.6049614722832662,
+      "component_scores": {
+        "liquidity": 0.7241609987702897,
+        "volatility": 0.9471906018296153,
+        "market_cap": 0.2931002091450249,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QCOM",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.5984444345737375,
+      "component_scores": {
+        "liquidity": 0.7683594620871148,
+        "volatility": 0.8223868295602145,
+        "market_cap": 0.31383692014224085,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "CVX",
+      "name": "CVX",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.5942283883763836,
+      "component_scores": {
+        "liquidity": 0.7740481488442408,
+        "volatility": 0.7169617088711091,
+        "market_cap": 0.374486407795558,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "PYPL",
+      "name": "PYPL",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.5871804182463728,
+      "component_scores": {
+        "liquidity": 0.7119800801646523,
+        "volatility": 0.9885297374847,
+        "market_cap": 0.20352178680014837,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "MDT",
+      "name": "MDT",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.5767567597841707,
+      "component_scores": {
+        "liquidity": 0.7103654636513392,
+        "volatility": 0.8537951434776719,
+        "market_cap": 0.27155236797293814,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "ABT",
+      "name": "ABT",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.5648660206916924,
+      "component_scores": {
+        "liquidity": 0.7155660372055953,
+        "volatility": 0.6965027969434913,
+        "market_cap": 0.34358260056526235,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "T",
+      "name": "T",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.5636256933500843,
+      "component_scores": {
+        "liquidity": 0.7342568640476855,
+        "volatility": 0.6802190420843096,
+        "market_cap": 0.32921930287566714,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "CMCSA",
+      "name": "CMCSA",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.5566694404176968,
+      "component_scores": {
+        "liquidity": 0.7167544662721568,
+        "volatility": 0.7498293753526314,
+        "market_cap": 0.26670890186209434,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "XLK",
+      "name": "XLK",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.5451348485409213,
+      "component_scores": {
+        "liquidity": 0.838435737437563,
+        "volatility": 0.5679775123189779,
+        "market_cap": 0.22003449938342784,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "VZ",
+      "name": "VZ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.5347580816501109,
+      "component_scores": {
+        "liquidity": 0.7151863414688796,
+        "volatility": 0.5812535226829171,
+        "market_cap": 0.31580589869145415,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "BMY",
+      "name": "BMY",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.5343658839864704,
+      "component_scores": {
+        "liquidity": 0.6756046356305521,
+        "volatility": 0.7327778117901393,
+        "market_cap": 0.24051572375710795,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "XLF",
+      "name": "XLF",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.5097438444163139,
+      "component_scores": {
+        "liquidity": 0.8221320878002081,
+        "volatility": 0.47784007387710875,
+        "market_cap": 0.17014481320331887,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "EFA",
+      "name": "EFA",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.4999685608827869,
+      "component_scores": {
+        "liquidity": 0.7738571765538962,
+        "volatility": 0.42003486405968776,
+        "market_cap": 0.23521774041872207,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "XLE",
+      "name": "XLE",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.4968772656857385,
+      "component_scores": {
+        "liquidity": 0.7766498041051484,
+        "volatility": 0.6264293715980028,
+        "market_cap": 0.05438580053837344,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "XLV",
+      "name": "XLV",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.49302007919624125,
+      "component_scores": {
+        "liquidity": 0.8108817198503797,
+        "volatility": 0.48845936371210863,
+        "market_cap": 0.10825476199482237,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "EEM",
+      "name": "EEM",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.4913031775982489,
+      "component_scores": {
+        "liquidity": 0.7779716654560326,
+        "volatility": 0.4768063362935387,
+        "market_cap": 0.15020164281092535,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "XLI",
+      "name": "XLI",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.47750553828701336,
+      "component_scores": {
+        "liquidity": 0.7979999642661733,
+        "volatility": 0.46535110061237234,
+        "market_cap": 0.08014131553874776,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "TLT",
+      "name": "TLT",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.4756668829931112,
+      "component_scores": {
+        "liquidity": 0.879368161089301,
+        "volatility": 0.4342821733316047,
+        "market_cap": 0.0,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "LQD",
+      "name": "LQD",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.46222613605711826,
+      "component_scores": {
+        "liquidity": 0.8706659482749826,
+        "volatility": 0.218939020736975,
+        "market_cap": 0.12895418970891404,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "HYG",
+      "name": "HYG",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.42262825848991725,
+      "component_scores": {
+        "liquidity": 0.8581455928488356,
+        "volatility": 0.1380336290558511,
+        "market_cap": 0.050311419296385496,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "GBPUSD=X",
+      "name": "GBPUSD=X",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.18252147959720363,
+      "component_scores": {
+        "liquidity": 0.0,
+        "volatility": 0.28760739798601814,
+        "market_cap": 0.0,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "EURUSD=X",
+      "name": "EURUSD=X",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.18152230524512894,
+      "component_scores": {
+        "liquidity": 0.0,
+        "volatility": 0.28261152622564467,
+        "market_cap": 0.0,
+        "prediction": 0.5
+      }
+    },
+    {
+      "ticker": "VRT",
+      "name": "バーティブ・ホールディングス",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 1.0,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 1.0,
+        "prediction": 1.0
+      }
+    },
+    {
+      "ticker": "2644.T",
+      "name": "グローバルX 半導体 ETF",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 1.0,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 1.0,
+        "prediction": 1.0
+      }
+    },
+    {
+      "ticker": "285A.T",
+      "name": "キオクシアホールディングス",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-06-04",
+      "theme": "AI/半導体"
+    },
+    {
+      "ticker": "6857.T",
+      "name": "アドバンテスト",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-06-04",
+      "theme": "AI/半導体"
+    },
+    {
+      "ticker": "6146.T",
+      "name": "ディスコ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-06-04",
+      "theme": "AI/半導体"
+    },
+    {
+      "ticker": "6920.T",
+      "name": "レーザーテック",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-06-04",
+      "theme": "AI/半導体"
+    },
+    {
+      "ticker": "6723.T",
+      "name": "ルネサスエレクトロニクス",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-06-04",
+      "theme": "AI/半導体"
+    },
+    {
+      "ticker": "7735.T",
+      "name": "SCREENホールディングス",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-06-04",
+      "theme": "AI/半導体"
+    },
+    {
+      "ticker": "5803.T",
+      "name": "フジクラ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-06-04",
+      "theme": "AI/半導体"
+    },
+    {
+      "ticker": "6963.T",
+      "name": "ローム",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-06-04",
+      "theme": "AI/半導体"
+    },
+    {
+      "ticker": "7729.T",
+      "name": "東京精密",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/半導体"
+    },
+    {
+      "ticker": "200A.T",
+      "name": "NEXT FUNDS 日経半導体株指数連動型上場投信",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/半導体ETF"
+    },
+    {
+      "ticker": "SPCX",
+      "name": "SpaceX",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/宇宙"
+    },
+    {
+      "ticker": "CBRS",
+      "name": "Cerebras Systems",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI推論チップ"
+    },
+    {
+      "ticker": "PAYP",
+      "name": "PayPay ADR",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "フィンテック"
+    },
+    {
+      "ticker": "1326.T",
+      "name": "SPDRゴールドシェア",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "コモディティ/ゴールド"
+    },
+    {
+      "ticker": "4973.T",
+      "name": "日本高純度化学",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/半導体材料"
+    },
+    {
+      "ticker": "8081.T",
+      "name": "カナデン",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/半導体商社"
+    },
+    {
+      "ticker": "7537.T",
+      "name": "丸文",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/半導体商社"
+    },
+    {
+      "ticker": "6525.T",
+      "name": "KOKUSAI ELECTRIC",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/半導体"
+    },
+    {
+      "ticker": "6323.T",
+      "name": "ローツェ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/半導体"
+    },
+    {
+      "ticker": "6925.T",
+      "name": "ウシオ電機",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/半導体"
+    },
+    {
+      "ticker": "6976.T",
+      "name": "太陽誘電",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/電機精密"
+    },
+    {
+      "ticker": "6971.T",
+      "name": "京セラ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/電機精密"
+    },
+    {
+      "ticker": "6479.T",
+      "name": "ミネベアミツミ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/電機精密"
+    },
+    {
+      "ticker": "4203.T",
+      "name": "住友ベークライト",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/半導体封止材"
+    },
+    {
+      "ticker": "6728.T",
+      "name": "アルバック",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/半導体製造装置"
+    },
+    {
+      "ticker": "4062.T",
+      "name": "イビデン",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/半導体基板"
+    },
+    {
+      "ticker": "6981.T",
+      "name": "村田製作所",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.5,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-08",
+      "theme": "AI/電子部品"
+    },
+    {
+      "ticker": "6526.T",
+      "name": "ソシオネクスト",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.99,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.99
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（電機・精密）"
+    },
+    {
+      "ticker": "6762.T",
+      "name": "ＴＤＫ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.988,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.988
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（電機・精密）"
+    },
+    {
+      "ticker": "6965.T",
+      "name": "浜松ホトニクス",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.986,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.986
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（電機・精密）"
+    },
+    {
+      "ticker": "4980.T",
+      "name": "デクセリアルズ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.984,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9840000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（素材・化学）"
+    },
+    {
+      "ticker": "6754.T",
+      "name": "アンリツ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.982,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.982
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（電機・精密）"
+    },
+    {
+      "ticker": "6481.T",
+      "name": "ＴＨＫ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.977,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.977
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（機械）"
+    },
+    {
+      "ticker": "5991.T",
+      "name": "日本発條",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.975,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.975
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（建設・資材）"
+    },
+    {
+      "ticker": "5344.T",
+      "name": "ＭＡＲＵＷＡ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.973,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.973
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（建設・資材）"
+    },
+    {
+      "ticker": "3132.T",
+      "name": "マクニカホールディングス",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.969,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9690000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（商社・卸売）"
+    },
+    {
+      "ticker": "4043.T",
+      "name": "トクヤマ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.967,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9670000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（素材・化学）"
+    },
+    {
+      "ticker": "4186.T",
+      "name": "東京応化工業",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.961,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.961
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（素材・化学）"
+    },
+    {
+      "ticker": "4004.T",
+      "name": "レゾナック・ホールディングス",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.959,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9590000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（素材・化学）"
+    },
+    {
+      "ticker": "5333.T",
+      "name": "ＮＧＫ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.957,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9570000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（建設・資材）"
+    },
+    {
+      "ticker": "6361.T",
+      "name": "荏原製作所",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.955,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.955
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（機械）"
+    },
+    {
+      "ticker": "6113.T",
+      "name": "アマダ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.951,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.951
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（機械）"
+    },
+    {
+      "ticker": "6806.T",
+      "name": "ヒロセ電機",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.949,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9490000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（電機・精密）"
+    },
+    {
+      "ticker": "5332.T",
+      "name": "ＴＯＴＯ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.938,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.938
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（建設・資材）"
+    },
+    {
+      "ticker": "5232.T",
+      "name": "住友大阪セメント",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.936,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9359999999999999
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（建設・資材）"
+    },
+    {
+      "ticker": "5301.T",
+      "name": "東海カーボン",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.934,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.934
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（建設・資材）"
+    },
+    {
+      "ticker": "6724.T",
+      "name": "セイコーエプソン",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.932,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.932
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（電機・精密）"
+    },
+    {
+      "ticker": "6268.T",
+      "name": "ナブテスコ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.928,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9279999999999999
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（機械）"
+    },
+    {
+      "ticker": "6368.T",
+      "name": "オルガノ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.926,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9259999999999999
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（機械）"
+    },
+    {
+      "ticker": "6134.T",
+      "name": "ＦＵＪＩ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.924,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.924
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（機械）"
+    },
+    {
+      "ticker": "5471.T",
+      "name": "大同特殊鋼",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.92,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.92
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（鉄鋼・非鉄）"
+    },
+    {
+      "ticker": "5201.T",
+      "name": "ＡＧＣ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.912,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.912
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（建設・資材）"
+    },
+    {
+      "ticker": "5016.T",
+      "name": "ＪＸ金属",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.91,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.91
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（鉄鋼・非鉄）"
+    },
+    {
+      "ticker": "4182.T",
+      "name": "三菱瓦斯化学",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.908,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9079999999999999
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（素材・化学）"
+    },
+    {
+      "ticker": "5801.T",
+      "name": "古河電気工業",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.901,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9009999999999999
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（鉄鋼・非鉄）"
+    },
+    {
+      "ticker": "2531.T",
+      "name": "宝ホールディングス",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.899,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.899
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（食品）"
+    },
+    {
+      "ticker": "6856.T",
+      "name": "堀場製作所",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.891,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.8909999999999999
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（電機・精密）"
+    },
+    {
+      "ticker": "5334.T",
+      "name": "日本特殊陶業",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.889,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.889
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（建設・資材）"
+    },
+    {
+      "ticker": "3105.T",
+      "name": "日清紡ホールディングス",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.887,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.887
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（電機・精密）"
+    },
+    {
+      "ticker": "6141.T",
+      "name": "ＤＭＧ森精機",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.883,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.883
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（機械）"
+    },
+    {
+      "ticker": "6504.T",
+      "name": "富士電機",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.881,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.8809999999999999
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（電機・精密）"
+    },
+    {
+      "ticker": "9962.T",
+      "name": "ミスミグループ本社",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.879,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.879
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（商社・卸売）"
+    },
+    {
+      "ticker": "6674.T",
+      "name": "ジーエス・ユアサ　コーポレーション",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.877,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.877
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（電機・精密）"
+    },
+    {
+      "ticker": "6269.T",
+      "name": "三井海洋開発",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.875,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.875
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（機械）"
+    },
+    {
+      "ticker": "7911.T",
+      "name": "ＴＯＰＰＡＮホールディングス",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.873,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.873
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（情報通信・サービスその他）"
+    },
+    {
+      "ticker": "8136.T",
+      "name": "サンリオ",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.871,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.871
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（商社・卸売）"
+    },
+    {
+      "ticker": "7012.T",
+      "name": "川崎重工業",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.867,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.867
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（自動車・輸送機）"
+    },
+    {
+      "ticker": "5393.T",
+      "name": "ニチアス",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.864,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.8640000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（建設・資材）"
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA Corporation",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 1.0,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 1.0
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.998,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.998
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.996,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.996
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.994,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9940000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.992,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.992
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.988,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.988
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.986,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.986
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "CHTR",
+      "name": "Charter Communications",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.984,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9840000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Communication Services）"
+    },
+    {
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.982,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.982
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.98,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.98
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell Technologies",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.978,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.978
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "HUM",
+      "name": "Humana",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.976,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.976
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Health Care）"
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.974,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9740000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "NUE",
+      "name": "Nucor",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.97,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.97
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Materials）"
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.968,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.968
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "TSCO",
+      "name": "Tractor Supply",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.966,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.966
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Consumer Discretionary）"
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.964,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9640000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "PWR",
+      "name": "Quanta Services",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.962,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9620000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Industrials）"
+    },
+    {
+      "ticker": "FIX",
+      "name": "Comfort Systems USA",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.96,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.96
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Industrials）"
+    },
+    {
+      "ticker": "STLD",
+      "name": "Steel Dynamics",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.958,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.958
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Materials）"
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.956,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.956
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Health Care）"
+    },
+    {
+      "ticker": "ON",
+      "name": "ON Semiconductor",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.954,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9540000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "GLW",
+      "name": "Corning Inc.",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.952,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9520000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "IRM",
+      "name": "Iron Mountain",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.95,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.95
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Real Estate）"
+    },
+    {
+      "ticker": "BR",
+      "name": "Broadridge Financial Solutions",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.948,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.948
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Industrials）"
+    },
+    {
+      "ticker": "ZTS",
+      "name": "Zoetis",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.946,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.946
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Health Care）"
+    },
+    {
+      "ticker": "KEYS",
+      "name": "Keysight Technologies",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.944,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9440000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "CASY",
+      "name": "Casey's",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.942,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9420000000000001
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Consumer Staples）"
+    },
+    {
+      "ticker": "NTAP",
+      "name": "NetApp",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.94,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.94
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "GNRC",
+      "name": "Generac",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.938,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.938
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Industrials）"
+    },
+    {
+      "ticker": "LDOS",
+      "name": "Leidos",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.936,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9359999999999999
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Industrials）"
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.934,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.934
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Financials）"
+    },
+    {
+      "ticker": "MPWR",
+      "name": "Monolithic Power Systems",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.932,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.932
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.93,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.93
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "INTU",
+      "name": "Intuit",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.926,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9259999999999999
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.924,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.924
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "ADI",
+      "name": "Analog Devices",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.922,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.922
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "LULU",
+      "name": "Lululemon Athletica",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.92,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.92
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Consumer Discretionary）"
+    },
+    {
+      "ticker": "CNC",
+      "name": "Centene Corporation",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.918,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9179999999999999
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Health Care）"
+    },
+    {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.916,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.9159999999999999
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "TRMB",
+      "name": "Trimble Inc.",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.914,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.914
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Information Technology）"
+    },
+    {
+      "ticker": "PODD",
+      "name": "Insulet Corporation",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.912,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.912
+      },
+      "added": "2026-07-08",
+      "theme": "ML月次ランキング上位（Health Care）"
+    },
+    {
+      "ticker": "2564.T",
+      "name": "グローバルX MSCIスーパーディビィデンド-日本株式ETF",
+      "category": "active",
+      "tier": "active",
+      "composite_score": 0.85,
+      "component_scores": {
+        "liquidity": 1.0,
+        "volatility": 1.0,
+        "market_cap": 0.7,
+        "prediction": 0.5
+      },
+      "added": "2026-07-14",
+      "theme": "配当基盤ETF（NISA・高配当セレクト25）"
+    }
+  ]
+}

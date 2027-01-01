@@ -1,0 +1,74 @@
+{
+ "sector": "Consumer Cyclical",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 12.8,
+  "sector_per_p90": 34.8,
+  "sector_pbr_median": 2.39,
+  "sector_pbr_p90": 7.3
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 16067176540.0,
+   "next_year": 16688074110.0
+  },
+  "eps": {
+   "cur_year": 1.87545,
+   "next_year": 2.04688
+  },
+  "growth": {
+   "next_year": 0.0531,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 37.39286,
+   "high": 43.0,
+   "low": 31.0
+  },
+  "ex_dividend_date": "2027-02-22",
+  "ex_dividend_schedule": [
+   "2027-02-22",
+   "2027-05-24",
+   "2027-08-23",
+   "2027-11-22"
+  ],
+  "dividend_frequency": "四半期"
+ },
+ "theoretical_price": {
+  "now": {
+   "low": 24.01,
+   "mid": 24.01,
+   "high": 65.27
+  },
+  "y1": {
+   "low": 26.2,
+   "mid": 26.2,
+   "high": 71.23
+  },
+  "y5": {
+   "low": 40.5,
+   "mid": 48.38,
+   "high": 56.26
+  },
+  "assumptions": {
+   "eps_cur": 1.875,
+   "eps_next": 2.047,
+   "eps_5y": 2.25,
+   "growth_used": 0.0531,
+   "per_median": 12.8,
+   "per_p90": 34.8,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 0.03,
+  "debt_to_equity": 252.6,
+  "current_ratio": 1.38,
+  "fcf_positive": true,
+  "flags": [
+   "現金薄",
+   "高レバレッジ"
+  ],
+  "level": "alert"
+ }
+}

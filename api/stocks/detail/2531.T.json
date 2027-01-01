@@ -1,0 +1,43 @@
+{
+ "sector": "Consumer Defensive",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": null,
+  "sector_per_p90": null,
+  "sector_pbr_median": null,
+  "sector_pbr_p90": null
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 0.0,
+   "next_year": 0.0
+  },
+  "eps": {
+   "cur_year": null,
+   "next_year": null
+  },
+  "growth": {
+   "next_year": null,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": null,
+   "high": null,
+   "low": null
+  },
+  "ex_dividend_date": "2027-03-30",
+  "ex_dividend_schedule": [
+   "2027-03-30"
+  ],
+  "dividend_frequency": "年次"
+ },
+ "theoretical_price": null,
+ "financial_health": {
+  "cash_to_debt": 0.59,
+  "debt_to_equity": 41.5,
+  "current_ratio": 1.78,
+  "fcf_positive": true,
+  "flags": [],
+  "level": "ok"
+ }
+}

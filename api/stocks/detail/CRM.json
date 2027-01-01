@@ -1,0 +1,74 @@
+{
+ "sector": "米-テクノロジー",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 23.1,
+  "sector_per_p90": 96.4,
+  "sector_pbr_median": 7.27,
+  "sector_pbr_p90": 38.17
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 46337466500.0,
+   "next_year": 50554635000.0
+  },
+  "eps": {
+   "cur_year": 17.26286,
+   "next_year": 16.12104
+  },
+  "growth": {
+   "next_year": -0.0661,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 254.5486,
+   "high": 475.0,
+   "low": 165.0
+  },
+  "ex_dividend_date": "2026-12-24",
+  "ex_dividend_schedule": [
+   "2026-12-24",
+   "2027-04-01",
+   "2027-07-08",
+   "2027-10-14"
+  ],
+  "dividend_frequency": "四半期"
+ },
+ "theoretical_price": {
+  "now": {
+   "low": 345.26,
+   "mid": 398.77,
+   "high": 1664.14
+  },
+  "y1": {
+   "low": 322.42,
+   "mid": 372.4,
+   "high": 1554.07
+  },
+  "y5": {
+   "low": 245.06,
+   "mid": 292.71,
+   "high": 340.37
+  },
+  "assumptions": {
+   "eps_cur": 17.263,
+   "eps_next": 16.121,
+   "eps_5y": 13.615,
+   "growth_used": -0.0661,
+   "per_median": 23.1,
+   "per_p90": 96.4,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 0.17,
+  "debt_to_equity": 103.2,
+  "current_ratio": 0.73,
+  "fcf_positive": true,
+  "flags": [
+   "現金薄",
+   "流動性難"
+  ],
+  "level": "alert"
+ }
+}

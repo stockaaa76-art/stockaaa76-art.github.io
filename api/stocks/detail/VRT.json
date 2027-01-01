@@ -1,0 +1,46 @@
+{
+ "sector": "米-資本財・産業",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": null,
+  "sector_per_p90": null,
+  "sector_pbr_median": null,
+  "sector_pbr_p90": null
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 14717458450.0,
+   "next_year": 19589903420.0
+  },
+  "eps": {
+   "cur_year": 7.1907,
+   "next_year": 9.90613
+  },
+  "growth": {
+   "next_year": 0.37759998,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 321.286,
+   "high": 416.0,
+   "low": 200.0
+  },
+  "ex_dividend_date": "2027-02-23",
+  "ex_dividend_schedule": [
+   "2027-02-23",
+   "2027-05-25",
+   "2027-08-24",
+   "2027-11-23"
+  ],
+  "dividend_frequency": "四半期"
+ },
+ "theoretical_price": null,
+ "financial_health": {
+  "cash_to_debt": 1.11,
+  "debt_to_equity": 61.0,
+  "current_ratio": 1.39,
+  "fcf_positive": true,
+  "flags": [],
+  "level": "ok"
+ }
+}

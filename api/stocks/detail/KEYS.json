@@ -1,0 +1,63 @@
+{
+ "sector": "Technology",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 23.9,
+  "sector_per_p90": 58.3,
+  "sector_pbr_median": 3.59,
+  "sector_pbr_p90": 17.65
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 8643815560.0,
+   "next_year": 9519797690.0
+  },
+  "eps": {
+   "cur_year": 15.23067,
+   "next_year": 17.2769
+  },
+  "growth": {
+   "next_year": 0.13430001,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 391.08334,
+   "high": 464.0,
+   "low": 345.0
+  }
+ },
+ "theoretical_price": {
+  "now": {
+   "low": 304.61,
+   "mid": 364.01,
+   "high": 887.95
+  },
+  "y1": {
+   "low": 345.54,
+   "mid": 412.92,
+   "high": 1007.24
+  },
+  "y5": {
+   "low": 428.91,
+   "mid": 512.3,
+   "high": 595.7
+  },
+  "assumptions": {
+   "eps_cur": 15.231,
+   "eps_next": 17.277,
+   "eps_5y": 23.828,
+   "growth_used": 0.1343,
+   "per_median": 23.9,
+   "per_p90": 58.3,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 1.07,
+  "debt_to_equity": 39.3,
+  "current_ratio": 2.06,
+  "fcf_positive": true,
+  "flags": [],
+  "level": "ok"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "sector": "Industrials",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 16.3,
+  "sector_per_p90": 40.3,
+  "sector_pbr_median": 1.74,
+  "sector_pbr_p90": 9.36
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 579120000000.0,
+   "next_year": 616440000000.0
+  },
+  "eps": {
+   "cur_year": 100.56756,
+   "next_year": 161.97588
+  },
+  "growth": {
+   "next_year": null,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 2950.0,
+   "high": 3700.0,
+   "low": 2300.0
+  },
+  "ex_dividend_date": "2026-12-29",
+  "ex_dividend_schedule": [
+   "2026-12-29",
+   "2027-06-30"
+  ],
+  "dividend_frequency": "半期"
+ },
+ "theoretical_price": {
+  "now": {
+   "low": 1639.25,
+   "mid": 1639.25,
+   "high": 4052.87
+  },
+  "y1": {
+   "low": 2640.21,
+   "mid": 2640.21,
+   "high": 6527.63
+  },
+  "y5": {
+   "low": 7992.12,
+   "mid": 9546.14,
+   "high": 11100.16
+  },
+  "assumptions": {
+   "eps_cur": 100.568,
+   "eps_next": 161.976,
+   "eps_5y": 444.006,
+   "growth_used": 0.5,
+   "per_median": 16.3,
+   "per_p90": 40.3,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 0.37,
+  "debt_to_equity": 27.5,
+  "current_ratio": 0.96,
+  "fcf_positive": true,
+  "flags": [
+   "流動性難"
+  ],
+  "level": "watch"
+ }
+}

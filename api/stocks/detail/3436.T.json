@@ -1,0 +1,61 @@
+{
+ "sector": "日本-鉄鋼・非鉄",
+ "updated_at": "2026-12-07 03:21",
+ "valuation": {
+  "sector_per_median": 10.6,
+  "sector_per_p90": 19.0,
+  "sector_pbr_median": 1.58,
+  "sector_pbr_p90": 5.58
+ },
+ "forecast": {
+  "revenue": {
+   "cur_year": 444960375000.0,
+   "next_year": 462214962500.0
+  },
+  "eps": {
+   "cur_year": -28.7913,
+   "next_year": 92.02414
+  },
+  "growth": {
+   "next_year": null,
+   "long_term": null
+  },
+  "price_target": {
+   "mean": 3320.6667,
+   "high": 5500.0,
+   "low": 1440.0
+  },
+  "ex_dividend_date": "2026-12-29",
+  "ex_dividend_schedule": [
+   "2026-12-29",
+   "2027-06-30"
+  ],
+  "dividend_frequency": "半期"
+ },
+ "theoretical_price": {
+  "now": null,
+  "y1": {
+   "low": 975.46,
+   "mid": 975.46,
+   "high": 1748.46
+  },
+  "y5": null,
+  "assumptions": {
+   "eps_cur": null,
+   "eps_next": 92.024,
+   "eps_5y": null,
+   "growth_used": null,
+   "per_median": 10.6,
+   "per_p90": 19.0,
+   "per_terminal": "18-25"
+  }
+ },
+ "financial_health": {
+  "cash_to_debt": 0.48,
+  "debt_to_equity": 44.4,
+  "current_ratio": 3.33,
+  "fcf_positive": null,
+  "flags": [],
+  "level": "ok"
+ }
+}
